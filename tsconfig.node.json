@@ -32,6 +32,9 @@
     "tests",
     "scripts/story-content.ts",
     "scripts/generate-story-audio.ts",
-    "scripts/local-tts/*.ts"
+    "scripts/local-tts/*.ts",
+    "scripts/learning-content.ts",
+    "scripts/learning-review.ts",
+    "scripts/generate-learning-audio.ts"
   ]
 }

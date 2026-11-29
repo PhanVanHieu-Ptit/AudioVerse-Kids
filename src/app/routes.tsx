@@ -10,6 +10,10 @@ const StoryPage = lazy(() => import('@/features/stories/StoryPage'));
 const GamePage = lazy(() => import('@/features/games/GamePage'));
 const MusicPage = lazy(() => import('@/features/music/MusicPage'));
 const LearningPage = lazy(() => import('@/features/learning/LearningPage'));
+const LessonPage = lazy(() => import('@/features/learning/LessonPage'));
+const LessonReviewPage = lazy(
+  () => import('@/features/teacher/LessonReviewPage'),
+);
 const TeacherPage = lazy(() => import('@/features/teacher/TeacherPage'));
 const SettingsPage = lazy(() => import('@/features/settings/SettingsPage'));
 const KeyboardHelpPage = lazy(() => import('@/features/help/KeyboardHelpPage'));
@@ -31,7 +35,9 @@ export const routes: RouteObject[] = [
       { path: 'games/:gameId', element: <GamePage /> },
       { path: 'music', element: <MusicPage /> },
       { path: 'learning', element: <LearningPage /> },
+      { path: 'learning/:lessonId', element: <LessonPage /> },
       { path: 'teacher', element: <TeacherPage /> },
+      { path: 'teacher/learning/:lessonId', element: <LessonReviewPage /> },
       { path: 'settings', element: <SettingsPage /> },
       { path: 'help', element: <KeyboardHelpPage /> },
       { path: 'truyen', element: <Navigate to="/stories" replace /> },

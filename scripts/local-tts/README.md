@@ -45,3 +45,9 @@ Máy mới cần chuẩn bị môi trường và tải đúng các revision trư
 Bản thử được lưu ngoài `public`, không được đưa vào playback manifest hay precache PWA. Kho truyện dùng các bản sản xuất đầy đủ từ `library-profile.json`, không dùng trích đoạn này để thay cho cảnh còn thiếu. Build ứng dụng dùng MP3 đã có và không cần môi trường TTS.
 
 Xem [nguồn và giấy phép](NOTICE.md).
+
+## Learning Hub
+
+`npm run learning:audio:generate` dùng `learning-profile.json` và cùng bộ render offline để tạo đủ 104 tệp lời đọc cho 9 bài hiện tại, gồm giới thiệu, nội dung, hoạt động, câu hỏi, nhãn lựa chọn, phản hồi, giải thích và kết quả. Giọng Thanh Bình, tempo 1, nghỉ giữa câu 260 ms; không dùng giọng TTS thiết bị. Chạy `-- --plan-only` để xem kế hoạch trước khi tạo. Các câu trùng dùng chung tài nguyên.
+
+Đầu ra ở `public/audio/learning/`, staging ở `.cache/local-tts/learning-render`. Transcript, profile, thời lượng, RMS/peak và checksum được kiểm tra trước khi đổi manifest. Đổi file/giọng làm phiếu rà soát cũ mất hiệu lực. Trạng thái nghe duyệt vẫn `pending`; không coi đây là thu âm người thật hoặc xác nhận phát âm/truyền cảm đạt yêu cầu. Xem thêm `docs/learning/README.md`.
