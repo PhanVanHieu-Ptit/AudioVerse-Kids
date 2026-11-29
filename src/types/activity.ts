@@ -1,6 +1,7 @@
 import type { GameProgress } from './game';
+import type { LessonProgress } from './lesson';
 
-export type ActivityKind = 'game' | 'story';
+export type ActivityKind = 'game' | 'story' | 'lesson';
 
 /** Only device-local progress; no names, recordings or personal profiles. */
 export interface ActivityProgress {
@@ -11,6 +12,7 @@ export interface ActivityProgress {
   updatedAt: number;
   /** Optional versioned game snapshot; validated against its question bank on restore. */
   game?: GameProgress;
+  lesson?: LessonProgress;
 }
 
 export function activityKey(kind: ActivityKind, id: string) {
@@ -18,14 +20,18 @@ export function activityKey(kind: ActivityKind, id: string) {
 }
 
 export function activityPath(kind: ActivityKind, id: string) {
-  return `/${kind === 'game' ? 'games' : 'stories'}/${encodeURIComponent(id)}`;
+  const section =
+    kind === 'game' ? 'games' : kind === 'lesson' ? 'learning' : 'stories';
+  return `/${section}/${encodeURIComponent(id)}`;
 }
 
 export function isActivityProgress(value: unknown): value is ActivityProgress {
   if (typeof value !== 'object' || value === null) return false;
   return (
     'kind' in value &&
-    (value.kind === 'game' || value.kind === 'story') &&
+    (value.kind === 'game' ||
+      value.kind === 'story' ||
+      value.kind === 'lesson') &&
     'id' in value &&
     typeof value.id === 'string' &&
     /^[a-z0-9-]+$/.test(value.id) &&

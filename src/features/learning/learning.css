@@ -1,0 +1,123 @@
+.learning-hub,
+.lesson-panel,
+.lesson-example,
+.lesson-options,
+.lesson-speech,
+.teacher-review {
+  display: grid;
+  gap: var(--space-3);
+  min-width: 0;
+}
+.lesson-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  align-content: start;
+}
+.lesson-panel .eyebrow {
+  margin: 0;
+}
+.lesson-panel ul {
+  margin: 0;
+  padding-inline-start: 1.5rem;
+}
+.lesson-panel progress {
+  width: 100%;
+  accent-color: var(--color-primary);
+}
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-3);
+}
+.lesson-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-3);
+}
+.lesson-filters select {
+  width: 100%;
+}
+.lesson-panel select {
+  width: 100%;
+  min-width: 0;
+}
+.lesson-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: var(--space-2);
+}
+.lesson-actions > *,
+.lesson-option > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.lesson-speech {
+  justify-items: start;
+  gap: var(--space-1);
+}
+.lesson-speech p:empty,
+.lesson-feedback:empty {
+  display: none;
+}
+.lesson-question {
+  min-width: 0;
+  margin: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--color-control-border);
+  border-radius: var(--radius-sm);
+}
+.lesson-question > * + * {
+  margin-top: var(--space-3);
+}
+.lesson-question legend {
+  padding: var(--space-1);
+  font-weight: 650;
+}
+.lesson-option {
+  display: grid;
+  gap: var(--space-2);
+}
+.lesson-example,
+.lesson-feedback,
+.lesson-review-note {
+  padding: var(--space-3);
+  background: var(--color-surface-soft);
+  border-radius: var(--radius-sm);
+}
+.lesson-feedback p + p {
+  margin-top: var(--space-2);
+}
+.teacher-check {
+  display: flex;
+  align-items: start;
+  gap: var(--space-2);
+  padding-block: var(--space-2);
+  min-height: var(--target-size);
+}
+.teacher-check input {
+  flex-shrink: 0;
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-top: 0.25rem;
+}
+.teacher-review input[type='text'],
+.teacher-review textarea {
+  width: 100%;
+  min-width: 0;
+  padding: var(--space-2);
+  background: var(--color-surface);
+  color: var(--color-text);
+  border: 1px solid var(--color-control-border);
+  border-radius: var(--radius-sm);
+}
+.teacher-review fieldset {
+  min-width: 0;
+  margin: 0;
+}
+.review-export {
+  width: 100%;
+  min-height: 14rem;
+}

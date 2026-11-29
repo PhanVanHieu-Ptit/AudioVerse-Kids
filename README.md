@@ -256,4 +256,8 @@ Các ca mới kiểm tra URL chuẩn, ID không tồn tại, redirect URL cũ, t
 | `src/app/routes.test.tsx`, `navigation.test.tsx`; `src/stores/activityStore.test.ts`; `src/lib/storage/activityRepository.test.ts`; `src/engines/game/toneGame.test.ts` | Unit/integration test                                                     |
 | `e2e/app.spec.ts`, `design-system.spec.ts`, `navigation.spec.ts`; `README.md`                                                                                           | Kiểm thử trình duyệt, accessibility và tài liệu bàn giao                  |
 
-Sau nhiệm vụ routing, thư viện đã có catalog, trang nghe/đọc theo cảnh, MP3 thật và tải audio ngoại tuyến qua audio engine dùng chung. Các route âm nhạc, học tập và giáo viên vẫn là màn hình nền tảng có trạng thái trống.
+Sau nhiệm vụ routing, thư viện đã có catalog, trang nghe/đọc theo cảnh, MP3 thật và tải audio ngoại tuyến qua audio engine dùng chung. Learning Hub và khu vực giáo viên đã có luồng học, chọn nội dung và rà soát trước khi bàn giao.
+
+## Learning Hub
+
+Learning Hub, lesson schema, LearningPlayer, QuizEngine, ProgressStore và Teacher Content Selector: xem [hướng dẫn triển khai và rà soát](docs/learning/README.md). Các bài mẫu đang chờ người phụ trách duyệt trước khi xuất hiện trong thư viện của trẻ.

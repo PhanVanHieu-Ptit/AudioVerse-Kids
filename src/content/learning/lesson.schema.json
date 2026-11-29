@@ -1,0 +1,269 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "revision",
+    "title",
+    "summary",
+    "topic",
+    "level",
+    "objectives",
+    "introduction",
+    "sections",
+    "questions",
+    "review"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "maxLength": 80
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "topic": {
+      "enum": [
+        "nature",
+        "math",
+        "language",
+        "science",
+        "music",
+        "daily-living",
+        "society"
+      ]
+    },
+    "level": {
+      "enum": [1, 2, 3]
+    },
+    "objectives": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      }
+    },
+    "introduction": {
+      "$ref": "#/$defs/speech"
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "content", "activity"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 80
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "content": {
+            "$ref": "#/$defs/speech"
+          },
+          "activity": {
+            "$ref": "#/$defs/speech"
+          },
+          "example": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["soundId", "description", "kind"],
+            "properties": {
+              "soundId": {
+                "enum": [
+                  "cat",
+                  "dog",
+                  "cow",
+                  "duck",
+                  "rooster",
+                  "bird",
+                  "frog",
+                  "bee",
+                  "beat",
+                  "do",
+                  "mi",
+                  "sol",
+                  "do-high"
+                ]
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "kind": {
+                "enum": ["recording", "synthesized"]
+              }
+            }
+          }
+        }
+      }
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "prompt",
+          "options",
+          "correctOptionId",
+          "explanation"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 80
+          },
+          "prompt": {
+            "$ref": "#/$defs/speech"
+          },
+          "options": {
+            "type": "array",
+            "minItems": 2,
+            "maxItems": 4,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["id", "label", "feedback"],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+                  "maxLength": 80
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "feedback": {
+                  "$ref": "#/$defs/speech"
+                }
+              }
+            }
+          },
+          "correctOptionId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "maxLength": 80
+          },
+          "explanation": {
+            "$ref": "#/$defs/speech"
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "revision",
+        "reviewer",
+        "reviewedAt",
+        "notes",
+        "contentHash",
+        "checks"
+      ],
+      "properties": {
+        "status": {
+          "enum": ["draft", "pending", "changes-requested", "approved"]
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reviewer": {
+          "type": "string"
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        },
+        "contentHash": {
+          "type": "string",
+          "pattern": "^$|^[a-f0-9]{64}$"
+        },
+        "checks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "accuracy",
+            "clarity",
+            "accessibility",
+            "audio",
+            "safety"
+          ],
+          "properties": {
+            "accuracy": {
+              "type": "boolean"
+            },
+            "clarity": {
+              "type": "boolean"
+            },
+            "accessibility": {
+              "type": "boolean"
+            },
+            "audio": {
+              "type": "boolean"
+            },
+            "safety": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$defs": {
+    "speech": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "audioSrc": {
+          "type": "string",
+          "pattern": "^/audio/[a-zA-Z0-9_./-]+\\.(mp3|wav|ogg)$"
+        }
+      }
+    }
+  }
+}

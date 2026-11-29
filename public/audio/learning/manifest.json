@@ -1,0 +1,2710 @@
+{
+  "schemaVersion": 1,
+  "kind": "pre-generated-synthetic-speech",
+  "language": "vi-VN",
+  "listeningReview": "pending",
+  "networkConnectionsBlockedDuringGeneration": true,
+  "profile": {
+    "provider": "VieNeu-TTS local",
+    "voice": "Thanh Bình",
+    "sdkVersion": "3.8.5",
+    "modelRevisions": {
+      "pnnbao-ump/VieNeu-TTS-v3-Turbo": "61b85e3d937fbbacb387714180e8182823512523",
+      "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano-ONNX": "ceff0d0749bfb3fa2d61149794ec6feef0d1e1ae"
+    },
+    "backend": "onnx",
+    "precision": "fp32",
+    "temperature": 0.8,
+    "seed": 20261123,
+    "sourceSampleRate": 48000,
+    "sampleRate": 24000,
+    "bitRate": "96k",
+    "normalization": "loudnorm=I=-20:TP=-3:LRA=7",
+    "applyWatermark": true,
+    "styleInstructionsSupported": false,
+    "revision": 1,
+    "sentencePauseMs": 260,
+    "endingPauseMs": 160
+  },
+  "assets": [
+    {
+      "id": "learning-06a3a5bad70fac0faf65",
+      "profileHash": "625bcf5058151cffe9bd17bbcea6edc7cfa969f6e9e60436cdff2d022744afd8",
+      "audioSha256": "877cb62b006455f9e60086310ec0aab026829dfd6bbc1b2f9f404796a286776c",
+      "bytes": 53036,
+      "durationSeconds": 4.331208,
+      "rms": 0.09565580636262894,
+      "peak": 0.6658459901809692,
+      "timeline": [
+        {
+          "cueId": "learning-06a3a5bad70fac0faf65:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.232875,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-06a3a5bad70fac0faf65:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.492875,
+          "durationSeconds": 1.6783125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-06a3a5bad70fac0faf65.625bcf5058151cff.v1.mp3",
+      "transcript": "Hôm nay chúng mình lắng nghe mèo và chó. Em có thể nghe lại bất cứ lúc nào.",
+      "transcriptSha256": "06a3a5bad70fac0faf654c797a8780daac5ff0a42c9113331bd534c1012c131c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-270563f23ed96831e09e",
+      "profileHash": "7722aea4e875c9171748b3268a4475d803c4a1ee20b8d4669d0241772cd26a9c",
+      "audioSha256": "d9f82a3200c866dda7cc69de701ee4e22acd245f0753d84900b2bd3f4e2a2c96",
+      "bytes": 61676,
+      "durationSeconds": 5.061167,
+      "rms": 0.09184524416923523,
+      "peak": 0.613844633102417,
+      "timeline": [
+        {
+          "cueId": "learning-270563f23ed96831e09e:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.3552916666666666,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-270563f23ed96831e09e:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.6152916666666666,
+          "durationSeconds": 1.6746041666666667,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-270563f23ed96831e09e:2",
+          "voice": "Thanh Bình",
+          "startSeconds": 3.5498958333333333,
+          "durationSeconds": 1.3512708333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-270563f23ed96831e09e.7722aea4e875c917.v1.mp3",
+      "transcript": "Mèo có thể kêu meo meo. Mỗi con mèo có giọng hơi khác nhau. Bản thu này là một ví dụ.",
+      "transcriptSha256": "270563f23ed96831e09e26efffe94e6e1641ec426d70fc269d931ba510c4f71f",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-b1da9ffbd5b3a522a1f0",
+      "profileHash": "8676a076b6eafde9cfcf255ebce448aab714fdf92942ee9bae77e78f40c5dc57",
+      "audioSha256": "1bb74839d09b371a232f8fc9d9e44d30a7b92970c2c48f14e4030db9c652eb53",
+      "bytes": 56780,
+      "durationSeconds": 4.649333,
+      "rms": 0.09288757294416428,
+      "peak": 0.6799151301383972,
+      "timeline": [
+        {
+          "cueId": "learning-b1da9ffbd5b3a522a1f0:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.8756041666666667,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-b1da9ffbd5b3a522a1f0:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 3.1356041666666665,
+          "durationSeconds": 1.3537083333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-b1da9ffbd5b3a522a1f0.8676a076b6eafde9.v1.mp3",
+      "transcript": "Em hãy nghe tiếng mèo, rồi thử nói lại bằng giọng của mình. Không cần bắt chước giống hệt.",
+      "transcriptSha256": "b1da9ffbd5b3a522a1f03036efc3e9705f639741f46c9f69e8cdac4871630b58",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-f8411668b67ea009b62a",
+      "profileHash": "d5cd8825b12101b0eece274ce022f9914d333095b832073eda832717dcf88e1e",
+      "audioSha256": "bed14859e8a6f1ce9ea3ba2b1eadfe3a878c29b4bea86efe933cd215dc1729b7",
+      "bytes": 52172,
+      "durationSeconds": 4.254417,
+      "rms": 0.08870572596788406,
+      "peak": 0.609722375869751,
+      "timeline": [
+        {
+          "cueId": "learning-f8411668b67ea009b62a:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1968125,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-f8411668b67ea009b62a:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.4568125,
+          "durationSeconds": 2.6376041666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-f8411668b67ea009b62a.d5cd8825b12101b0.v1.mp3",
+      "transcript": "Chó có thể sủa gâu gâu. Tiếng sủa cũng khác nhau giữa các con chó.",
+      "transcriptSha256": "f8411668b67ea009b62a6ddb1a3214fde002ce357fb7c4c0a53ebc1965570775",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-cb9a15144e45e8a33edd",
+      "profileHash": "178037a501cb2bae2e15c9382ea040af70b860b21dda85a287bce297f0bbcad0",
+      "audioSha256": "db36ab0e43c8b1ee76818483c95c5185be0a007f87ba083c81f17b9cc5bb1bdd",
+      "bytes": 55052,
+      "durationSeconds": 4.489958,
+      "rms": 0.0877673402428627,
+      "peak": 0.677489161491394,
+      "timeline": [
+        {
+          "cueId": "learning-cb9a15144e45e8a33edd:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9173125,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-cb9a15144e45e8a33edd:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.1773125,
+          "durationSeconds": 2.152458333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-cb9a15144e45e8a33edd.178037a501cb2bae.v1.mp3",
+      "transcript": "Nghe tiếng chó rồi so sánh với tiếng mèo. Em thấy âm nào ngắn hơn trong hai bản thu?",
+      "transcriptSha256": "cb9a15144e45e8a33eddc76431e81eafb6da79b320595f1eda8a219e4cbc2589",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-41f079804ba0fecab3b7",
+      "profileHash": "5adce86e2a1b3f95bceaa0c9013499f3572ab66fbe703759026dc6084ad34c64",
+      "audioSha256": "f3515dfab3551c2c385abd6fa18afc931c5a029a6c419c472fa451b9b3d8b76a",
+      "bytes": 32588,
+      "durationSeconds": 2.636292,
+      "rms": 0.08110436052083969,
+      "peak": 0.5501552820205688,
+      "timeline": [
+        {
+          "cueId": "learning-41f079804ba0fecab3b7:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.4762916666666666,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-41f079804ba0fecab3b7.5adce86e2a1b3f95.v1.mp3",
+      "transcript": "Tiếng meo meo thường gắn với con vật nào?",
+      "transcriptSha256": "41f079804ba0fecab3b7b67d1c9bf15cb2eb1a750b91a2bbc2a676539c3cec91",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-1783f3aec78762d32950",
+      "profileHash": "5ad7856d09b57a4e7f686a0e206d20b5fd11be3ae2fe699e1854f7add50c614b",
+      "audioSha256": "c6d4e7a3c832d5b7cc153757b089297b4c3a285172f2a4f7f6dbb59fbe5f669c",
+      "bytes": 9548,
+      "durationSeconds": 0.719917,
+      "rms": 0.08618784695863724,
+      "peak": 0.5411803722381592,
+      "timeline": [
+        {
+          "cueId": "learning-1783f3aec78762d32950:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.5599166666666666,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-1783f3aec78762d32950.5ad7856d09b57a4e.v1.mp3",
+      "transcript": "Mèo",
+      "transcriptSha256": "1783f3aec78762d329508fca9f321767aee41eb9a369b4804ad01bef57d15d86",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-1626e75f1699c355a69a",
+      "profileHash": "e218f7ad4b7854f726f61d5a3451b1a18c8cc67f985ad0c3100c6a493ee7cb55",
+      "audioSha256": "0b3b04d38470098770cd1f39cf99dbac8158c53eaf8d6ef149842e02b955708e",
+      "bytes": 37772,
+      "durationSeconds": 3.058167,
+      "rms": 0.08969645947217941,
+      "peak": 0.6772710084915161,
+      "timeline": [
+        {
+          "cueId": "learning-1626e75f1699c355a69a:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.6399791666666667,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-1626e75f1699c355a69a:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 0.8999791666666667,
+          "durationSeconds": 1.9981875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-1626e75f1699c355a69a.e218f7ad4b7854f7.v1.mp3",
+      "transcript": "Đúng rồi. Em hãy nghe phần giải thích để nhớ thêm nhé.",
+      "transcriptSha256": "1626e75f1699c355a69a1fb107b91a34158f6accd1a2814d003a9c8e5f9fdeb9",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-55b6e324b804916fcc30",
+      "profileHash": "0a536b7656410580c49cefaf7af4b67ef81c8592af134e96263695710fa68c5a",
+      "audioSha256": "97c7f0950b9952c0e3a059c87a3d34a4adbc1538f5b56420fa8caa48d8a3c062",
+      "bytes": 10412,
+      "durationSeconds": 0.788708,
+      "rms": 0.09394936263561249,
+      "peak": 0.39105111360549927,
+      "timeline": [
+        {
+          "cueId": "learning-55b6e324b804916fcc30:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.6287083333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-55b6e324b804916fcc30.0a536b7656410580.v1.mp3",
+      "transcript": "Chó",
+      "transcriptSha256": "55b6e324b804916fcc30beaf431477eb854b186b68db8831d3947fba08738cbb",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-efbb836b852dfc320f10",
+      "profileHash": "7850f2a06448eec0911997f8757d36e899c6e85b0d8050c46127872b1c550a5b",
+      "audioSha256": "9e7498b6814394f58dc00b169c660508fd6a40c1766a05437f3a21956e11c713",
+      "bytes": 58796,
+      "durationSeconds": 4.809292,
+      "rms": 0.08307699859142303,
+      "peak": 0.6667376160621643,
+      "timeline": [
+        {
+          "cueId": "learning-efbb836b852dfc320f10:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.4350208333333334,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-efbb836b852dfc320f10:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.6950208333333334,
+          "durationSeconds": 2.95425,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-efbb836b852dfc320f10.7850f2a06448eec0.v1.mp3",
+      "transcript": "Chưa đúng lần này. Em có thể nghe giải thích và thử lại, không giới hạn số lần.",
+      "transcriptSha256": "efbb836b852dfc320f10d306d6f27bac7f602e9cb4358eac6dd4ba3ebdadb5a7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-aa54e6d337a94f08c208",
+      "profileHash": "af11323884b2e212e028ffc1c2d2dd3ceae8971bfcace001b0a93569aaedc229",
+      "audioSha256": "7c30fdc17c8a8c459aeb683d0f330df5e3d6e356cc1739661a406ce79bd6b9ec",
+      "bytes": 32588,
+      "durationSeconds": 2.635958,
+      "rms": 0.09293445199728012,
+      "peak": 0.5288161635398865,
+      "timeline": [
+        {
+          "cueId": "learning-aa54e6d337a94f08c208:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.4759583333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-aa54e6d337a94f08c208.af11323884b2e212.v1.mp3",
+      "transcript": "Mèo thường kêu meo meo; chó thường sủa gâu gâu.",
+      "transcriptSha256": "aa54e6d337a94f08c2089dc6a8a415b45bfe83608424798becd2ca254ecfbca1",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-93e9682f7189a94267a9",
+      "profileHash": "5717d816b4a4aef9d43d480da71635704ffcfb0a5096ec000b12bbc8750262c1",
+      "audioSha256": "d5ce1e5e2ae79880d9af329e380b5c0136964407750f923eed48d47896f98e99",
+      "bytes": 29708,
+      "durationSeconds": 2.395208,
+      "rms": 0.09380006045103073,
+      "peak": 0.5341076850891113,
+      "timeline": [
+        {
+          "cueId": "learning-93e9682f7189a94267a9:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.2351875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-93e9682f7189a94267a9.5717d816b4a4aef9.v1.mp3",
+      "transcript": "Hai con mèo có luôn kêu giống hệt nhau không?",
+      "transcriptSha256": "93e9682f7189a94267a9abc049149a4c0992008a6aeb33bff09cfd2357d3ba47",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-9776b3cf41cde114237c",
+      "profileHash": "9072adf075605fc834feea114c1dc545eb673c1a212f8c710d6d4502e4aeef4b",
+      "audioSha256": "e149742c363d362ab07fddbf234e35631ba358d927847faea93b72b1e1c7c8ad",
+      "bytes": 14444,
+      "durationSeconds": 1.113833,
+      "rms": 0.0870940312743187,
+      "peak": 0.6040077209472656,
+      "timeline": [
+        {
+          "cueId": "learning-9776b3cf41cde114237c:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.9538125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-9776b3cf41cde114237c.9072adf075605fc8.v1.mp3",
+      "transcript": "Luôn giống hệt nhau",
+      "transcriptSha256": "9776b3cf41cde114237c36caf473759a8184cbecccf0742a3cea0238d2672d99",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-56b65151ede567767c1d",
+      "profileHash": "d6cdad4feba33621241aab7eca5da9e60ef9bb3700a936a8ec34ba1d3f8e0b2e",
+      "audioSha256": "755c57caad74e8baf79680cf123b683340d94dbca52abcad7f5d60258bb4926f",
+      "bytes": 22220,
+      "durationSeconds": 1.755125,
+      "rms": 0.08565287292003632,
+      "peak": 0.5178114771842957,
+      "timeline": [
+        {
+          "cueId": "learning-56b65151ede567767c1d:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.595125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-56b65151ede567767c1d.d6cdad4feba33621.v1.mp3",
+      "transcript": "Không, giọng có thể khác nhau",
+      "transcriptSha256": "56b65151ede567767c1d5a91291381b4a5802e48733737726cbed0907d54ec40",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c5804d7a2ba71f5f9d8e",
+      "profileHash": "76a7e764145bb36de425c2e63b5cb602bc4a9b78e269975e9684cb4fb5a86483",
+      "audioSha256": "ccc0aa71914eea2b9cd6ccd9b373d86423766e96ebca24b461b82e61f17b3a35",
+      "bytes": 45260,
+      "durationSeconds": 3.692458,
+      "rms": 0.09371618181467056,
+      "peak": 0.6224071383476257,
+      "timeline": [
+        {
+          "cueId": "learning-c5804d7a2ba71f5f9d8e:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9147083333333332,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-c5804d7a2ba71f5f9d8e:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.1747083333333332,
+          "durationSeconds": 1.35775,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c5804d7a2ba71f5f9d8e.76a7e764145bb36d.v1.mp3",
+      "transcript": "Các con mèo có thể có giọng khác nhau. Bản thu chỉ là một ví dụ.",
+      "transcriptSha256": "c5804d7a2ba71f5f9d8eb66553841948ff6f33492d4071ab79c3518768bd374e",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-27fdb1102d20849138b4",
+      "profileHash": "a646bb43e31e51ae9b7a7b2c1cd66ba5a781360daac54cbf3ee078c6bf4b17a2",
+      "audioSha256": "58bc97ba1f0001c96749a714c1f1e8a049ed9ef2588927ce346e4d5c0401ab69",
+      "bytes": 53900,
+      "durationSeconds": 4.412125,
+      "rms": 0.08806680142879486,
+      "peak": 0.6628270745277405,
+      "timeline": [
+        {
+          "cueId": "learning-27fdb1102d20849138b4:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1181875,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-27fdb1102d20849138b4:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.3781875,
+          "durationSeconds": 2.8739166666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-27fdb1102d20849138b4.a646bb43e31e51ae.v1.mp3",
+      "transcript": "Em đã hoàn thành bài học. Em có thể học lại hoặc tự chọn một chủ đề, cấp độ khác.",
+      "transcriptSha256": "27fdb1102d20849138b43dde49e101e541906dad7908d24dd0e585537365029c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-1a4bda2249fcef68ad0e",
+      "profileHash": "fe4de1f61014ccd14b7a6639e7c2d0902f029c8c955bcf5af32db82ed71aeca9",
+      "audioSha256": "b15186ccf64a07c519b6c1edc98b344e57d8f24a16ce86e741176bc08c3f4c8e",
+      "bytes": 58796,
+      "durationSeconds": 4.808542,
+      "rms": 0.09091456234455109,
+      "peak": 0.6376014351844788,
+      "timeline": [
+        {
+          "cueId": "learning-1a4bda2249fcef68ad0e:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.6754375,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-1a4bda2249fcef68ad0e:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.9354375,
+          "durationSeconds": 2.7130833333333335,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-1a4bda2249fcef68ad0e.fe4de1f61014ccd1.v1.mp3",
+      "transcript": "Chúng mình sẽ đếm một, hai, ba. Em có thể đếm bằng lời hoặc dùng ba đồ vật quen thuộc.",
+      "transcriptSha256": "1a4bda2249fcef68ad0eb18eb8977f96561d7ca6460edc8f0accab830d6c25be",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-ba290bfa61312e5272ec",
+      "profileHash": "faa9cac178695fde8f8eb5bc19155b2971d6be54dc7822bdb8b1d5e559bd1e45",
+      "audioSha256": "327700d19301ac77ebeb58027217d136cc26457457a591455f867f311fc747dc",
+      "bytes": 59948,
+      "durationSeconds": 4.917333,
+      "rms": 0.09070609509944916,
+      "peak": 0.5552124381065369,
+      "timeline": [
+        {
+          "cueId": "learning-ba290bfa61312e5272ec:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.8774375,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-ba290bfa61312e5272ec:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.1374375,
+          "durationSeconds": 1.3599791666666667,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-ba290bfa61312e5272ec:2",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.757416666666667,
+          "durationSeconds": 1.9998958333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-ba290bfa61312e5272ec.faa9cac178695fde.v1.mp3",
+      "transcript": "Một tiếng gõ là một. Thêm một tiếng nữa là hai. Thêm một tiếng nữa là ba.",
+      "transcriptSha256": "ba290bfa61312e5272ec858ebc5d17772d244540b37b18c82cfa98a96cec507c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-d55ed5b803b59be55f0f",
+      "profileHash": "6cb34e414d26daf875611b45c6ed0834999866595e28c8c62046c57400af4963",
+      "audioSha256": "b633b3455c8edb88a64ff35c997f8ef5e894393f8b9c93e8855175185643c1b9",
+      "bytes": 57932,
+      "durationSeconds": 4.736167,
+      "rms": 0.09090889245271683,
+      "peak": 0.6617141366004944,
+      "timeline": [
+        {
+          "cueId": "learning-d55ed5b803b59be55f0f:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.4784166666666665,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-d55ed5b803b59be55f0f:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.7384166666666667,
+          "durationSeconds": 1.83775,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-d55ed5b803b59be55f0f.6cb34e414d26daf8.v1.mp3",
+      "transcript": "Nhấn nghe tiếng gõ ba lần, mỗi lần đếm thêm một. Em cũng có thể tự gõ nhẹ lên bàn.",
+      "transcriptSha256": "d55ed5b803b59be55f0fea1727c56e0743baa891427711e0acdee23c3ee06d22",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-a446f581f80b1689f799",
+      "profileHash": "5b16a2e4234e2e23ad35838f975a4a16a0af072cd3b688b8b46ca96200458e74",
+      "audioSha256": "140a04ea8ea8105b7e0d21ed685f1b1877b25f853483589fb91a3c32d7d26c76",
+      "bytes": 28844,
+      "durationSeconds": 2.317417,
+      "rms": 0.09362436085939407,
+      "peak": 0.5963366627693176,
+      "timeline": [
+        {
+          "cueId": "learning-a446f581f80b1689f799:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.1574166666666668,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-a446f581f80b1689f799.5b16a2e4234e2e23.v1.mp3",
+      "transcript": "Em đếm một, hai, rồi đến số nào?",
+      "transcriptSha256": "a446f581f80b1689f799a874881501f964047a61b90c91a3814e7c17cd99984c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c009dd0512362578d0b1",
+      "profileHash": "d5885c753af78eb9d6f22e8d032db0831989dbaf089bb6e1e2c1149e5c2f8216",
+      "audioSha256": "4db5856555a0d862eca721d780cf0c884914d5a1f9a6aea17219257c3ba88589",
+      "bytes": 12428,
+      "durationSeconds": 0.951375,
+      "rms": 0.052515897899866104,
+      "peak": 0.6595848798751831,
+      "timeline": [
+        {
+          "cueId": "learning-c009dd0512362578d0b1:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.791375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c009dd0512362578d0b1.d5885c753af78eb9.v1.mp3",
+      "transcript": "Ba",
+      "transcriptSha256": "c009dd0512362578d0b1b1df5cbbc66f43c8b365a58cdde77e4c9c9033212662",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-3e772a4d94738d9f305d",
+      "profileHash": "14367e5a7e0e9f1bde9987f50dabf54512773107bb54d51c79144af285ed56ff",
+      "audioSha256": "7d00d7e2f62aa8e337dfa35d867d3dbf4ad6fdbc1342a3bee536fd1e299419e6",
+      "bytes": 8684,
+      "durationSeconds": 0.628,
+      "rms": 0.09367966651916504,
+      "peak": 0.6050033569335938,
+      "timeline": [
+        {
+          "cueId": "learning-3e772a4d94738d9f305d:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.468,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-3e772a4d94738d9f305d.14367e5a7e0e9f1b.v1.mp3",
+      "transcript": "Một",
+      "transcriptSha256": "3e772a4d94738d9f305d18e0a9f60c13cfb9c8f4c6fe5fb7a1e4dea8803c8af7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-9143e97e43b2e2e93dc6",
+      "profileHash": "75ef25dc4b38909623971530e716787d69c0c13bd19e747223dd09ab3f0879a0",
+      "audioSha256": "96cc933edf8c1db87bb7577de09793adf59ecb1b529cb3d37852969d125c3557",
+      "bytes": 30572,
+      "durationSeconds": 2.46925,
+      "rms": 0.09727625548839569,
+      "peak": 0.6161361932754517,
+      "timeline": [
+        {
+          "cueId": "learning-9143e97e43b2e2e93dc6:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.30925,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-9143e97e43b2e2e93dc6.75ef25dc4b389096.v1.mp3",
+      "transcript": "Sau số hai là số ba khi đếm tăng từng đơn vị.",
+      "transcriptSha256": "9143e97e43b2e2e93dc6f0f9679d13a499ca81ef4aa97d13838f567722abe85c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-f48935c028fc6eac7664",
+      "profileHash": "a91a1dd09099435df3bf144a5440485cc9aa02e3704442b66ea42589ba0abbe1",
+      "audioSha256": "e999bc6abe345e88b659c5e2b98496cfac8a348ab02abc8536d45e1b97333254",
+      "bytes": 31724,
+      "durationSeconds": 2.557958,
+      "rms": 0.09908176213502884,
+      "peak": 0.5774298906326294,
+      "timeline": [
+        {
+          "cueId": "learning-f48935c028fc6eac7664:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.3979375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-f48935c028fc6eac7664.a91a1dd09099435d.v1.mp3",
+      "transcript": "Hai đồ vật, thêm một đồ vật là mấy đồ vật?",
+      "transcriptSha256": "f48935c028fc6eac76643e97ab4fc2ef14b6e593202ff74d589e7140449622a4",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-be663953831b3e269fcf",
+      "profileHash": "3715f2c7241c5c26273845953598fb0da8e20498708ca32e3d2e588f3356cc41",
+      "audioSha256": "d925bada1d22248d300b5347bdb2df434cbc11c5c61426f4f92a461a0568344e",
+      "bytes": 10700,
+      "durationSeconds": 0.796083,
+      "rms": 0.0729096308350563,
+      "peak": 0.6521924138069153,
+      "timeline": [
+        {
+          "cueId": "learning-be663953831b3e269fcf:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.6360833333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-be663953831b3e269fcf.3715f2c7241c5c26.v1.mp3",
+      "transcript": "Hai đồ vật",
+      "transcriptSha256": "be663953831b3e269fcf430fb0c60973226a53662488ccdd8e8c28269c247e9b",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-0489e6a23faf93c43ecf",
+      "profileHash": "cb4cb479b6f105761f1dc2d2d43bbfe597659d4cd3885cdf1e2476913880653a",
+      "audioSha256": "884fae3902b8541d7007038dedb203dd6eaacafdd5a21b67a1ade78b43ff36e8",
+      "bytes": 11564,
+      "durationSeconds": 0.871875,
+      "rms": 0.08401574939489365,
+      "peak": 0.5835603475570679,
+      "timeline": [
+        {
+          "cueId": "learning-0489e6a23faf93c43ecf:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.711875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-0489e6a23faf93c43ecf.cb4cb479b6f10576.v1.mp3",
+      "transcript": "Ba đồ vật",
+      "transcriptSha256": "0489e6a23faf93c43ecfd2b5c4bcc366f9e87144344b46fd5fcdb7f313b51e77",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-289e2b598ae35dc1aeab",
+      "profileHash": "d951d24f2636d14b01671544ce23dd1199e2505a5e1fc4abcb2b7feaf6c1ade7",
+      "audioSha256": "989739da3e7f692faaa5aed4dc978aa92eea162bc7fefcc9685ad86b46554111",
+      "bytes": 32588,
+      "durationSeconds": 2.633792,
+      "rms": 0.08534356206655502,
+      "peak": 0.5903182029724121,
+      "timeline": [
+        {
+          "cueId": "learning-289e2b598ae35dc1aeab:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.4737708333333335,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-289e2b598ae35dc1aeab.d951d24f2636d14b.v1.mp3",
+      "transcript": "Đếm tiếp từ hai thêm một lần được ba.",
+      "transcriptSha256": "289e2b598ae35dc1aeab1c9d4bfea00658119df714bc8e9140389b001283d325",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-eeb8ed6883f7c3ab5e00",
+      "profileHash": "02ac326ac9a85b8b3be014e49b3c260b875b7998ea3d5a2f14a2d93312169fca",
+      "audioSha256": "f241d1ee81bfc3e83cac9a10b63557074da54a2e057f73266afa232a465b168e",
+      "bytes": 53900,
+      "durationSeconds": 4.406,
+      "rms": 0.08633407205343246,
+      "peak": 0.6519832611083984,
+      "timeline": [
+        {
+          "cueId": "learning-eeb8ed6883f7c3ab5e00:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.7532916666666667,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-eeb8ed6883f7c3ab5e00:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.0132916666666665,
+          "durationSeconds": 2.2326875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-eeb8ed6883f7c3ab5e00.02ac326ac9a85b8b.v1.mp3",
+      "transcript": "Hôm nay em tập lời chào và lời cảm ơn. Em có thể tự nói hoặc nghe lại ví dụ.",
+      "transcriptSha256": "eeb8ed6883f7c3ab5e0052c7bdd8bfe3e3d73cbc407508a87b099db1775f92ad",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-6c259fe479346c759b7b",
+      "profileHash": "4d9a9d47d93483089d1217550c6746f2f0f37f2a4306c747578435f627fe0f85",
+      "audioSha256": "23df5a9d5fc2fee54338f1a4a62e71c4801936a8ef8841d72b610e552b9ecd40",
+      "bytes": 64556,
+      "durationSeconds": 5.29,
+      "rms": 0.08771806210279465,
+      "peak": 0.6667625308036804,
+      "timeline": [
+        {
+          "cueId": "learning-6c259fe479346c759b7b:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.1518125,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-6c259fe479346c759b7b:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.4118125,
+          "durationSeconds": 2.7181875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-6c259fe479346c759b7b.4d9a9d47d9348308.v1.mp3",
+      "transcript": "Khi gặp bạn, em có thể nói: Chào bạn! Khi được giúp đỡ, em có thể nói: Mình cảm ơn bạn.",
+      "transcriptSha256": "6c259fe479346c759b7b8de22e294f3f7b8cd657365c687001471df562c075ad",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-f7e3b4665f1aebc30626",
+      "profileHash": "0534f805ee1ea15aef51af6ae784ebd514ab7be24297c0519a87aa9795f32698",
+      "audioSha256": "1f62f271d8b5cb97360dc738f2be37a96ba5a37c766900741c51e151491b7411",
+      "bytes": 55916,
+      "durationSeconds": 4.561958,
+      "rms": 0.08921170979738235,
+      "peak": 0.6515081524848938,
+      "timeline": [
+        {
+          "cueId": "learning-f7e3b4665f1aebc30626:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.0698541666666666,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-f7e3b4665f1aebc30626:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.329854166666667,
+          "durationSeconds": 2.0704375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-f7e3b4665f1aebc30626.0534f805ee1ea15a.v1.mp3",
+      "transcript": "Thử nói một lời chào theo cách em thích. Nếu cần thêm thời gian, em hãy tạm dừng.",
+      "transcriptSha256": "f7e3b4665f1aebc30626934b7d7b87e43e37896305052b668de3d93b23950362",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-7298692b725044972e80",
+      "profileHash": "aa829497bc8e550b6000aefa57c5c1ab15aa96729f0f309426882400bbc902c6",
+      "audioSha256": "a6a8837d329b9b1bf88f4a6fde2568364f07662252509ffed45a0807064af66f",
+      "bytes": 26828,
+      "durationSeconds": 2.154333,
+      "rms": 0.09124279022216797,
+      "peak": 0.6419717669487,
+      "timeline": [
+        {
+          "cueId": "learning-7298692b725044972e80:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9943333333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-7298692b725044972e80.aa829497bc8e550b.v1.mp3",
+      "transcript": "Khi gặp một bạn, em có thể nói gì?",
+      "transcriptSha256": "7298692b725044972e8052614cdcbe27eb099621a59e6cccdb42d12e7823291d",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-1d05bfbe09707b43e497",
+      "profileHash": "00a6453c349068260c00624162999eed56c800218aa74a00aab6a74535de8415",
+      "audioSha256": "8ae168da1fa6a1ba92ede5b3b4749b97475b803d341760d37157713da84bca56",
+      "bytes": 18188,
+      "durationSeconds": 1.434042,
+      "rms": 0.08472703397274017,
+      "peak": 0.6246258616447449,
+      "timeline": [
+        {
+          "cueId": "learning-1d05bfbe09707b43e497:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.2740208333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-1d05bfbe09707b43e497.00a6453c34906826.v1.mp3",
+      "transcript": "Chào bạn!",
+      "transcriptSha256": "1d05bfbe09707b43e4978d3a6a0473f2f1d2f9c18d1297212a9cda202a029c5d",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-ffe55a45958aba7acd2e",
+      "profileHash": "bc787775c4e5174859a9db67b7b55dcffab4519988bb67908b8b23f04ca86e46",
+      "audioSha256": "499459d547ea949f6fd23b5cf7baa24dd606bcc19c273dcd277c64c1c688f75e",
+      "bytes": 11564,
+      "durationSeconds": 0.873083,
+      "rms": 0.06720098853111267,
+      "peak": 0.6726698875427246,
+      "timeline": [
+        {
+          "cueId": "learning-ffe55a45958aba7acd2e:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.7130625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-ffe55a45958aba7acd2e.bc787775c4e51748.v1.mp3",
+      "transcript": "Tạm biệt!",
+      "transcriptSha256": "ffe55a45958aba7acd2e420beb048fba6dfe756e215a34885070698496798739",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c85cc380b1b8ac03adce",
+      "profileHash": "930f187951c1c5127faf55d5096bfb65dfad5e17eb20c385b0b959ad1852c3ea",
+      "audioSha256": "506dbf391cf14266d26d35c9980be7801860909c5cdb1f028f4c88ee20bf3fb6",
+      "bytes": 34604,
+      "durationSeconds": 2.795167,
+      "rms": 0.09240910410881042,
+      "peak": 0.6708400249481201,
+      "timeline": [
+        {
+          "cueId": "learning-c85cc380b1b8ac03adce:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.6351666666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c85cc380b1b8ac03adce.930f187951c1c512.v1.mp3",
+      "transcript": "Chào bạn là một cách mở đầu cuộc trò chuyện.",
+      "transcriptSha256": "c85cc380b1b8ac03adcefb4ca3671a980b8f3259bdfa170c563b92f5161940cf",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-733a19a7c999c419ac33",
+      "profileHash": "cb4b73a8fd8f33c1370fcfdf6c09af513360c562efa4420f87ff0af8fbeae3b9",
+      "audioSha256": "ba45287171ff6245ccbe4bf5dfee238bac51dc8efead76918a3f19ee103be02f",
+      "bytes": 40652,
+      "durationSeconds": 3.2905,
+      "rms": 0.08944061398506165,
+      "peak": 0.6762655973434448,
+      "timeline": [
+        {
+          "cueId": "learning-733a19a7c999c419ac33:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.8365625,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-733a19a7c999c419ac33:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.0965625,
+          "durationSeconds": 1.0339375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-733a19a7c999c419ac33.cb4b73a8fd8f33c1.v1.mp3",
+      "transcript": "Bạn đưa giúp em quyển sách. Em có thể nói gì?",
+      "transcriptSha256": "733a19a7c999c419ac33cabd62c2c732e9250fc4c2f1d7075d1f2d3444c2d406",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-9a97488f20ae7724eb32",
+      "profileHash": "980709145052aa13fec5a82b7e2ee850032286224e8f9f0e1c06ede881cadeab",
+      "audioSha256": "51d08228e5a82cf518115e1d99ef62e7c0e5ef988e5e57cdba8bc94015fe39ac",
+      "bytes": 16460,
+      "durationSeconds": 1.275833,
+      "rms": 0.08820194751024246,
+      "peak": 0.4551028907299042,
+      "timeline": [
+        {
+          "cueId": "learning-9a97488f20ae7724eb32:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1158125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-9a97488f20ae7724eb32.980709145052aa13.v1.mp3",
+      "transcript": "Mình chưa nghe rõ.",
+      "transcriptSha256": "9a97488f20ae7724eb32158a8b72ddf584fb3e0479c2fe0606ec31f490fa7521",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-ebde75921497b93da269",
+      "profileHash": "51a5f93f73b6842486b9f1a01a945bbaccd2b9569b88d691958c3871e117a7cd",
+      "audioSha256": "5caf5961685433611a61fd470b9f30097e7b547b51650a6e41745e4d690c4a35",
+      "bytes": 16460,
+      "durationSeconds": 1.274958,
+      "rms": 0.07346083968877792,
+      "peak": 0.4728037416934967,
+      "timeline": [
+        {
+          "cueId": "learning-ebde75921497b93da269:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1149375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-ebde75921497b93da269.51a5f93f73b68424.v1.mp3",
+      "transcript": "Mình cảm ơn bạn.",
+      "transcriptSha256": "ebde75921497b93da26995355554c37783c7ab6b41c0c83afdf8809f77b41804",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-6d49a3193b5fec12546d",
+      "profileHash": "f8f6f31a7762f0d0510190a0ceb0a96d89b20dc46b8aef01a9f11b4e5ce6933c",
+      "audioSha256": "b335a2cecb44a1f3cd89b4eef451a478d8fbb6ea0c053262483b7bc5481c0071",
+      "bytes": 38348,
+      "durationSeconds": 3.117375,
+      "rms": 0.09273523837327957,
+      "peak": 0.6746974587440491,
+      "timeline": [
+        {
+          "cueId": "learning-6d49a3193b5fec12546d:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.9573541666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-6d49a3193b5fec12546d.f8f6f31a7762f0d0.v1.mp3",
+      "transcript": "Lời cảm ơn cho bạn biết em trân trọng sự giúp đỡ.",
+      "transcriptSha256": "6d49a3193b5fec12546d98c381c35af60dcfc35ff1239a19ed380c94d0fe0b7e",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-7ce400559b09d3c14ce5",
+      "profileHash": "3d347dd567d4cdf2c730b31f582d032aac2287360135ea7da893c156079a9022",
+      "audioSha256": "d3a8021204cfaadd0aec17daa51e35c54c6ead5501ddfac336bf0179b46becc8",
+      "bytes": 50156,
+      "durationSeconds": 4.089,
+      "rms": 0.09145081788301468,
+      "peak": 0.6255089044570923,
+      "timeline": [
+        {
+          "cueId": "learning-7ce400559b09d3c14ce5:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.5943541666666667,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-7ce400559b09d3c14ce5:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.8543541666666667,
+          "durationSeconds": 2.074625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-7ce400559b09d3c14ce5.3d347dd567d4cdf2.v1.mp3",
+      "transcript": "Chúng mình tìm hiểu một tiếng gõ. Em chỉ cần lắng nghe; không cần nhìn hình.",
+      "transcriptSha256": "7ce400559b09d3c14ce59e6fa55842d27fb6c5ce3f268fa4c7660cccc8987d12",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-f0494442bd9fb903b733",
+      "profileHash": "139b2a28d0e842562e147f6c13448f8c1c8c1d6bfd061b9d972afc98240bf960",
+      "audioSha256": "de6d19ef9c2f14648b5f9ad3a75ffb10d893e56f6f1cc44b8052a45b4a21c04c",
+      "bytes": 66284,
+      "durationSeconds": 5.446542,
+      "rms": 0.09202076494693756,
+      "peak": 0.6504254341125488,
+      "timeline": [
+        {
+          "cueId": "learning-f0494442bd9fb903b733:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.276,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-f0494442bd9fb903b733:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 3.536,
+          "durationSeconds": 1.7505416666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-f0494442bd9fb903b733.139b2a28d0e84256.v1.mp3",
+      "transcript": "Khi em gõ nhẹ lên mặt bàn, mặt bàn rung và tạo ra âm thanh. Rung động truyền qua không khí đến tai.",
+      "transcriptSha256": "f0494442bd9fb903b73328c653153408be64f73317ee66720d2caef08880e19f",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-4179e75930332520b0c4",
+      "profileHash": "9f49844f305e287a5f30cbf9b2897f6f5c764f8bccf24aac89c8ca547f776670",
+      "audioSha256": "174057ba30b635043802a7a1b631bc9ad729015425275140a26e4996df71957d",
+      "bytes": 91628,
+      "durationSeconds": 7.542667,
+      "rms": 0.09028159081935883,
+      "peak": 0.648683488368988,
+      "timeline": [
+        {
+          "cueId": "learning-4179e75930332520b0c4:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9960208333333334,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-4179e75930332520b0c4:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.2560208333333334,
+          "durationSeconds": 3.3518541666666666,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-4179e75930332520b0c4:2",
+          "voice": "Thanh Bình",
+          "startSeconds": 5.867875,
+          "durationSeconds": 1.5147916666666668,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-4179e75930332520b0c4.9f49844f305e287a.v1.mp3",
+      "transcript": "Gõ nhẹ một lần lên bàn. Nếu thấy thoải mái, em có thể đặt tay còn lại lên bàn để cảm nhận. Không gõ mạnh hoặc gõ gần tai.",
+      "transcriptSha256": "4179e75930332520b0c40c15a6e8a8a03456ffa2de0632b1ad49c59baa701a4d",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-09304512d60a30e2fdc6",
+      "profileHash": "0a9a384c53dfcdef5d14d54ed334c84a4cf90626f989ad3ade3c9e81ad49f917",
+      "audioSha256": "5c09ad06944c3dbb27aa7841f649d556b9b99b7dda2574cf5bb034404bbedb55",
+      "bytes": 35468,
+      "durationSeconds": 2.878583,
+      "rms": 0.09424038976430893,
+      "peak": 0.6433699727058411,
+      "timeline": [
+        {
+          "cueId": "learning-09304512d60a30e2fdc6:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.7185625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-09304512d60a30e2fdc6.0a9a384c53dfcdef.v1.mp3",
+      "transcript": "Khi gõ nhẹ lên bàn, điều gì giúp tạo ra âm thanh?",
+      "transcriptSha256": "09304512d60a30e2fdc6b02be9529c58ae51c8170d8f6cd4fe91b8a0e7fbcadf",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-74f65ffcab8a1a7d903d",
+      "profileHash": "372f26dfc9b814e059729ae02763cb72a6b6530baff85321d804949044f8080d",
+      "audioSha256": "8c001439e760fa303695d7dd95a6060229bec029043a1d998765cc200ab7cdd6",
+      "bytes": 11564,
+      "durationSeconds": 0.871792,
+      "rms": 0.08891621977090836,
+      "peak": 0.5820020437240601,
+      "timeline": [
+        {
+          "cueId": "learning-74f65ffcab8a1a7d903d:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.7117708333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-74f65ffcab8a1a7d903d.372f26dfc9b814e0.v1.mp3",
+      "transcript": "Mặt bàn rung",
+      "transcriptSha256": "74f65ffcab8a1a7d903df1d9b42aecedcacf33db1a83985af39e0b2d7732a61c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c509b27d5efe45befee2",
+      "profileHash": "505e1aee11e6c9ae2f78bad1283821b36f196b92ae08de9581b16371e9a4bf4d",
+      "audioSha256": "6d6a347755518a4b86cdfd61298212352cbb2991ddf92e53cec5f227b2432ff5",
+      "bytes": 13580,
+      "durationSeconds": 1.034458,
+      "rms": 0.07484199851751328,
+      "peak": 0.6746770739555359,
+      "timeline": [
+        {
+          "cueId": "learning-c509b27d5efe45befee2:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.8744583333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c509b27d5efe45befee2.505e1aee11e6c9ae.v1.mp3",
+      "transcript": "Mặt bàn đổi màu",
+      "transcriptSha256": "c509b27d5efe45befee2db78b96ca2bdb2b3c21148a2f7e78d9526ebc4e20c8d",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-a3929fc82e7bd987043c",
+      "profileHash": "bb2f2cb703a3d54ce0c118b21ac074f5d6110eadb8d3f8e00fa200d219cfeb30",
+      "audioSha256": "5231a92e3eb8bf3974ea3d0370bd477d9a80cb02edc69f5475ad01149f4656cd",
+      "bytes": 33740,
+      "durationSeconds": 2.730458,
+      "rms": 0.08630350232124329,
+      "peak": 0.6726992130279541,
+      "timeline": [
+        {
+          "cueId": "learning-a3929fc82e7bd987043c:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.9548333333333333,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-a3929fc82e7bd987043c:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.2148333333333334,
+          "durationSeconds": 1.355625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-a3929fc82e7bd987043c.bb2f2cb703a3d54c.v1.mp3",
+      "transcript": "Gõ làm mặt bàn rung. Rung động tạo ra âm thanh.",
+      "transcriptSha256": "a3929fc82e7bd987043c52940f2258288c926741acb5ff0688e1abda9c7223f7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-6f709ee0830f10ee4396",
+      "profileHash": "1c8d4ac2287edc722017e64a691538bf389d451f6d4ee477f5392c4c81e5048a",
+      "audioSha256": "0129fd7a0ed0319c41fc4b64a7a3ae8906e1585f9c351177113f1f0bd96b2107",
+      "bytes": 26828,
+      "durationSeconds": 2.157958,
+      "rms": 0.09633951634168625,
+      "peak": 0.6452066898345947,
+      "timeline": [
+        {
+          "cueId": "learning-6f709ee0830f10ee4396:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9979375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-6f709ee0830f10ee4396.1c8d4ac2287edc72.v1.mp3",
+      "transcript": "Em nên thực hiện hoạt động như thế nào?",
+      "transcriptSha256": "6f709ee0830f10ee4396a8fe3537760e576432c3519dac917c0674b479a8fb4d",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-2dedf18cf98bb277c0ac",
+      "profileHash": "a2ad5d0f5d0a7a7dbbc3711768c1daa19c0ab1aefa668b7f0d9db90b10afdc39",
+      "audioSha256": "b9e7a8ee1c6064331ac044e3e7d38e4d8a1042694efe5d0e2475b32add1c18f7",
+      "bytes": 15308,
+      "durationSeconds": 1.194,
+      "rms": 0.08426980674266815,
+      "peak": 0.6219455003738403,
+      "timeline": [
+        {
+          "cueId": "learning-2dedf18cf98bb277c0ac:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.034,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-2dedf18cf98bb277c0ac.a2ad5d0f5d0a7a7d.v1.mp3",
+      "transcript": "Gõ thật mạnh sát tai",
+      "transcriptSha256": "2dedf18cf98bb277c0acfee548b5b835ef986f11af2b1af7050d5e70c6569048",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-59e814944b0e270b0962",
+      "profileHash": "c93b6395a3c16b12fd2ce93fb95b509107b2dd020634dd5bdc32b70cf769ac76",
+      "audioSha256": "6f2a79412f50dee30aea47f1781bcc29752d9adf0871aa43f05ab7c60226393d",
+      "bytes": 21068,
+      "durationSeconds": 1.673208,
+      "rms": 0.0899290144443512,
+      "peak": 0.6295382380485535,
+      "timeline": [
+        {
+          "cueId": "learning-59e814944b0e270b0962:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.5131875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-59e814944b0e270b0962.c93b6395a3c16b12.v1.mp3",
+      "transcript": "Gõ nhẹ, tránh gần tai",
+      "transcriptSha256": "59e814944b0e270b09621411f40971fcfb8d8ea3871c1e1df3aedf44cd5cb252",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-e93cb6ded27614a12aec",
+      "profileHash": "91aaddd28a8895a071bab9f203c07924502b50481c3851646b6309ce5ea9088a",
+      "audioSha256": "bc1131c2ae16e3f88570a900051a06f51af5d3ddef931a689611fc1c6221288b",
+      "bytes": 43244,
+      "durationSeconds": 3.517792,
+      "rms": 0.08798420429229736,
+      "peak": 0.6681093573570251,
+      "timeline": [
+        {
+          "cueId": "learning-e93cb6ded27614a12aec:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.3577708333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-e93cb6ded27614a12aec.91aaddd28a8895a0.v1.mp3",
+      "transcript": "Gõ nhẹ và tránh sát tai giúp hoạt động dễ chịu hơn.",
+      "transcriptSha256": "e93cb6ded27614a12aeca2af12b3858f259dce17a499b3ae537747949be5d958",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-da9544c3784887046b85",
+      "profileHash": "87014fe64d54b5b883230ab92c79fdabb1b1158b1f3cc2a2f05285bf94e8dd33",
+      "audioSha256": "cb470c949fdac08b2e0fa4198c99bfeed9c699f322a62e634ef74d00770fd987",
+      "bytes": 65420,
+      "durationSeconds": 5.366333,
+      "rms": 0.0907415896654129,
+      "peak": 0.6700097322463989,
+      "timeline": [
+        {
+          "cueId": "learning-da9544c3784887046b85:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9917083333333334,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-da9544c3784887046b85:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.251708333333333,
+          "durationSeconds": 2.954625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-da9544c3784887046b85.87014fe64d54b5b8.v1.mp3",
+      "transcript": "Hôm nay chúng mình nghe hai nốt nhạc. Cao hay thấp nói về cao độ, không phải độ to của âm.",
+      "transcriptSha256": "da9544c3784887046b856ee65810f75938e701c8c1569967d916eebdc682f5e7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-f90b1b7f33706e2f97f3",
+      "profileHash": "7128ecac27aad4d5e86b5678f17186efd0910f5954eb9c9772a5e1458227f578",
+      "audioSha256": "9675e7fb02ff47d304a8306dc8e2e6ab72d876ba9d057420ade22b9a85707c63",
+      "bytes": 35756,
+      "durationSeconds": 2.892125,
+      "rms": 0.08739209175109863,
+      "peak": 0.5918304920196533,
+      "timeline": [
+        {
+          "cueId": "learning-f90b1b7f33706e2f97f3:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1946041666666667,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-f90b1b7f33706e2f97f3:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.4546041666666667,
+          "durationSeconds": 1.2775208333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-f90b1b7f33706e2f97f3.7128ecac27aad4d5.v1.mp3",
+      "transcript": "Đây là nốt Đô trong bài. Em có thể nghe nhiều lần.",
+      "transcriptSha256": "f90b1b7f33706e2f97f3a37ae5d008b851cca7edd3ab1d560d68ab11d6443e18",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c2ad3999a762ee3a8a3b",
+      "profileHash": "21bc148caeacc7e625e2f765d0f1be6f03bf32224840ca617b38fecebafaa450",
+      "audioSha256": "4e02f4bd2c0dabadfada661bb383d1409fd29705af6651fa54adc753e0742086",
+      "bytes": 29708,
+      "durationSeconds": 2.394125,
+      "rms": 0.07691755890846252,
+      "peak": 0.6594544649124146,
+      "timeline": [
+        {
+          "cueId": "learning-c2ad3999a762ee3a8a3b:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.2341041666666666,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c2ad3999a762ee3a8a3b.21bc148caeacc7e6.v1.mp3",
+      "transcript": "Lắng nghe nốt Đô và ghi nhớ âm thanh.",
+      "transcriptSha256": "c2ad3999a762ee3a8a3b2f66515b151b5d3f42ea45bb59ca985fb218886e6717",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-1a3bb11da80bad4c7595",
+      "profileHash": "2f7775177797e1be24d435babf7eb272dde1ecc0749d46cade424ca9c6866de7",
+      "audioSha256": "950032fb3a64c55dbfc82e8d27def4eb111b3a7383538da9031c7bf9f8442412",
+      "bytes": 36620,
+      "durationSeconds": 2.954417,
+      "rms": 0.09503985941410065,
+      "peak": 0.5805851817131042,
+      "timeline": [
+        {
+          "cueId": "learning-1a3bb11da80bad4c7595:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.794395833333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-1a3bb11da80bad4c7595.2f7775177797e1be.v1.mp3",
+      "transcript": "Nốt Mi trong bài có cao độ cao hơn nốt Đô vừa nghe.",
+      "transcriptSha256": "1a3bb11da80bad4c7595b015f26a34bb5dc9739373afc5254a8c0b63335c8b76",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-a6d22b4ae2663a310e04",
+      "profileHash": "cb1da229acf7e122188594a65948afc9dc58241b1a88255c80c1ac2b2c30e4c6",
+      "audioSha256": "3f7270fb464b2511b077145d6bdde72f3bebb9d1e251bc8a7730dbf71e3f0589",
+      "bytes": 32588,
+      "durationSeconds": 2.632625,
+      "rms": 0.09033076465129852,
+      "peak": 0.5493512749671936,
+      "timeline": [
+        {
+          "cueId": "learning-a6d22b4ae2663a310e04:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.472625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-a6d22b4ae2663a310e04.cb1da229acf7e122.v1.mp3",
+      "transcript": "Nghe nốt Mi rồi quay lại nghe nốt Đô để so sánh.",
+      "transcriptSha256": "a6d22b4ae2663a310e045ad59eef19f154def0ba25f21a8e34d3f1dc5366b57c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-4481e8adf41d048b3abc",
+      "profileHash": "cc4c9b167533934b0964eb4b18acc2bc9d525e0f4c5defc9c1fc894e2dbd73d1",
+      "audioSha256": "c56072daffe7e42b979598ca7b578a2470e678ec4b83cc057c5e07fab72a9776",
+      "bytes": 25964,
+      "durationSeconds": 2.075208,
+      "rms": 0.09430761635303497,
+      "peak": 0.5193418264389038,
+      "timeline": [
+        {
+          "cueId": "learning-4481e8adf41d048b3abc:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9152083333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-4481e8adf41d048b3abc.cc4c9b167533934b.v1.mp3",
+      "transcript": "Trong bài, nốt nào có cao độ cao hơn?",
+      "transcriptSha256": "4481e8adf41d048b3abcf6d3386d474f246e3ed753743cc44ab65689f4394ca1",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-5c5fe012e5e3f80c73e5",
+      "profileHash": "c5f4ab053203eba42a7ecc834a10dd5ae7a77ac276430424b48dec10cd672fea",
+      "audioSha256": "d5b2d8d4cfec6034d449d6986638bbe7e2031b8524fb926040e3baf8ec1639c3",
+      "bytes": 10700,
+      "durationSeconds": 0.798292,
+      "rms": 0.08300232887268066,
+      "peak": 0.5112085938453674,
+      "timeline": [
+        {
+          "cueId": "learning-5c5fe012e5e3f80c73e5:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.6382708333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-5c5fe012e5e3f80c73e5.c5f4ab053203eba4.v1.mp3",
+      "transcript": "Nốt Mi",
+      "transcriptSha256": "5c5fe012e5e3f80c73e5b2593b67e1fa501f8ebe12c2462de37798831f742b12",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-0058c9c983901e771bb3",
+      "profileHash": "425d38a32b5700b6129b9779cf5df8b50bbb75992e48a5c9d8de1cc3b4abd7d0",
+      "audioSha256": "0a74e4fefe49d865ca5a0c57281ba310c9f37f500139ba0be6319ad38d740a9e",
+      "bytes": 9548,
+      "durationSeconds": 0.714417,
+      "rms": 0.08846358954906464,
+      "peak": 0.46403729915618896,
+      "timeline": [
+        {
+          "cueId": "learning-0058c9c983901e771bb3:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.5543958333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-0058c9c983901e771bb3.425d38a32b5700b6.v1.mp3",
+      "transcript": "Nốt Đô",
+      "transcriptSha256": "0058c9c983901e771bb34b6856f53263df2e68a3d900387f027dbe73708da232",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c6b61cc5fbdbf588e3ca",
+      "profileHash": "bcaaae0a5c3ff3038f19cb1a72536e7a652cfb88ecf8dd986057b501c1ed4de8",
+      "audioSha256": "ca88916541fbd873d1ce18260d1543369ae33f5b9eac91938839ef047312b459",
+      "bytes": 28844,
+      "durationSeconds": 2.312875,
+      "rms": 0.09612800925970078,
+      "peak": 0.584159791469574,
+      "timeline": [
+        {
+          "cueId": "learning-c6b61cc5fbdbf588e3ca:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.1528541666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c6b61cc5fbdbf588e3ca.bcaaae0a5c3ff303.v1.mp3",
+      "transcript": "Nốt Mi trong bài có cao độ cao hơn nốt Đô.",
+      "transcriptSha256": "c6b61cc5fbdbf588e3ca358d9df0288ee61705f9ba0865cc5858a9731fd5c79b",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-1a2fd36062cab591a066",
+      "profileHash": "b3e97f471c60c1947b934ab93f123480a832f198803e10973219565b230e66d0",
+      "audioSha256": "1085937f16a8a18efc606d93286f6c91b6794af23dc02bed8d1daf2302cde660",
+      "bytes": 39500,
+      "durationSeconds": 3.196542,
+      "rms": 0.09690790623426437,
+      "peak": 0.6105720400810242,
+      "timeline": [
+        {
+          "cueId": "learning-1a2fd36062cab591a066:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.0365416666666665,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-1a2fd36062cab591a066.b3e97f471c60c194.v1.mp3",
+      "transcript": "Cao độ cao hơn có nhất thiết nghĩa là âm to hơn không?",
+      "transcriptSha256": "1a2fd36062cab591a06658ef9ea87ab3104602eb1f9126b35e058f4481cbea5a",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-e25427d0c2bf3ab86e35",
+      "profileHash": "f703a8869638ea7a50e78a03d72caed43070873caa619dffd17ec34f8f3b5778",
+      "audioSha256": "cde7d6a5ea026c1224a1c92628dc204ce758081502c331980f630a5904f369c9",
+      "bytes": 8684,
+      "durationSeconds": 0.630375,
+      "rms": 0.09337467700242996,
+      "peak": 0.5885921716690063,
+      "timeline": [
+        {
+          "cueId": "learning-e25427d0c2bf3ab86e35:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.4703541666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-e25427d0c2bf3ab86e35.f703a8869638ea7a.v1.mp3",
+      "transcript": "Có",
+      "transcriptSha256": "e25427d0c2bf3ab86e354412cad489e0a45a37b0aac0aa8fd48786e5210c5a56",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-5b3c9ba441e5afddc3ff",
+      "profileHash": "0f79c63026360a9d22adf164d607e4094853d7905c82529235e2de7deb5d272c",
+      "audioSha256": "c28fc22a13a407b024ca00ba6a446042852d454c3bfb5b9242781b55a72020a4",
+      "bytes": 11564,
+      "durationSeconds": 0.873792,
+      "rms": 0.07687201350927353,
+      "peak": 0.5323859453201294,
+      "timeline": [
+        {
+          "cueId": "learning-5b3c9ba441e5afddc3ff:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.7137708333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-5b3c9ba441e5afddc3ff.0f79c63026360a9d.v1.mp3",
+      "transcript": "Không",
+      "transcriptSha256": "5b3c9ba441e5afddc3ff22debcee6838fad74cf319b1c1af904c22b8a34cc0a4",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-247cbfd51bf4c8d61293",
+      "profileHash": "6386870399a3202b37071abac26e12dd5275b2b4f5e4625f60bd03a507b4ca33",
+      "audioSha256": "4c40b8904b495a34fd3641b24b77a9551259a5278654da2c9574d55bbcb6c24e",
+      "bytes": 44108,
+      "durationSeconds": 3.594625,
+      "rms": 0.0921718031167984,
+      "peak": 0.6646478176116943,
+      "timeline": [
+        {
+          "cueId": "learning-247cbfd51bf4c8d61293:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.4346041666666665,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-247cbfd51bf4c8d61293.6386870399a3202b.v1.mp3",
+      "transcript": "Cao độ và độ to là hai đặc điểm khác nhau của âm thanh.",
+      "transcriptSha256": "247cbfd51bf4c8d61293e559abb3803f4290bdec4c77ef5cd44fb67af6510d66",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-5163b28c8ed8452c696a",
+      "profileHash": "584774698bfb44bbb24a3433d737c8ba97a64be1f12245b44119dd1b438fb089",
+      "audioSha256": "b4f42b94bd960f04105b43b2d44b1eb8eb1bcf943dca9fc9f1a9ff0d8d0e731f",
+      "bytes": 52172,
+      "durationSeconds": 4.251625,
+      "rms": 0.09779743105173111,
+      "peak": 0.6600728034973145,
+      "timeline": [
+        {
+          "cueId": "learning-5163b28c8ed8452c696a:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.2340833333333334,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-5163b28c8ed8452c696a:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.494083333333333,
+          "durationSeconds": 1.5975208333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-5163b28c8ed8452c696a.584774698bfb44bb.v1.mp3",
+      "transcript": "Cùng tìm chỗ riêng cho một đồ dùng quen thuộc. Em có thể nhờ người lớn đồng hành.",
+      "transcriptSha256": "5163b28c8ed8452c696a691e0794c65d44e9c5ad838c4b3b5bf783a23703f9ba",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-4ac73d06a67730d06d87",
+      "profileHash": "1321fa6990b5833580d8f5c74480345e155d127dda791e36373800417cfe097a",
+      "audioSha256": "509c946a2af30f48e80c197a5bfeac7de24b2c0a0ce9decd1639c15402bdaa1b",
+      "bytes": 72044,
+      "durationSeconds": 5.926958,
+      "rms": 0.09370236843824387,
+      "peak": 0.5967376828193665,
+      "timeline": [
+        {
+          "cueId": "learning-4ac73d06a67730d06d87:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.7118125,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-4ac73d06a67730d06d87:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.9718125,
+          "durationSeconds": 2.795125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-4ac73d06a67730d06d87.1321fa6990b58335.v1.mp3",
+      "transcript": "Đặt quyển sách vào một ngăn quen thuộc giúp em dễ tìm lại. Khi đổi chỗ, em có thể nói với người cùng dùng ngăn đó.",
+      "transcriptSha256": "4ac73d06a67730d06d87f13815bc65b9a8c8a3b155ac9c1821d3c00f4c81cfe8",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-d8a74b64676286b64739",
+      "profileHash": "0f287c403ff1895c3f3755c472c9fa1d32e5fd1263e9b53e7e36f2245a3a3e22",
+      "audioSha256": "4bcb4cc5c3c44abbd61fd599623b4e59e3b0b878cede6fcc35948e7c246aadb6",
+      "bytes": 92492,
+      "durationSeconds": 7.628167,
+      "rms": 0.0896226242184639,
+      "peak": 0.6562671661376953,
+      "timeline": [
+        {
+          "cueId": "learning-d8a74b64676286b64739:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.357458333333333,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-d8a74b64676286b64739:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 3.6174583333333334,
+          "durationSeconds": 1.67625,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-d8a74b64676286b64739:2",
+          "voice": "Thanh Bình",
+          "startSeconds": 5.553708333333334,
+          "durationSeconds": 1.9144583333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-d8a74b64676286b64739.0f287c403ff1895c.v1.mp3",
+      "transcript": "Cùng người lớn chọn chỗ để một đồ vật nhẹ và an toàn. Tự mô tả vị trí bằng lời. Tránh đồ sắc, nóng hoặc dễ vỡ.",
+      "transcriptSha256": "d8a74b64676286b647391ae62f77728ecba0f0a0077e601b5c957da94cf1bc3a",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-4589284d93eb0d8feabe",
+      "profileHash": "6e6660779286e5cb4765348856b3902706d687a75776df855d7d7329058b3a47",
+      "audioSha256": "701c7e928f72036fb55c9da7d17d0332d773869445fdbde6a7465dd10b5b2127",
+      "bytes": 28844,
+      "durationSeconds": 2.315708,
+      "rms": 0.08886045962572098,
+      "peak": 0.5490273833274841,
+      "timeline": [
+        {
+          "cueId": "learning-4589284d93eb0d8feabe:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.1556875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-4589284d93eb0d8feabe.6e6660779286e5cb.v1.mp3",
+      "transcript": "Cách nào giúp em dễ tìm quyển sách hơn?",
+      "transcriptSha256": "4589284d93eb0d8feabe521fd47292d5ddbba8f75b92a2c2b8c564d8963a94f8",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-43f0f2644e727e6a10e9",
+      "profileHash": "989dc40eec480b64a8ea7e4c73599e5311cfc83c532f2b2b13d8f8464ee7531e",
+      "audioSha256": "36099b927fd0d6d0f29e04b46aa0a8ffcd2a26975fbdbde68f07ab95bd2e5dd8",
+      "bytes": 16460,
+      "durationSeconds": 1.275458,
+      "rms": 0.09023983776569366,
+      "peak": 0.45552486181259155,
+      "timeline": [
+        {
+          "cueId": "learning-43f0f2644e727e6a10e9:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1154583333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-43f0f2644e727e6a10e9.989dc40eec480b64.v1.mp3",
+      "transcript": "Cất vào ngăn quen thuộc",
+      "transcriptSha256": "43f0f2644e727e6a10e923af80ccb272e4a50d9ef1188cc2f634889412c040dd",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-3cb6a7b90c5ca8c68911",
+      "profileHash": "a6d2b82845c60f6aa0d5a0d26c85c6f6731412f565f4e679f3851899c0010834",
+      "audioSha256": "a8609887f28549844c5cf4131a463e28291cecc22a8a6504d15723d4425678a3",
+      "bytes": 20204,
+      "durationSeconds": 1.592917,
+      "rms": 0.1011701375246048,
+      "peak": 0.5714027881622314,
+      "timeline": [
+        {
+          "cueId": "learning-3cb6a7b90c5ca8c68911:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.4328958333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-3cb6a7b90c5ca8c68911.a6d2b82845c60f6a.v1.mp3",
+      "transcript": "Mỗi lần cất một chỗ bất kỳ",
+      "transcriptSha256": "3cb6a7b90c5ca8c68911561f2ca11065fb11a86562c2bce88175d85ef5204f9c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-5b1e4ee04d16efb68a68",
+      "profileHash": "8e61662488be90d414fba689f8b3fb808040384269070dff148784baa146961b",
+      "audioSha256": "916f8c539b770c1d3abcafd8defea561ab8f5f52c857c4f598470477338d8ffc",
+      "bytes": 34604,
+      "durationSeconds": 2.793375,
+      "rms": 0.09075015038251877,
+      "peak": 0.6153245568275452,
+      "timeline": [
+        {
+          "cueId": "learning-5b1e4ee04d16efb68a68:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.633354166666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-5b1e4ee04d16efb68a68.8e61662488be90d4.v1.mp3",
+      "transcript": "Một vị trí quen thuộc giúp em nhớ nơi tìm sách.",
+      "transcriptSha256": "5b1e4ee04d16efb68a68c86bde1284ba74b1071e37f25cd841792a13b8229faf",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-e4ee940794e49bb68810",
+      "profileHash": "19de54cba2f33047b027414287e492a0db31bbbcb547ed2dc6b0f670c08b772b",
+      "audioSha256": "5112d72aa83b628e59a90a83e903f7fa10d00bf5483dd119ec212eea9cceebc9",
+      "bytes": 40364,
+      "durationSeconds": 3.274458,
+      "rms": 0.09294956177473068,
+      "peak": 0.6075356006622314,
+      "timeline": [
+        {
+          "cueId": "learning-e4ee940794e49bb68810:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.1144375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-e4ee940794e49bb68810.19de54cba2f33047.v1.mp3",
+      "transcript": "Nếu cần chuyển đồ dùng chung sang chỗ khác, em nên làm gì?",
+      "transcriptSha256": "e4ee940794e49bb68810261ce78cd0a5125169f0b2463e87795b2214669a52e7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-88152a5e632f3c157163",
+      "profileHash": "c59fc5b6f7389a9b87f05da6d7d428bc31416af0e4d9811cf5f645e31d4385ad",
+      "audioSha256": "c6e1609c6bc6342a125f7681f02dddf5ed65385483786f7fe345960444044e5c",
+      "bytes": 13580,
+      "durationSeconds": 1.033958,
+      "rms": 0.09139062464237213,
+      "peak": 0.6700806021690369,
+      "timeline": [
+        {
+          "cueId": "learning-88152a5e632f3c157163:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.8727916666666666,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-88152a5e632f3c157163.c59fc5b6f7389a9b.v1.mp3",
+      "transcript": "Giấu vị trí mới",
+      "transcriptSha256": "88152a5e632f3c157163207453d0a6aecfce1bec8f3d9425a080a23dcce344ea",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-8926f809d29b07826914",
+      "profileHash": "80b3924d808d034d17f74a1fff40103bc560139cefcc3ee687bd2048b727e822",
+      "audioSha256": "1ad0daa729c1311d71b5dfa8d4a1e95db0c55597e362d4183438f541a0cc411c",
+      "bytes": 18188,
+      "durationSeconds": 1.435083,
+      "rms": 0.09768496453762054,
+      "peak": 0.5922572612762451,
+      "timeline": [
+        {
+          "cueId": "learning-8926f809d29b07826914:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.2750625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-8926f809d29b07826914.80b3924d808d034d.v1.mp3",
+      "transcript": "Trao đổi với người cùng dùng",
+      "transcriptSha256": "8926f809d29b078269148565e099bd42d31062ae6873e9c5bae412c0fedbb748",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-b00c66b1acbfecc99f15",
+      "profileHash": "b35a8444637dd4009e9678f47c7f6b81357e08328188cce78b7eddcf4cb516e6",
+      "audioSha256": "f244585e5b1886f1696a4db89df0bae04938ac2ac766bd982eda02d1223c7b1a",
+      "bytes": 37484,
+      "durationSeconds": 3.035083,
+      "rms": 0.09935054183006287,
+      "peak": 0.6293469667434692,
+      "timeline": [
+        {
+          "cueId": "learning-b00c66b1acbfecc99f15:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.8750625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-b00c66b1acbfecc99f15.b35a8444637dd400.v1.mp3",
+      "transcript": "Trao đổi giúp mọi người biết vị trí mới và dễ tìm đồ.",
+      "transcriptSha256": "b00c66b1acbfecc99f152fafb81ec318dccebbcd5d292ee7866ef01e7ebd825a",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c4cb455c76d34eb1f687",
+      "profileHash": "028038232131057b9121381cdf34609cf6e0d18e05a8be4389e69886c3ed5c78",
+      "audioSha256": "b223c70d7c98eb51a4978b0bec679bbb3e6fe5e840e37b3999f23cdc056cac1e",
+      "bytes": 52172,
+      "durationSeconds": 4.251792,
+      "rms": 0.09067483246326447,
+      "peak": 0.5825986862182617,
+      "timeline": [
+        {
+          "cueId": "learning-c4cb455c76d34eb1f687:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.1576041666666668,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-c4cb455c76d34eb1f687:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.4176041666666666,
+          "durationSeconds": 1.6741666666666666,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c4cb455c76d34eb1f687.028038232131057b.v1.mp3",
+      "transcript": "Trong nhóm, mỗi bạn đều có điều muốn kể. Chúng mình thử lần lượt lắng nghe nhau.",
+      "transcriptSha256": "c4cb455c76d34eb1f687fcf1f06f07c1fa039d04d89c00c630f86fe76719bf02",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c9b943d21e2cd95caf79",
+      "profileHash": "6e994707ee1f9c564a5c65c8f29f49103fc85187955a1e24d46960cc74b17503",
+      "audioSha256": "aa1045ff887f7b05e04824fd6ada8dc9a4f0351c0aa0c26772269724a780e837",
+      "bytes": 91628,
+      "durationSeconds": 7.537958,
+      "rms": 0.08852838724851608,
+      "peak": 0.6283400058746338,
+      "timeline": [
+        {
+          "cueId": "learning-c9b943d21e2cd95caf79:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.9181666666666666,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-c9b943d21e2cd95caf79:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 4.178166666666667,
+          "durationSeconds": 3.198875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c9b943d21e2cd95caf79.6e994707ee1f9c56.v1.mp3",
+      "transcript": "Khi bạn đang kể, em có thể chờ một khoảng dừng rồi nói: Cho mình nói với nhé. Nếu chưa nghe rõ, em có thể nhờ: Bạn nói lại giúp mình nhé.",
+      "transcriptSha256": "c9b943d21e2cd95caf7903f2764839edef86f306b627947d44a6fd3819bc7021",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-2c4ccea1997a525f1442",
+      "profileHash": "678929419846be19cef96beaeb2af470e9b98996fe8ce0b917e81fd19b0bd8f8",
+      "audioSha256": "c32e36f8a78ec2b22a05de1027964601dc345c648881c8aa02aede6ce2282b06",
+      "bytes": 55916,
+      "durationSeconds": 4.571,
+      "rms": 0.09217177331447601,
+      "peak": 0.6530095338821411,
+      "timeline": [
+        {
+          "cueId": "learning-2c4ccea1997a525f1442:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.4750833333333335,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-2c4ccea1997a525f1442:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.7350833333333333,
+          "durationSeconds": 1.6758958333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-2c4ccea1997a525f1442.678929419846be19.v1.mp3",
+      "transcript": "Cùng một người quen thay phiên kể một điều mình thích. Không cần nói nhanh hoặc trả lời ngay.",
+      "transcriptSha256": "2c4ccea1997a525f14427feb98955cf4a7df6abf5a1f7c6fc010ee573451d167",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-ee86c24c8a8adf6c1c37",
+      "profileHash": "a358ecca9fca573dc982fb143f66f8ac105b7f06697bf7d5bebf36f02d62a6e9",
+      "audioSha256": "d81b39f5c2ae996dad83f1318d611c9717615094e0c8527b5bc06085e6cca49f",
+      "bytes": 30860,
+      "durationSeconds": 2.474583,
+      "rms": 0.09465967118740082,
+      "peak": 0.5993748903274536,
+      "timeline": [
+        {
+          "cueId": "learning-ee86c24c8a8adf6c1c37:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.3145625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-ee86c24c8a8adf6c1c37.a358ecca9fca573d.v1.mp3",
+      "transcript": "Chưa nghe rõ lời bạn, em có thể nói gì?",
+      "transcriptSha256": "ee86c24c8a8adf6c1c374de2e8014a71862b1f63bf94742c622d3ac5de16d6f3",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-dd151d852635bf104ce6",
+      "profileHash": "ecb7153b5a66a8c187da017bfe9026137ceb39d8a4a40f31efd5dfbf22c15a92",
+      "audioSha256": "dcdca4325733d2794a740199a8198f7d7491b991ebfc1ee2834d1204228c04a2",
+      "bytes": 17324,
+      "durationSeconds": 1.354375,
+      "rms": 0.08855387568473816,
+      "peak": 0.6579127311706543,
+      "timeline": [
+        {
+          "cueId": "learning-dd151d852635bf104ce6:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1943541666666666,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-dd151d852635bf104ce6.ecb7153b5a66a8c1.v1.mp3",
+      "transcript": "Bạn nói lại giúp mình nhé.",
+      "transcriptSha256": "dd151d852635bf104ce6a6ac67218168b27e54dee106185e03da5889be5273ab",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-21f0e7938e617014fb4b",
+      "profileHash": "ffa3a2e79b2b8d99b1958347069473cd992ac7be0c54052690139e025c982fc7",
+      "audioSha256": "daadc6d03118f62ed0e91a6925780acf5d6633d689994194f0e6d614461c7f7a",
+      "bytes": 21068,
+      "durationSeconds": 1.677167,
+      "rms": 0.08155342191457748,
+      "peak": 0.48384177684783936,
+      "timeline": [
+        {
+          "cueId": "learning-21f0e7938e617014fb4b:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.5171458333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-21f0e7938e617014fb4b.ffa3a2e79b2b8d99.v1.mp3",
+      "transcript": "Mình phải đoán ngay.",
+      "transcriptSha256": "21f0e7938e617014fb4b761f9118df81bf9064e0239d05e76f5ffb02d0b49202",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-52f0b87536abece9ef4d",
+      "profileHash": "76e73c1a0a086838cc6bd5d6b56b9f08a757b1d326a0844adcccb7cfd5d70ae7",
+      "audioSha256": "c14ccecba7910a34836e0c1daaa8ad1bca26fc85a4b0ffa29d45c59ea0d57581",
+      "bytes": 31724,
+      "durationSeconds": 2.554083,
+      "rms": 0.0934312492609024,
+      "peak": 0.49950265884399414,
+      "timeline": [
+        {
+          "cueId": "learning-52f0b87536abece9ef4d:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.3940625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-52f0b87536abece9ef4d.76e73c1a0a086838.v1.mp3",
+      "transcript": "Nhờ nói lại giúp em hiểu điều bạn muốn chia sẻ.",
+      "transcriptSha256": "52f0b87536abece9ef4df417a3cee16c79297d76c87fd2ef401d6b4beb053e24",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-21252d9d3710c26eead2",
+      "profileHash": "969adb7d3996fc02325507b258c2124fb39df73b5296c3ee21ecbba33e7e9d5d",
+      "audioSha256": "33f23cc23da531d5e9a9a87b9270c5d9a85124b8d1931a1111154e536c396cce",
+      "bytes": 25964,
+      "durationSeconds": 2.072333,
+      "rms": 0.09494210034608841,
+      "peak": 0.6279688477516174,
+      "timeline": [
+        {
+          "cueId": "learning-21252d9d3710c26eead2:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9123125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-21252d9d3710c26eead2.969adb7d3996fc02.v1.mp3",
+      "transcript": "Trong nhóm, ai có thể xin lượt nói?",
+      "transcriptSha256": "21252d9d3710c26eead2fe10d89019934af440e51c711f75649088910a0d5589",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-79ef6b44b5527a5a286c",
+      "profileHash": "0c09482ed71686c237e94b9a5d023733a72863fadb0a203e93c040a89a0a1465",
+      "audioSha256": "cc64fd2de556628d2fd96f7b99d2bff1d0e0a0e06c33d13ac03e5de2756cc85f",
+      "bytes": 15308,
+      "durationSeconds": 1.194542,
+      "rms": 0.07815498113632202,
+      "peak": 0.6775123476982117,
+      "timeline": [
+        {
+          "cueId": "learning-79ef6b44b5527a5a286c:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.0345208333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-79ef6b44b5527a5a286c.0c09482ed71686c2.v1.mp3",
+      "transcript": "Chỉ bạn nói to nhất",
+      "transcriptSha256": "79ef6b44b5527a5a286c795f55f2cf5165e3452f346740807dbdb97a2cf6f105",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-e1804fb01a47cc4a3f29",
+      "profileHash": "992e692e68b376bdacc2aa2e13c6eafeae3352e2a28dc74d9835ee0770091d0a",
+      "audioSha256": "06cfe96ad30802b3dd36c5395be8ec8702b338867da1c31e042a0c6132f87aea",
+      "bytes": 18188,
+      "durationSeconds": 1.4285,
+      "rms": 0.0953097864985466,
+      "peak": 0.6622565984725952,
+      "timeline": [
+        {
+          "cueId": "learning-e1804fb01a47cc4a3f29:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.2684791666666666,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-e1804fb01a47cc4a3f29.992e692e68b376bd.v1.mp3",
+      "transcript": "Mỗi bạn đều có thể xin lượt",
+      "transcriptSha256": "e1804fb01a47cc4a3f29ef0d49421a226b498ff54558928faa874087097aabba",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-786a3336f8b57b84079e",
+      "profileHash": "32b3ba55849424cc2db6a9ea34f8f22ad6515260304c25be8d7344bcda5d64fb",
+      "audioSha256": "241b7b6397ade0e6db38e422c3bd2ed0f75097d5358683dd4fd67d5d3e3d28c2",
+      "bytes": 54764,
+      "durationSeconds": 4.485708,
+      "rms": 0.08654560148715973,
+      "peak": 0.5635960102081299,
+      "timeline": [
+        {
+          "cueId": "learning-786a3336f8b57b84079e:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.594375,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-786a3336f8b57b84079e:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 1.854375,
+          "durationSeconds": 2.4713125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-786a3336f8b57b84079e.32b3ba55849424cc.v1.mp3",
+      "transcript": "Mỗi bạn đều có thể chia sẻ. Lần lượt giúp mọi người nghe nhau.",
+      "transcriptSha256": "786a3336f8b57b84079ea5ee565bde169c38f953869f8841bf082b7c5c74ca04",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-7250e569ea3bed9ae7af",
+      "profileHash": "ba8daa4441de53507de575f1e9f411d3c962a819833444100ee795d64384099a",
+      "audioSha256": "88db7a385072f9b75962d9e28c826d73f9a640a855df2ab3f8fa26915ed52218",
+      "bytes": 50156,
+      "durationSeconds": 4.0905,
+      "rms": 0.08720475435256958,
+      "peak": 0.5486617684364319,
+      "timeline": [
+        {
+          "cueId": "learning-7250e569ea3bed9ae7af:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.9175,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-7250e569ea3bed9ae7af:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.1775,
+          "durationSeconds": 1.7529791666666668,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-7250e569ea3bed9ae7af.ba8daa4441de5350.v1.mp3",
+      "transcript": "Em đã sẵn sàng thử gộp hai nhóm chưa? Em luôn có thể chọn lại cấp độ.",
+      "transcriptSha256": "7250e569ea3bed9ae7afcdd4fe4cb867c953bcffb2d7f7bc7ba98dfa659d57e4",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-5e351c2966a5a4512173",
+      "profileHash": "31e5606e1b7dd074d3759116fea270006be128661f8dbc5e839ebf24ea3369a6",
+      "audioSha256": "76818c6cb2744c2bc7b263234f89db88a6735f6a13086925fcbb9853c34c66da",
+      "bytes": 82988,
+      "durationSeconds": 6.827625,
+      "rms": 0.09278011322021484,
+      "peak": 0.6795699596405029,
+      "timeline": [
+        {
+          "cueId": "learning-5e351c2966a5a4512173:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.317125,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-5e351c2966a5a4512173:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.577125,
+          "durationSeconds": 2.9570416666666666,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-5e351c2966a5a4512173:2",
+          "voice": "Thanh Bình",
+          "startSeconds": 5.7941666666666665,
+          "durationSeconds": 0.8734375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-5e351c2966a5a4512173.31e5606e1b7dd074.v1.mp3",
+      "transcript": "Một nhóm có hai vật, nhóm kia có ba vật. Gộp lại và đếm: một, hai, ba, bốn, năm. Hai cộng ba bằng năm.",
+      "transcriptSha256": "5e351c2966a5a4512173f174c7a3586cf34df125551bab03deea7c0bccdb90e7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-7cef78eb7224c76715b9",
+      "profileHash": "110eba66ba36d51cdd7f31ecc16ee84611c65339940a9d9487948a509d081df8",
+      "audioSha256": "28e80efc8464469c695460420aa204f171a3cacf4425a7138b6164fbade1613c",
+      "bytes": 75212,
+      "durationSeconds": 6.171042,
+      "rms": 0.08465871214866638,
+      "peak": 0.673225998878479,
+      "timeline": [
+        {
+          "cueId": "learning-7cef78eb7224c76715b9:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.3554583333333334,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-7cef78eb7224c76715b9:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 3.615458333333333,
+          "durationSeconds": 2.395583333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-7cef78eb7224c76715b9.110eba66ba36d51c.v1.mp3",
+      "transcript": "Em có thể dùng năm đồ vật nhẹ, an toàn, hoặc đếm bằng lời. Chia thành nhóm hai và nhóm ba rồi gộp lại.",
+      "transcriptSha256": "7cef78eb7224c76715b928d6a03b9e2305f4c6398e290d1ef824e45eff0839f7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-c9e4a5ac5a1eff2c4eb3",
+      "profileHash": "29d0549aec900dcc9cf8d293efde0bbf053a8099785a62ce39131abbf0459495",
+      "audioSha256": "e14e0a0d98438e9a06f307ca818dfc300f34028f5a4b3b03f9436dd270fd40fe",
+      "bytes": 14444,
+      "durationSeconds": 1.113167,
+      "rms": 0.08280687034130096,
+      "peak": 0.5098138451576233,
+      "timeline": [
+        {
+          "cueId": "learning-c9e4a5ac5a1eff2c4eb3:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.9531458333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-c9e4a5ac5a1eff2c4eb3.29d0549aec900dcc.v1.mp3",
+      "transcript": "Hai cộng ba bằng mấy?",
+      "transcriptSha256": "c9e4a5ac5a1eff2c4eb39c3270bba9eef5d4848fdcac38a0e4ca5eaa7c419fe4",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-81a1daaab1491e952c6b",
+      "profileHash": "f15b5a5e783a19564cc2b9a681e7c5434151057e054c2e12fd39e98d0e1ea2fc",
+      "audioSha256": "e9772ddd19c053f0c29c024b56a6aea65ada5b6f62f0174c997195e681b8bfec",
+      "bytes": 10700,
+      "durationSeconds": 0.796833,
+      "rms": 0.08481264859437943,
+      "peak": 0.5646373629570007,
+      "timeline": [
+        {
+          "cueId": "learning-81a1daaab1491e952c6b:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.6368125,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-81a1daaab1491e952c6b.f15b5a5e783a1956.v1.mp3",
+      "transcript": "Năm",
+      "transcriptSha256": "81a1daaab1491e952c6bc8700046df5ac2166625ac4416999e491c8fde08fd0e",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-ad1fb1d1e78a0ba86467",
+      "profileHash": "fd8621f872377ce1f29350b85d1c0577484887ba200cb1e83fddfd3ee9282f8d",
+      "audioSha256": "1acfc9227807ef9f74d7b53abf4c132053ea4ef657515430e2e169025beef6c2",
+      "bytes": 7820,
+      "durationSeconds": 0.553958,
+      "rms": 0.0959039181470871,
+      "peak": 0.49616116285324097,
+      "timeline": [
+        {
+          "cueId": "learning-ad1fb1d1e78a0ba86467:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.3939375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-ad1fb1d1e78a0ba86467.fd8621f872377ce1.v1.mp3",
+      "transcript": "Bốn",
+      "transcriptSha256": "ad1fb1d1e78a0ba864675f97f361f3af028858ed7ba0d3c215bde35ecec4f308",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-fe2112378c68aaba30a9",
+      "profileHash": "733241b6ca113c1baefd3514530573f6c0646736639f70e760a25034dee15427",
+      "audioSha256": "056696abe021ee10dc4e5b2928def9c43264a91fa8846f91416ca09ac14e8af8",
+      "bytes": 42380,
+      "durationSeconds": 3.4365,
+      "rms": 0.08968326449394226,
+      "peak": 0.6044010519981384,
+      "timeline": [
+        {
+          "cueId": "learning-fe2112378c68aaba30a9:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.2765,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-fe2112378c68aaba30a9.733241b6ca113c1b.v1.mp3",
+      "transcript": "Bắt đầu từ hai, đếm thêm ba lần: ba, bốn, năm.",
+      "transcriptSha256": "fe2112378c68aaba30a95e127d992232bd248d0fc31726ec9222485e4f210498",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-b1f19a82d031bca85fa9",
+      "profileHash": "5eb79f67877e86235455dd6136a8574ca9663ab7845eab0b95b0859e4fc13459",
+      "audioSha256": "af268857f2e5688a1e4f016a57992f11ddaadb500ed555d6dd92c798261e8f1d",
+      "bytes": 16460,
+      "durationSeconds": 1.273958,
+      "rms": 0.0874449834227562,
+      "peak": 0.5966528058052063,
+      "timeline": [
+        {
+          "cueId": "learning-b1f19a82d031bca85fa9:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1137708333333334,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-b1f19a82d031bca85fa9.5eb79f67877e8623.v1.mp3",
+      "transcript": "Ba cộng hai bằng mấy?",
+      "transcriptSha256": "b1f19a82d031bca85fa971bdc63ba61eb7ea1f40c22e7c054d976137e6e5f5ab",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-7e8a6705431eefbd53ff",
+      "profileHash": "f0be693296a23631b39cbf43c876f9e03d7a2dea80420c2cd480fdf9b8bee2d9",
+      "audioSha256": "bbf78dd596be43bd6f4cc656d8859b6b9f3c241125454224ce2b6f3257c977cf",
+      "bytes": 38348,
+      "durationSeconds": 3.111208,
+      "rms": 0.09451915323734283,
+      "peak": 0.6714223027229309,
+      "timeline": [
+        {
+          "cueId": "learning-7e8a6705431eefbd53ff:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.951208333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-7e8a6705431eefbd53ff.f0be693296a23631.v1.mp3",
+      "transcript": "Bắt đầu từ ba, đếm thêm hai lần: bốn, năm.",
+      "transcriptSha256": "7e8a6705431eefbd53ff50cd23feb473b6a4133e4b5a3aae5a48db38c67058ed",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-41647c7dc3ee265242f3",
+      "profileHash": "ba6ea101250981a10c0f0f08f058fd8101022d7f324bb2ac0d7cbe9f6be19190",
+      "audioSha256": "873269406321849ef026ea30d081e80ead091071b6927ac5592e045907984026",
+      "bytes": 59660,
+      "durationSeconds": 4.889083,
+      "rms": 0.09096687287092209,
+      "peak": 0.6499414443969727,
+      "timeline": [
+        {
+          "cueId": "learning-41647c7dc3ee265242f3:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.554895833333333,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-41647c7dc3ee265242f3:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 2.8148958333333334,
+          "durationSeconds": 1.9141875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-41647c7dc3ee265242f3.ba6ea101250981a1.v1.mp3",
+      "transcript": "Chúng mình thử miêu tả một đồ vật bằng cảm nhận của em. Không cần dựa vào màu sắc hoặc hình ảnh.",
+      "transcriptSha256": "41647c7dc3ee265242f3f2453e278b0530d31acbc4ae9c691bf893f329e7a7ad",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-e78651059b50210fa961",
+      "profileHash": "2da4199647becc79ad14eb7212b8c1c85d570bb127d85322be9ecc06a922fe03",
+      "audioSha256": "d0175cf786142c712bc9f9fce75c5a8fffaa98829d20a6cb20398cb28bef52e5",
+      "bytes": 85580,
+      "durationSeconds": 7.049542,
+      "rms": 0.09280805289745331,
+      "peak": 0.6699402928352356,
+      "timeline": [
+        {
+          "cueId": "learning-e78651059b50210fa961:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 4.476520833333334,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-e78651059b50210fa961:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 4.7365208333333335,
+          "durationSeconds": 2.153020833333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-e78651059b50210fa961.2da4199647becc79.v1.mp3",
+      "transcript": "Thay vì chỉ nói đây là cái cốc, em có thể nói: Cái cốc nhẹ, bề mặt nhẵn. Từ miêu tả giúp người nghe hiểu đặc điểm cụ thể.",
+      "transcriptSha256": "e78651059b50210fa961aa76bf139207950d89a1fb8199da9703466c68fe4ed2",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-9ce83f2561f009572074",
+      "profileHash": "b73214aaa820359ab7be271b88b97b29b15709252d10a56e3c9cea5370bf45ca",
+      "audioSha256": "e74125d202c8d76faed2996191dafd3e255a32d2b590cc461b0e9b7a5ff594f9",
+      "bytes": 84716,
+      "durationSeconds": 6.97875,
+      "rms": 0.09724803268909454,
+      "peak": 0.6552853584289551,
+      "timeline": [
+        {
+          "cueId": "learning-9ce83f2561f009572074:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.0323125,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-9ce83f2561f009572074:1",
+          "voice": "Thanh Bình",
+          "startSeconds": 3.2923125,
+          "durationSeconds": 1.5157916666666666,
+          "pauseMs": 260
+        },
+        {
+          "cueId": "learning-9ce83f2561f009572074:2",
+          "voice": "Thanh Bình",
+          "startSeconds": 5.068104166666667,
+          "durationSeconds": 1.750625,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-9ce83f2561f009572074.b73214aaa820359a.v1.mp3",
+      "transcript": "Chọn một đồ vật quen thuộc, an toàn và không chứa đồ nóng. Nói hai đặc điểm em cảm nhận được. Mỗi người có thể chọn từ khác nhau.",
+      "transcriptSha256": "9ce83f2561f00957207465a3ee5d646185e74079491bcbc548bb454754773bfd",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-e3a3abdbf901b5696ed6",
+      "profileHash": "39be7e9f4adbccb8c63fd3c30f7a5e805b0532c22be803109098c11ee1a1f0f1",
+      "audioSha256": "3cb6101c6013681e83b89c2844611e0c5c5ec39df5292abd335bee98df24aaa7",
+      "bytes": 35468,
+      "durationSeconds": 2.872042,
+      "rms": 0.09281229227781296,
+      "peak": 0.6548165082931519,
+      "timeline": [
+        {
+          "cueId": "learning-e3a3abdbf901b5696ed6:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.7120208333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-e3a3abdbf901b5696ed6.39be7e9f4adbccb8.v1.mp3",
+      "transcript": "Câu nào cho biết đặc điểm khi chạm vào chiếc khăn?",
+      "transcriptSha256": "e3a3abdbf901b5696ed6fb5e2e224df4a8c2acb0d8469e1d795952be610d565c",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-906ec22a655b1ac71fdf",
+      "profileHash": "1a593ec8cb95aa96274181f6f3bcec5cf57a738f8ef4f79f7d419bd508236d5a",
+      "audioSha256": "09002bbef7ad1b0e4cd3dd5417781702b0b6977e6e1c94b9df80c712bae23121",
+      "bytes": 12428,
+      "durationSeconds": 0.95425,
+      "rms": 0.07702576369047165,
+      "peak": 0.6078510880470276,
+      "timeline": [
+        {
+          "cueId": "learning-906ec22a655b1ac71fdf:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 0.79425,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-906ec22a655b1ac71fdf.1a593ec8cb95aa96.v1.mp3",
+      "transcript": "Chiếc khăn mềm.",
+      "transcriptSha256": "906ec22a655b1ac71fdffbf0ea8daaf4d09c830e43a9ea80a0ed520ae997072d",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-3e6cf2789f6f763dc946",
+      "profileHash": "9b1a57869de34d9d948ea8de462a6ffbcba0f98e1c6a509cc2e672f82ec5c572",
+      "audioSha256": "0a9705b6f4b499da641f2a1eb9997c107e94a0e7908a1fe524a0d85afc44e834",
+      "bytes": 16172,
+      "durationSeconds": 1.271958,
+      "rms": 0.07824085652828217,
+      "peak": 0.6197916865348816,
+      "timeline": [
+        {
+          "cueId": "learning-3e6cf2789f6f763dc946:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.1119375,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-3e6cf2789f6f763dc946.9b1a57869de34d9d.v1.mp3",
+      "transcript": "Đây là chiếc khăn.",
+      "transcriptSha256": "3e6cf2789f6f763dc9464ee37f0cd5201d67dc8d37b18dfa68cbe92e94f0dda7",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-d8438403b9a108f1a423",
+      "profileHash": "0e0eca090c0ed77903a1c4e5e55485a36825c39a81adc8d90d0060286892fb32",
+      "audioSha256": "ea0f81529a95f6c90329285f75e40ea4ee2c71ad9f07fe5a5775546685ee8f94",
+      "bytes": 28844,
+      "durationSeconds": 2.317917,
+      "rms": 0.090413399040699,
+      "peak": 0.6442838311195374,
+      "timeline": [
+        {
+          "cueId": "learning-d8438403b9a108f1a423:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.1578958333333333,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-d8438403b9a108f1a423.0e0eca090c0ed779.v1.mp3",
+      "transcript": "Từ mềm miêu tả cảm giác khi chạm vào khăn.",
+      "transcriptSha256": "d8438403b9a108f1a42397dff55167f90cfc4ee41c75fd219b9927a33db0af93",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-40248ebc38c636f358fb",
+      "profileHash": "1861a597b99834f6a0c718255a71f4b6b9f18dac6b163664ee0147f30c780aef",
+      "audioSha256": "8896005a7dae3474d5c98cefeb6d88f6741783524cf9beefdc3d9ecddf62466f",
+      "bytes": 35468,
+      "durationSeconds": 2.872167,
+      "rms": 0.09173326939344406,
+      "peak": 0.561583936214447,
+      "timeline": [
+        {
+          "cueId": "learning-40248ebc38c636f358fb:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.7121458333333335,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-40248ebc38c636f358fb.1861a597b99834f6.v1.mp3",
+      "transcript": "Muốn người nghe hiểu rõ âm thanh, em có thể nói gì?",
+      "transcriptSha256": "40248ebc38c636f358fb3851eb7e213729e1571a50549c771d324576a58179b3",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-fdeabe88e9dc38552c10",
+      "profileHash": "61e7f05e9cb69c2b43ddc20fa4e30e7f437e7fbd4c52d91130efbafbb6d652b0",
+      "audioSha256": "fa905733b475c5d752bebb25d3d2127a99c00e76241c5b53aa61a116e66b0a52",
+      "bytes": 29708,
+      "durationSeconds": 2.393708,
+      "rms": 0.08697891980409622,
+      "peak": 0.6443650126457214,
+      "timeline": [
+        {
+          "cueId": "learning-fdeabe88e9dc38552c10:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 2.2336875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-fdeabe88e9dc38552c10.61e7f05e9cb69c2b.v1.mp3",
+      "transcript": "Có một âm thanh.",
+      "transcriptSha256": "fdeabe88e9dc38552c109a4e774a321b617fddb2c6802f7607f7e31ce3eadf07",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-8145ce7ffc79ddfeeeb9",
+      "profileHash": "b1cd4b9c29fc244d2b1c0a886dd415f33bf81fd9c68a67139fce7f7ef5f77a40",
+      "audioSha256": "c3d50340f6f4635bf3fbbcd448e4f8fad0e3d0498404d06d9a8e7b4211c887fe",
+      "bytes": 22220,
+      "durationSeconds": 1.754667,
+      "rms": 0.06891308724880219,
+      "peak": 0.675433874130249,
+      "timeline": [
+        {
+          "cueId": "learning-8145ce7ffc79ddfeeeb9:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 1.5946666666666667,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-8145ce7ffc79ddfeeeb9.b1cd4b9c29fc244d.v1.mp3",
+      "transcript": "Tiếng gõ ngắn, ngắt quãng.",
+      "transcriptSha256": "8145ce7ffc79ddfeeeb9cbe1494adb60d296dfc6f9a99b7ff275eabc1c6da945",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    },
+    {
+      "id": "learning-bbfe4c964d4ab7444443",
+      "profileHash": "385c46b9b9d152a607e14b25240c2662d6019c33bc577d3ccb650e64f0b03225",
+      "audioSha256": "66c695e231be66e81236414ad119a33d37cf0b9c0c9263de54a8bbf717113b91",
+      "bytes": 39212,
+      "durationSeconds": 3.189875,
+      "rms": 0.09549867361783981,
+      "peak": 0.6633442044258118,
+      "timeline": [
+        {
+          "cueId": "learning-bbfe4c964d4ab7444443:0",
+          "voice": "Thanh Bình",
+          "startSeconds": 0,
+          "durationSeconds": 3.029875,
+          "pauseMs": 160
+        }
+      ],
+      "file": "learning-bbfe4c964d4ab7444443.385c46b9b9d152a6.v1.mp3",
+      "transcript": "Ngắn và ngắt quãng giúp người nghe hiểu thêm đặc điểm tiếng gõ.",
+      "transcriptSha256": "bbfe4c964d4ab74444432baaf0196c96c46d0829ea453b8eea063eaaeafe8c4d",
+      "voice": "Thanh Bình",
+      "listeningReview": "pending"
+    }
+  ]
+}
