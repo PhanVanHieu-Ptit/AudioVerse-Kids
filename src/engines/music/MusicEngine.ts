@@ -30,7 +30,8 @@ export class MusicEngine {
     this.volume = Math.min(1, Math.max(0, value));
     if (this.context && this.master) {
       const now = this.context.currentTime;
-      this.master.gain.cancelScheduledValues(now);
+      // Keep the current ramp value, including when the slider moves rapidly.
+      // setTargetAtTime can follow another target continuously without cancellation.
       this.master.gain.setTargetAtTime(this.volume * MAX_GAIN, now, 0.02);
     }
   }
@@ -61,13 +62,12 @@ export class MusicEngine {
     const context = this.context;
     await context.resume();
     if (revision !== this.revision || this.disposed) return false;
-    this.master ??= context.createGain();
-    this.master.gain.setValueAtTime(
-      this.volume * MAX_GAIN,
-      context.currentTime,
-    );
-    this.master.disconnect();
-    this.master.connect(context.destination);
+    if (!this.master) {
+      const master = context.createGain();
+      master.gain.setValueAtTime(this.volume * MAX_GAIN, context.currentTime);
+      master.connect(context.destination);
+      this.master = master;
+    }
     this.finish = onEnded;
     const origin = context.currentTime + 0.025;
     let offset = 0;

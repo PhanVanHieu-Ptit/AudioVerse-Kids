@@ -11,6 +11,7 @@ import {
   MAX_MUSIC_STEPS,
   musicNotes,
   stepLabel,
+  type Beats,
   type InstrumentId,
   type MusicStep,
   type NoteId,
@@ -24,6 +25,8 @@ import {
 import { useMusicEngine } from '@/hooks/useMusicEngine';
 import { MusicGames } from './MusicGames';
 import { SequenceEditor } from './SequenceEditor';
+import { SequentialPlayer } from './SequentialPlayer';
+import { RhythmExplorer } from './RhythmExplorer';
 import './music.css';
 
 function initialLibrary() {
@@ -45,6 +48,7 @@ export default function MusicPlaygroundPage() {
   const [volume, setVolume] = useState(DEFAULT_MUSIC_VOLUME);
   const [shortcuts, setShortcuts] = useState(false);
   const [recording, setRecording] = useState(true);
+  const [beats, setBeats] = useState<Beats>(1);
   const [steps, setSteps] = useState<MusicStep[]>([]);
   const [tempo, setTempo] = useState(DEFAULT_TEMPO);
   const [name, setName] = useState('Giai điệu của em');
@@ -79,8 +83,8 @@ export default function MusicPlaygroundPage() {
   }
 
   function playNote(note: NoteId) {
-    const step: MusicStep = { note, instrument, beats: 1 };
-    void audio.play([step]);
+    const step: MusicStep = { note, instrument, beats };
+    void audio.play([step], tempo);
     if (recording && steps.length < MAX_MUSIC_STEPS) {
       setSteps((previous) =>
         previous.length < MAX_MUSIC_STEPS ? [...previous, step] : previous,
@@ -235,23 +239,25 @@ export default function MusicPlaygroundPage() {
           <legend>Chọn tiếng nhạc cụ</legend>
           <div className="music-instrument-grid">
             {InstrumentLibrary.map((item) => (
-              <AccessibleButton
-                key={item.id}
-                variant="secondary"
-                aria-pressed={instrument === item.id}
-                onClick={() => {
-                  audio.stop();
-                  setInstrument(item.id);
-                  setMessage(`Đã chọn ${item.name}. ${item.description}`);
-                }}
-              >
-                <span>{item.name}</span>{' '}
-                <small>Họ {item.family.toLowerCase()}</small>
-              </AccessibleButton>
+              <div key={item.id}>
+                <AccessibleButton
+                  variant="secondary"
+                  aria-pressed={instrument === item.id}
+                  aria-describedby={`music-instrument-${item.id}`}
+                  onClick={() => {
+                    audio.stop();
+                    setInstrument(item.id);
+                    setMessage(`Đã chọn ${item.name}. ${item.description}`);
+                  }}
+                >
+                  <span>{item.name}</span>{' '}
+                  <small>Họ {item.family.toLowerCase()}</small>
+                </AccessibleButton>
+                <p id={`music-instrument-${item.id}`}>{item.description}</p>
+              </div>
             ))}
           </div>
         </fieldset>
-        <p>{currentInstrument.description}</p>
         <AccessibleButton
           onClick={() =>
             void audio.play(
@@ -260,6 +266,7 @@ export default function MusicPlaygroundPage() {
                 instrument,
                 beats: 1,
               })),
+              tempo,
             )
           }
         >
@@ -285,6 +292,26 @@ export default function MusicPlaygroundPage() {
           />
           Thêm nốt đã chơi vào bản nhạc
         </label>
+        <p>
+          {recording
+            ? 'Chế độ ghi chuỗi: các nốt được giữ theo thứ tự, không cần chơi đúng thời gian.'
+            : 'Chế độ sáng tạo tự do: chơi thử thoải mái. Bật thêm nốt khi em muốn ghi lại.'}
+        </p>
+        <div className="music-step-fields">
+          <label>
+            Độ dài nốt mới và khoảng nghỉ mới
+            <select
+              value={beats}
+              onChange={(event) =>
+                setBeats(Number(event.target.value) as Beats)
+              }
+            >
+              <option value={0.5}>Nửa phách</option>
+              <option value={1}>Một phách</option>
+              <option value={2}>Hai phách</option>
+            </select>
+          </label>
+        </div>
         <p id="music-keyboard-help">
           Chạm vào nút để chơi. Với bàn phím: Tab đến từng nốt rồi Enter hoặc
           dấu cách. Khi bật phím tắt, Tab vào khu vực bên dưới; A S D F G H J K
@@ -316,6 +343,7 @@ export default function MusicPlaygroundPage() {
             ))}
           </div>
         </div>
+        <SequentialPlayer onPlay={playNote} />
       </section>
 
       <section className="music-panel" aria-labelledby="music-compose-title">
@@ -326,7 +354,7 @@ export default function MusicPlaygroundPage() {
           {editing
             ? 'Đang chỉnh sửa bản đã lưu. Chọn Lưu thay đổi để cập nhật.'
             : 'Đang sáng tác bản mới.'}{' '}
-          Mỗi nốt vừa chơi được thêm một phách khi bật thêm nốt.
+          Mỗi nốt vừa chơi được ghi theo độ dài đã chọn khi bật thêm nốt.
         </p>
         <div className="music-step-fields">
           <label>
@@ -369,7 +397,7 @@ export default function MusicPlaygroundPage() {
             variant="secondary"
             disabled={steps.length >= MAX_MUSIC_STEPS}
             onClick={() =>
-              changeSteps([...steps, { note: null, instrument, beats: 1 }])
+              changeSteps([...steps, { note: null, instrument, beats }])
             }
           >
             Thêm khoảng nghỉ
@@ -486,7 +514,16 @@ export default function MusicPlaygroundPage() {
           </ul>
         )}
       </section>
-      <MusicGames audio={audio} />
+      <RhythmExplorer
+        tempo={tempo}
+        remaining={MAX_MUSIC_STEPS - steps.length}
+        onPlay={(pattern) => void audio.play(pattern, tempo)}
+        onAdd={(pattern) => {
+          if (steps.length + pattern.length <= MAX_MUSIC_STEPS)
+            changeSteps([...steps, ...pattern]);
+        }}
+      />
+      <MusicGames audio={audio} tempo={tempo} />
     </div>
   );
 }

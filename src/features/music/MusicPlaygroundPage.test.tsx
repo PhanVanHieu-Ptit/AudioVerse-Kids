@@ -5,7 +5,12 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { stopAudio } from '@/engines/audio/audioFocus';
 import { deferred } from '@/test/audioTestUtils';
 import { musicAudioPlatform } from '@/test/musicAudioPlatform';
-import { loadCompositions, MUSIC_STORAGE_KEY } from '@/lib/music/compositions';
+import {
+  loadCompositions,
+  MUSIC_STORAGE_KEY,
+  saveCompositions,
+} from '@/lib/music/compositions';
+import { InstrumentLibrary } from '@/engines/music/InstrumentLibrary';
 import MusicPlaygroundPage from './MusicPlaygroundPage';
 
 function open() {
@@ -154,6 +159,169 @@ describe('Music Playground', () => {
     ).toHaveFocus();
   });
 
+  it('supports sequential keyboard play, announces the note and keeps navigation silent', async () => {
+    const p = musicAudioPlatform();
+    const user = userEvent.setup();
+    open();
+    const previous = screen.getByRole('button', { name: 'Nốt trước' });
+    const next = screen.getByRole('button', { name: 'Nốt tiếp theo' });
+    const selected = screen.getByRole('status', { name: 'Nốt đang chọn' });
+    previous.focus();
+    await user.keyboard('{Enter}');
+    expect(selected).toHaveTextContent('Nốt 8 trên 8: Đô cao');
+    expect(previous).toHaveFocus();
+    next.focus();
+    await user.keyboard(' ');
+    expect(selected).toHaveTextContent('Nốt 1 trên 8: Đô');
+    await user.keyboard('{Enter}');
+    expect(selected).toHaveTextContent('Nốt 2 trên 8: Rê');
+    expect(p.constructor).not.toHaveBeenCalled();
+    const play = screen.getByRole('button', { name: 'Phát nốt đang chọn' });
+    expect(play).toHaveAccessibleDescription('Nốt 2 trên 8: Rê.');
+    play.focus();
+    await user.keyboard(' ');
+    expect(p.oscillators).toHaveLength(1);
+    expect(screen.getByRole('combobox', { name: 'Nốt ở bước 1' })).toHaveValue(
+      'D4',
+    );
+    await user.click(screen.getByRole('checkbox', { name: /Bật phím tắt/ }));
+    next.focus();
+    await user.keyboard('a');
+    expect(p.oscillators).toHaveLength(1);
+    expect(fireEvent.keyDown(pad('Đô'), { key: 'ArrowDown' })).toBe(true);
+    expect(
+      fireEvent.keyDown(pad('Đô'), { key: 'h', ctrlKey: true, altKey: true }),
+    ).toBe(true);
+    expect(fireEvent.keyDown(pad('Đô'), { key: 's', isComposing: true })).toBe(
+      true,
+    );
+    expect(p.oscillators).toHaveLength(1);
+  });
+
+  it('plays and records chosen durations at the selected tempo and supports free creation', async () => {
+    const p = musicAudioPlatform();
+    const user = userEvent.setup();
+    open();
+    await user.selectOptions(
+      screen.getByRole('combobox', { name: /Tốc độ/ }),
+      '60',
+    );
+    await user.selectOptions(
+      screen.getByRole('combobox', { name: /Độ dài nốt mới/ }),
+      '2',
+    );
+    await user.click(pad('Mi'));
+    expect(p.oscillators.at(-1)!.stop).toHaveBeenCalledWith(12.025);
+    await user.click(screen.getByRole('button', { name: 'Thêm khoảng nghỉ' }));
+    expect(screen.getByRole('combobox', { name: 'Độ dài bước 2' })).toHaveValue(
+      '2',
+    );
+    await user.click(
+      screen.getByRole('checkbox', { name: 'Thêm nốt đã chơi vào bản nhạc' }),
+    );
+    expect(screen.getByText(/Chế độ sáng tạo tự do:/)).toBeVisible();
+    await user.click(
+      screen.getByRole('button', { name: 'Phát nốt đang chọn' }),
+    );
+    expect(p.oscillators).toHaveLength(2);
+    expect(
+      screen.getByRole('heading', { name: 'Chuỗi của em: 2 trên 64 bước' }),
+    ).toBeVisible();
+    await user.click(screen.getByRole('button', { name: 'Lưu bản nhạc' }));
+    expect(loadCompositions()[0]).toMatchObject({
+      tempo: 60,
+      steps: [
+        { note: 'E4', instrument: 'piano', beats: 2 },
+        { note: null, instrument: 'piano', beats: 2 },
+      ],
+    });
+  });
+
+  it('offers an accessible sound description for every instrument without autoplay on selection', async () => {
+    const p = musicAudioPlatform();
+    const user = userEvent.setup();
+    open();
+    for (const instrument of InstrumentLibrary) {
+      const button = screen.getByRole('button', {
+        name: new RegExp(`^${instrument.name} Họ`),
+      });
+      expect(button).toHaveAccessibleDescription(instrument.description);
+      await user.click(button);
+    }
+    expect(p.constructor).not.toHaveBeenCalled();
+  });
+
+  it('explores rhythms without a quiz and inserts editable beats and rests at the current tempo', async () => {
+    const p = musicAudioPlatform();
+    const user = userEvent.setup();
+    open();
+    await user.selectOptions(
+      screen.getByRole('combobox', { name: /Tốc độ/ }),
+      '60',
+    );
+    await user.selectOptions(
+      screen.getByRole('combobox', { name: 'Mẫu nhịp để khám phá' }),
+      '1',
+    );
+    expect(p.constructor).not.toHaveBeenCalled();
+    await user.click(
+      screen.getByRole('button', { name: 'Nghe mẫu nhịp đang chọn' }),
+    );
+    expect(p.oscillators.map((node) => node.start.mock.calls[0]?.[0])).toEqual([
+      10.025, 10.525, 11.025, 12.025, 12.525,
+    ]);
+    expect(
+      screen.getByRole('heading', { name: 'Chuỗi của em: 0 trên 64 bước' }),
+    ).toBeVisible();
+    await user.click(
+      screen.getByRole('button', { name: 'Thêm nhịp vào bản nhạc' }),
+    );
+    expect(screen.getByRole('combobox', { name: 'Nốt ở bước 3' })).toHaveValue(
+      'rest',
+    );
+    expect(screen.getByRole('combobox', { name: 'Độ dài bước 3' })).toHaveValue(
+      '1',
+    );
+    await user.click(screen.getByRole('button', { name: 'Lưu bản nhạc' }));
+    expect(loadCompositions()[0]!.steps).toHaveLength(5);
+    expect(
+      loadCompositions()[0]!.steps.every((step) => step.instrument === 'drum'),
+    ).toBe(true);
+  });
+
+  it('keeps full compositions playable and prevents partial insertion of a rhythm', async () => {
+    const p = musicAudioPlatform();
+    saveCompositions([
+      {
+        id: 'full',
+        name: 'Bản đầy',
+        tempo: 100,
+        steps: Array.from({ length: 63 }, () => ({
+          note: 'C4',
+          instrument: 'piano',
+          beats: 1,
+        })),
+      },
+    ]);
+    const user = userEvent.setup();
+    open();
+    await user.click(
+      screen.getByRole('button', { name: 'Chỉnh sửa bản nhạc Bản đầy' }),
+    );
+    expect(
+      screen.getByRole('button', { name: 'Thêm nhịp vào bản nhạc' }),
+    ).toBeDisabled();
+    await user.click(pad('Đô'));
+    await user.click(pad('Rê'));
+    expect(p.oscillators).toHaveLength(2);
+    expect(composer()).toHaveTextContent('Đã đủ 64 bước');
+    expect(
+      screen.getByRole('button', { name: 'Thêm khoảng nghỉ' }),
+    ).toBeDisabled();
+    await user.click(screen.getByRole('button', { name: 'Lưu thay đổi' }));
+    expect(loadCompositions()[0]!.steps).toHaveLength(64);
+  });
+
   it('keeps the draft after a failed save and does not overwrite unreadable storage', async () => {
     musicAudioPlatform();
     const user = userEvent.setup();
@@ -281,5 +449,32 @@ describe('Music Playground', () => {
     expect(
       screen.getByRole('status', { name: 'Kết quả trò chơi âm nhạc' }),
     ).toHaveTextContent('Đúng rồi');
+  });
+
+  it('uses the selected tempo for both the quiz prompt and rhythm answers', async () => {
+    vi.spyOn(Math, 'random').mockReturnValue(0);
+    const p = musicAudioPlatform();
+    const user = userEvent.setup();
+    open();
+    await user.selectOptions(
+      screen.getByRole('combobox', { name: /Tốc độ/ }),
+      '60',
+    );
+    await user.click(screen.getByRole('button', { name: 'Nghe đề bài' }));
+    expect(p.oscillators.map((node) => node.start.mock.calls[0]?.[0])).toEqual([
+      10.025, 11.025, 12.025,
+    ]);
+    await user.click(
+      screen.getByRole('button', { name: 'Nhận diện nhịp điệu' }),
+    );
+    await user.click(screen.getByRole('button', { name: 'Nghe đề bài' }));
+    const prompt = p.oscillators
+      .slice(3)
+      .map((node) => node.start.mock.calls[0]?.[0]);
+    act(() => p.end());
+    await user.click(screen.getByRole('button', { name: 'Nghe nhịp 1' }));
+    expect(
+      p.oscillators.slice(9).map((node) => node.start.mock.calls[0]?.[0]),
+    ).toEqual(prompt);
   });
 });

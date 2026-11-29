@@ -113,6 +113,54 @@ describe('MusicEngine and InstrumentLibrary', () => {
     },
   );
 
+  it('preserves a smooth volume ramp across rapid adjustments and new playback', async () => {
+    const p = musicAudioPlatform();
+    const engine = new MusicEngine();
+    engine.setVolume(0.2);
+    await engine.play([note]);
+    const master = p.gains[0]!;
+    expect(master.gain.setValueAtTime).toHaveBeenCalledWith(0.024, 10);
+    engine.setVolume(0.8);
+    p.context.currentTime += 0.005;
+    engine.setVolume(0.4);
+    await engine.play([note]);
+    expect(master.gain.setValueAtTime).toHaveBeenCalledOnce();
+    expect(master.gain.cancelScheduledValues).not.toHaveBeenCalled();
+    expect(master.gain.setTargetAtTime).toHaveBeenLastCalledWith(
+      0.048,
+      10.005,
+      0.02,
+    );
+    expect(master.connect).toHaveBeenCalledOnce();
+    expect(master.disconnect).not.toHaveBeenCalled();
+    await engine.dispose();
+  });
+
+  it('snapshots a phrase before asynchronous resume and cancels every scheduled future note', async () => {
+    const p = musicAudioPlatform();
+    const pending = deferred<void>();
+    p.context.resume.mockReturnValueOnce(pending.promise);
+    const engine = new MusicEngine();
+    const steps = [{ ...note }, { ...note, beats: 2 as const }];
+    const ended = vi.fn();
+    const playing = engine.play(steps, 60, ended);
+    steps[0]!.note = 'G4';
+    steps.pop();
+    pending.resolve();
+    await playing;
+    expect(p.oscillators).toHaveLength(2);
+    expect(p.oscillators[0]!.frequency.setValueAtTime).toHaveBeenCalledWith(
+      261.63,
+      10.025,
+    );
+    engine.stop();
+    for (const voice of p.oscillators)
+      expect(voice.stop).toHaveBeenLastCalledWith(10.015);
+    p.end();
+    expect(ended).not.toHaveBeenCalled();
+    await engine.dispose();
+  });
+
   it('only starts the latest of concurrent play requests', async () => {
     const p = musicAudioPlatform();
     const pending = deferred<void>();
