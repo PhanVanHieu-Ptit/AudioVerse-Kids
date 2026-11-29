@@ -15,8 +15,10 @@ import type { useMusicEngine } from '@/hooks/useMusicEngine';
 
 export function MusicGames({
   audio,
+  tempo,
 }: {
   audio: ReturnType<typeof useMusicEngine>;
+  tempo: number;
 }) {
   const [mode, setMode] = useState<'melody' | 'rhythm'>('melody');
   const [melody, setMelody] = useState<NoteId[]>(() => createMelody());
@@ -50,7 +52,7 @@ export function MusicGames({
     setFeedback(musicVoiceMessages.listening);
     void audio.play(
       mode === 'melody' ? melodySteps(melody) : rhythmSteps(rhythm),
-      100,
+      tempo,
       () => {
         setHeard(true);
         setFeedback(
@@ -169,7 +171,7 @@ export function MusicGames({
                 <h3>Nhịp {index + 1}</h3>
                 <AccessibleButton
                   variant="secondary"
-                  onClick={() => void audio.play(rhythmSteps(index))}
+                  onClick={() => void audio.play(rhythmSteps(index), tempo)}
                 >
                   Nghe nhịp {index + 1}
                 </AccessibleButton>

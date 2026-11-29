@@ -88,6 +88,12 @@
 .music-note-grid .music-note {
   flex-direction: column;
 }
+.music-instrument-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+}
+.music-instrument-grid .button {
+  width: 100%;
+}
 .music-instrument-grid small {
   font-size: var(--font-xs);
 }

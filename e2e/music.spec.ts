@@ -123,3 +123,69 @@ test('music is available offline with local composition playback and both games'
   await page.getByRole('button', { name: 'Nghe nhịp 1' }).click();
   await expect(page.getByRole('button', { name: 'Chọn nhịp 1' })).toBeEnabled();
 });
+
+test('music: sequential controls and rhythm exploration create a locally editable composition', async ({
+  page,
+}) => {
+  await page.goto('/music');
+  await page.getByRole('combobox', { name: /Tốc độ/ }).selectOption('80');
+  await page
+    .getByRole('combobox', { name: /Độ dài nốt mới/ })
+    .selectOption('0.5');
+  const next = page.getByRole('button', { name: 'Nốt tiếp theo' });
+  await next.focus();
+  await page.keyboard.press('Enter');
+  await expect(next).toBeFocused();
+  await expect(page.getByRole('status', { name: 'Nốt đang chọn' })).toHaveText(
+    'Nốt 2 trên 8: Rê.',
+  );
+  const play = page.getByRole('button', { name: 'Phát nốt đang chọn' });
+  await play.focus();
+  await page.keyboard.press('Space');
+  await expect(
+    page.getByRole('combobox', { name: 'Nốt ở bước 1' }),
+  ).toHaveValue('D4');
+  await expect(
+    page.getByRole('combobox', { name: 'Độ dài bước 1' }),
+  ).toHaveValue('0.5');
+  await page
+    .getByRole('checkbox', { name: 'Thêm nốt đã chơi vào bản nhạc' })
+    .uncheck();
+  await play.click();
+  await expect(
+    page.getByRole('heading', { name: 'Chuỗi của em: 1 trên 64 bước' }),
+  ).toBeVisible();
+  await page
+    .getByRole('combobox', { name: 'Mẫu nhịp để khám phá' })
+    .selectOption('2');
+  await page.getByRole('button', { name: 'Nghe mẫu nhịp đang chọn' }).click();
+  await page.getByRole('button', { name: 'Thêm nhịp vào bản nhạc' }).click();
+  await page.getByRole('textbox', { name: 'Tên bản nhạc' }).fill('Nhịp vui');
+  await page.getByRole('button', { name: 'Lưu bản nhạc', exact: true }).click();
+  await page.reload();
+  await page
+    .getByRole('button', { name: 'Chỉnh sửa bản nhạc Nhịp vui' })
+    .click();
+  await expect(page.getByRole('combobox', { name: /Tốc độ/ })).toHaveValue(
+    '80',
+  );
+  await expect(
+    page.getByRole('combobox', { name: 'Nốt ở bước 1' }),
+  ).toHaveValue('D4');
+  await expect(
+    page.getByRole('combobox', { name: 'Độ dài bước 1' }),
+  ).toHaveValue('0.5');
+  await expect(
+    page.getByRole('combobox', { name: 'Nốt ở bước 3' }),
+  ).toHaveValue('rest');
+  await expect(
+    page.getByRole('combobox', { name: 'Nhạc cụ ở bước 3' }),
+  ).toHaveValue('drum');
+  expect(
+    (
+      await new AxeBuilder({ page })
+        .withTags(['wcag2a', 'wcag2aa', 'wcag21aa'])
+        .analyze()
+    ).violations,
+  ).toEqual([]);
+});
