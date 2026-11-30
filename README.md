@@ -265,3 +265,7 @@ Sau nhiệm vụ routing, thư viện đã có catalog, trang nghe/đọc theo c
 ## Learning Hub
 
 Learning Hub, lesson schema, LearningPlayer, QuizEngine, ProgressStore và Teacher Content Selector: xem [hướng dẫn triển khai và rà soát](docs/learning/README.md). Các bài mẫu đang chờ người phụ trách duyệt trước khi xuất hiện trong thư viện của trẻ.
+
+## Personalization không cần tài khoản
+
+Settings schema, IndexedDB v4, migration dữ liệu cũ, chế độ khách, đặt lại cấu hình, xóa dữ liệu và hướng dẫn kiểm thử: xem [tài liệu Personalization](docs/personalization.md).

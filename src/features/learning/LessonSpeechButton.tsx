@@ -39,8 +39,8 @@ export function LessonSpeechButton({
           const { preferences } = preferencesStore.getState();
           voiceGuidance.configure({
             enabled: true,
-            rate: preferences.guidanceRate,
-            volume: preferences.guidanceVolume,
+            rate: preferences.readingRate,
+            volume: preferences.volume,
             // Keep a consistent narrator; a failed MP3 must not switch to a robotic device voice.
             ttsEnabled: false,
           });

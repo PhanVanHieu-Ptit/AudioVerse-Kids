@@ -9,8 +9,11 @@ import { RouteContentBoundary } from '@/app/RouteContentBoundary';
 import { discoverySections, sections } from '@/content/sections';
 import { LiveAnnouncer } from '@/accessibility/LiveAnnouncer';
 import { GuidanceStatus } from '@/accessibility/GuidanceStatus';
+import { useStore } from 'zustand';
+import { storageSession } from '@/lib/storage/storageSession';
 
 export function AppLayout() {
+  const mode = useStore(storageSession, (state) => state.mode);
   useEffect(() => {
     void activityStore.getState().initialize();
   }, []);
@@ -69,7 +72,9 @@ export function AppLayout() {
           <span>Cùng nghe. Cùng học. Cùng lớn.</span>
           <span className="privacy-note">
             <Icon name="shield" />
-            Không cần tài khoản
+            {mode === 'guest'
+              ? 'Chế độ khách · Chỉ giữ trong phiên này'
+              : 'Không cần tài khoản'}
           </span>
         </header>
         <main id="main-content" tabIndex={-1}>
@@ -90,9 +95,12 @@ export function AppLayout() {
 
 function RouteContent() {
   const { pathname } = useLocation();
+  const generation = useStore(storageSession, (state) => state.generation);
   // Remount the boundary when navigating away from a failed lazy chunk.
   return (
-    <RouteContentBoundary key={pathname}>
+    <RouteContentBoundary
+      key={`${pathname}:${pathname === '/settings' ? '' : generation}`}
+    >
       <Suspense fallback={<RouteLoadingState />}>
         <Outlet />
       </Suspense>

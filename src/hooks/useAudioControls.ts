@@ -11,6 +11,7 @@ import { audioShortcuts, controlFeedbackTone } from '@/content/audioControls';
 import { playerLabels } from '@/content/audioPlayer';
 import { useAudioPlayer } from './useAudioPlayer';
 import { useVoiceGuidance } from './useVoiceGuidance';
+import { usePreferences } from './usePreferences';
 
 export interface AudioControlsOptions {
   resource?: AudioResource | undefined;
@@ -40,7 +41,11 @@ export function useAudioControls({
   const player = useAudioPlayer(channel, engine);
   const guidance = useVoiceGuidance();
   const [helpOpen, setHelpOpen] = useState(false);
-  const [shortcutsEnabled, setShortcutsEnabled] = useState(false);
+  const { preferences, updatePreference } = usePreferences();
+  const shortcutsEnabled = preferences.controlMode === 'keyboard';
+  const setShortcutsEnabled = (enabled: boolean) => {
+    void updatePreference('controlMode', enabled ? 'keyboard' : 'standard');
+  };
   const [feedbackEnabled, setFeedbackEnabled] = useState(false);
   const [feedbackUnavailable, setFeedbackUnavailable] = useState(false);
   const feedback = useRef<TonePreview | undefined>(undefined);

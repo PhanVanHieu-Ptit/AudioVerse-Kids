@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useStore } from 'zustand';
+import { storageSession } from '@/lib/storage/storageSession';
 import { storyRecordings } from '@/content/storyAudio';
 import {
   cachedStoryFileCount,
@@ -6,6 +8,7 @@ import {
 } from '@/lib/stories/offlineStory';
 
 export function useStoryDownload(storyId: string) {
+  const guest = useStore(storageSession, (state) => state.mode === 'guest');
   const resources = storyRecordings(storyId).map((item) => item.resource);
   const [status, setStatus] = useState<
     'checking' | 'available' | 'downloading' | 'ready' | 'cancelled' | 'error'
@@ -38,6 +41,7 @@ export function useStoryDownload(storyId: string) {
   }, [storyId, resources.length]);
 
   const start = useCallback(() => {
+    if (guest) return;
     if (controller.current) return;
     const request = new AbortController();
     controller.current = request;
@@ -59,9 +63,9 @@ export function useStoryDownload(storyId: string) {
       .finally(() => {
         if (controller.current === request) controller.current = null;
       });
-  }, [storyId]);
+  }, [storyId, guest]);
   return {
-    status,
+    status: guest ? ('guest' as const) : status,
     completed,
     total: resources.length,
     bytes: resources.reduce((sum, item) => sum + item.bytes, 0),

@@ -3,8 +3,10 @@ import { GameAudio } from '@/engines/audio/GameAudio';
 import { registerAudioStop, stopAudio } from '@/engines/audio/audioFocus';
 import { voiceGuidance } from '@/engines/audio/VoiceGuidance';
 import type { GameSound } from '@/types/game';
+import { usePreferences } from './usePreferences';
 
 export function useGameAudio() {
+  const { preferences } = usePreferences();
   const engine = useRef<GameAudio | null>(null);
   const revision = useRef(0);
   const stopRef = useRef<() => void>(() => undefined);
@@ -33,6 +35,9 @@ export function useGameAudio() {
       void player.dispose().catch(() => undefined);
     };
   }, []);
+  useEffect(() => {
+    engine.current?.setVolume(preferences.volume);
+  }, [preferences.volume]);
 
   async function play(sound: GameSound) {
     const player = engine.current;

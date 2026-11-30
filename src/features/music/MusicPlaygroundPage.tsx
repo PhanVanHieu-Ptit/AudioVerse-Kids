@@ -5,7 +5,6 @@ import { AccessibleButton } from '@/components/atoms/AccessibleButton';
 import { VoiceGuidanceButton } from '@/accessibility/VoiceGuidanceButton';
 import { musicVoiceMessages } from '@/content/musicVoiceMessages';
 import {
-  DEFAULT_MUSIC_VOLUME,
   DEFAULT_TEMPO,
   InstrumentLibrary,
   MAX_MUSIC_STEPS,
@@ -23,15 +22,16 @@ import {
   type Composition,
 } from '@/lib/music/compositions';
 import { useMusicEngine } from '@/hooks/useMusicEngine';
+import { usePreferences } from '@/hooks/usePreferences';
 import { MusicGames } from './MusicGames';
 import { SequenceEditor } from './SequenceEditor';
 import { SequentialPlayer } from './SequentialPlayer';
 import { RhythmExplorer } from './RhythmExplorer';
 import './music.css';
 
-function initialLibrary() {
+async function initialLibrary() {
   try {
-    return { songs: loadCompositions(), error: '' };
+    return { songs: await loadCompositions(), error: '' };
   } catch {
     return {
       songs: [] as Composition[],
@@ -43,10 +43,34 @@ function initialLibrary() {
 
 export default function MusicPlaygroundPage() {
   const audio = useMusicEngine();
-  const [library, setLibrary] = useState(initialLibrary);
+  const [library, setLibrary] = useState({
+    songs: [] as Composition[],
+    error: '',
+    loading: true,
+  });
+  const [saving, setSaving] = useState(false);
+  useEffect(() => {
+    let mounted = true;
+    void initialLibrary().then((value) => {
+      if (mounted) setLibrary({ ...value, loading: false });
+    });
+    return () => {
+      mounted = false;
+    };
+  }, []);
   const [instrument, setInstrument] = useState<InstrumentId>('piano');
-  const [volume, setVolume] = useState(DEFAULT_MUSIC_VOLUME);
-  const [shortcuts, setShortcuts] = useState(false);
+  const {
+    preferences,
+    updatePreference,
+    status: preferenceStatus,
+  } = usePreferences();
+  const guest = preferenceStatus === 'guest';
+  const volume = preferences.volume;
+  const shortcuts = preferences.controlMode === 'keyboard';
+  const setMusicVolume = audio.setVolume;
+  useEffect(() => {
+    setMusicVolume(volume);
+  }, [setMusicVolume, volume]);
   const [recording, setRecording] = useState(true);
   const [beats, setBeats] = useState<Beats>(1);
   const [steps, setSteps] = useState<MusicStep[]>([]);
@@ -119,10 +143,11 @@ export default function MusicPlaygroundPage() {
     if (!event.repeat) playNote(note.id);
   }
 
-  function commit(songs: Composition[], success: string) {
+  async function commit(songs: Composition[], success: string) {
     try {
-      saveCompositions(songs);
-      setLibrary({ songs, error: '' });
+      setSaving(true);
+      await saveCompositions(songs);
+      setLibrary({ songs, error: '', loading: false });
       setMessage(success);
       return true;
     } catch {
@@ -130,11 +155,20 @@ export default function MusicPlaygroundPage() {
         'Chưa lưu được thay đổi trên thiết bị. Bộ nhớ có thể đầy hoặc bị chặn. Bản đang soạn vẫn còn ở đây; em hãy thử lại.',
       );
       return false;
+    } finally {
+      setSaving(false);
     }
   }
 
-  function save() {
-    if (!steps.length || !name.trim() || library.error) return;
+  async function save() {
+    if (
+      !steps.length ||
+      !name.trim() ||
+      library.error ||
+      library.loading ||
+      saving
+    )
+      return;
     const song: Composition = {
       id: editing ?? crypto.randomUUID(),
       name: name.trim(),
@@ -144,7 +178,14 @@ export default function MusicPlaygroundPage() {
     const next = editing
       ? library.songs.map((item) => (item.id === editing ? song : item))
       : [...library.songs, song];
-    if (commit(next, `Đã lưu ${song.name} trên thiết bị này.`))
+    if (
+      await commit(
+        next,
+        guest
+          ? `Đã giữ ${song.name} trong phiên khách này.`
+          : `Đã lưu ${song.name} trên thiết bị này.`,
+      )
+    )
       setEditing(song.id);
   }
 
@@ -178,8 +219,8 @@ export default function MusicPlaygroundPage() {
           label="Nghe hướng dẫn từng bước"
         />
         <p>
-          Âm lượng bắt đầu ở 30%. Em hãy để âm lượng thiết bị ở mức nhỏ, dễ
-          chịu. Mỗi lần chỉ phát một chuỗi âm thanh.
+          Âm lượng dùng theo cài đặt của em. Em hãy để âm lượng thiết bị ở mức
+          nhỏ, dễ chịu. Mỗi lần chỉ phát một chuỗi âm thanh.
         </p>
         <p>
           Âm thanh được tổng hợp tại thiết bị, gợi tiếng nhạc cụ, không dùng bản
@@ -206,7 +247,7 @@ export default function MusicPlaygroundPage() {
           aria-valuetext={`${Math.round(volume * 100)} phần trăm`}
           onChange={(event) => {
             const next = Number(event.target.value) / 100;
-            setVolume(next);
+            void updatePreference('volume', next);
             audio.setVolume(next);
           }}
         />
@@ -280,7 +321,12 @@ export default function MusicPlaygroundPage() {
           <input
             type="checkbox"
             checked={shortcuts}
-            onChange={(event) => setShortcuts(event.target.checked)}
+            onChange={(event) => {
+              void updatePreference(
+                'controlMode',
+                event.target.checked ? 'keyboard' : 'standard',
+              );
+            }}
           />
           Bật phím tắt A S D F G H J K trong khu vực chơi nhạc
         </label>
@@ -324,7 +370,10 @@ export default function MusicPlaygroundPage() {
           aria-label="Khu vực chơi nhạc"
           aria-describedby="music-keyboard-help"
         >
-          <div className="music-note-grid">
+          <div
+            className="music-note-grid"
+            hidden={preferences.controlMode === 'sequential'}
+          >
             {musicNotes.map((note) => (
               <AccessibleButton
                 key={note.id}
@@ -404,6 +453,8 @@ export default function MusicPlaygroundPage() {
           </AccessibleButton>
           <AccessibleButton
             disabled={
+              saving ||
+              library.loading ||
               !steps.length ||
               !name.trim() ||
               !!library.error ||
@@ -445,16 +496,27 @@ export default function MusicPlaygroundPage() {
 
       <section className="music-panel" aria-labelledby="music-library-title">
         <h2 id="music-library-title" ref={libraryHeading} tabIndex={-1}>
-          Bản nhạc đã lưu trên thiết bị
+          {guest
+            ? 'Bản nhạc trong phiên khách'
+            : 'Bản nhạc đã lưu trên thiết bị'}
         </h2>
         <p>
-          Đã lưu {library.songs.length} trên {MAX_COMPOSITIONS} bản. Xóa dữ liệu
-          trình duyệt sẽ xóa các bản nhạc này.
+          {guest
+            ? `Đang giữ ${library.songs.length} trên ${MAX_COMPOSITIONS} bản trong phiên khách. Rời chế độ khách hoặc tải lại trang sẽ bỏ các bản này.`
+            : `Đã lưu ${library.songs.length} trên ${MAX_COMPOSITIONS} bản. Xóa dữ liệu trình duyệt sẽ xóa các bản nhạc này.`}
         </p>
-        {library.error ? (
+        {library.loading ? (
+          <p role="status">Đang mở thư viện…</p>
+        ) : library.error ? (
           <>
             <p role="alert">{library.error}</p>
-            <AccessibleButton onClick={() => setLibrary(initialLibrary())}>
+            <AccessibleButton
+              onClick={() => {
+                void initialLibrary().then((value) =>
+                  setLibrary({ ...value, loading: false }),
+                );
+              }}
+            >
               Tải lại thư viện
             </AccessibleButton>
           </>
@@ -493,10 +555,11 @@ export default function MusicPlaygroundPage() {
                   <AccessibleButton
                     variant="danger"
                     aria-label={`Xóa bản nhạc ${song.name}`}
-                    onClick={() => {
+                    disabled={saving}
+                    onClick={async () => {
                       audio.stop();
                       if (
-                        commit(
+                        await commit(
                           library.songs.filter((item) => item.id !== song.id),
                           `Đã xóa ${song.name}.`,
                         )

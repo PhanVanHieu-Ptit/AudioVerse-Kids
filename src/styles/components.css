@@ -612,6 +612,45 @@ select {
 .settings-panel + .settings-panel {
   margin-top: var(--space-3);
 }
+
+.settings-fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.settings-panel .form-field {
+  grid-template-columns: minmax(0, 1fr);
+}
+.settings-panel select {
+  width: 100%;
+  min-width: 0;
+}
+.settings-topics,
+.settings-confirmation {
+  display: grid;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: var(--space-3);
+  border: 1px solid var(--color-control-border);
+  border-radius: var(--radius-sm);
+}
+.settings-topics label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--target-size);
+}
+.settings-topics input {
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+}
+.settings-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
 .keyboard-help > div {
   padding-bottom: var(--space-2);
   border-bottom: 1px solid var(--color-border);

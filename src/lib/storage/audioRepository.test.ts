@@ -21,7 +21,7 @@ describe('offline audio repository', () => {
     await old.put('activityProgress', { position: 2 }, 'game');
     old.close();
     const current = await openDatabase();
-    expect(current.version).toBe(3);
+    expect(current.version).toBe(4);
     expect(await current.get('preferences', 'display-v1')).toEqual({
       largeText: true,
     });

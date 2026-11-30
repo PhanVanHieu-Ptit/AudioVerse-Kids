@@ -264,7 +264,7 @@ test('a voice update replaces obsolete downloads before reporting offline readin
     async ({ id, src }) => {
       const blob = await (await fetch(src)).blob();
       await new Promise<void>((resolve, reject) => {
-        const request = indexedDB.open('audioverse-kids', 3);
+        const request = indexedDB.open('audioverse-kids');
         request.onerror = () => reject(request.error);
         request.onsuccess = () => {
           const database = request.result;

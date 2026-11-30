@@ -4,6 +4,7 @@ import { tonePreview } from '@/content/designSystem';
 import type { AudioControlState } from '@/content/audioControls';
 import { registerAudioStop, stopAudio } from '@/engines/audio/audioFocus';
 import { voiceGuidance } from '@/engines/audio/VoiceGuidance';
+import { preferencesStore } from '@/stores/preferencesStore';
 
 export function useTonePreview(
   configuration: Parameters<TonePreview['play']>[0] = tonePreview,
@@ -51,7 +52,11 @@ export function useTonePreview(
     stopAudio(stopPlayback.current);
     const currentRequest = ++request.current;
     try {
-      await preview.play(configuration);
+      await preview.play({
+        ...configuration,
+        gain:
+          configuration.gain * preferencesStore.getState().preferences.volume,
+      });
       if (engine.current === preview && request.current === currentRequest)
         setState('playing');
     } catch {

@@ -69,6 +69,30 @@ function platform() {
 afterEach(() => vi.unstubAllGlobals());
 
 describe('game audio synthesis', () => {
+  it('applies preferred volume through a shared output and can mute live cues', async () => {
+    const p = platform();
+    const master = {
+      gain: {
+        value: 1,
+        setValueAtTime: vi.fn(),
+        linearRampToValueAtTime: vi.fn(),
+        exponentialRampToValueAtTime: vi.fn(),
+      },
+      connect: vi.fn(),
+      disconnect: vi.fn(),
+    };
+    p.context.createGain.mockReturnValueOnce(master);
+    const engine = new GameAudio(vi.fn());
+    engine.setVolume(0.4);
+    expect(p.constructor).not.toHaveBeenCalled();
+    await engine.play(instrumentSounds[0]!);
+    expect(master.gain.value).toBe(0.4);
+    expect(p.nodes[0]!.envelope.connect).toHaveBeenCalledWith(master);
+    engine.setVolume(0);
+    expect(master.gain.value).toBe(0);
+    await engine.dispose();
+    expect(master.disconnect).toHaveBeenCalled();
+  });
   it('synthesizes every instrument cue without fetching any file', async () => {
     const p = platform();
     const ended = vi.fn();

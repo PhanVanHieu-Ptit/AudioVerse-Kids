@@ -1,3 +1,9 @@
+import { openDatabase } from '@/lib/storage/database';
+import {
+  isGuest,
+  localOperation,
+  storageGeneration,
+} from '@/lib/storage/storageSession';
 import {
   isMusicStep,
   MAX_MUSIC_STEPS,
@@ -43,11 +49,19 @@ function validSongs(value: unknown): value is Composition[] {
   );
 }
 
-export function loadCompositions(): Composition[] {
-  const raw = localStorage.getItem(MUSIC_STORAGE_KEY);
-  if (raw === null) return [];
-  if (raw.length > 300_000) throw new Error('Music storage too large');
-  const data: unknown = JSON.parse(raw);
+let guestSongs: Composition[] = [];
+let guestGeneration = -1;
+export function resetCompositionSession() {
+  guestGeneration = storageGeneration();
+  guestSongs = [];
+}
+function guestLibrary() {
+  if (guestGeneration !== storageGeneration()) {
+    resetCompositionSession();
+  }
+  return guestSongs;
+}
+function parseLibrary(data: unknown): Composition[] {
   if (
     !data ||
     typeof data !== 'object' ||
@@ -57,14 +71,60 @@ export function loadCompositions(): Composition[] {
     !validSongs(data.songs)
   )
     throw new Error('Invalid music storage');
-  return data.songs;
+  return data.songs.map((song) => ({
+    id: song.id,
+    name: song.name,
+    tempo: song.tempo,
+    steps: song.steps.map((step) => ({
+      note: step.note,
+      instrument: step.instrument,
+      beats: step.beats,
+    })),
+  }));
 }
 
-/** Commit before changing the UI, so quota/security failures never pretend to save. */
-export function saveCompositions(songs: Composition[]) {
-  if (!validSongs(songs)) throw new Error('Invalid compositions');
-  localStorage.setItem(
-    MUSIC_STORAGE_KEY,
-    JSON.stringify({ version: 1, songs }),
-  );
+export async function loadCompositions(): Promise<Composition[]> {
+  if (isGuest()) return structuredClone(guestLibrary());
+  return localOperation(async () => {
+    const db = await openDatabase();
+    try {
+      const saved = await db.get('compositions', 'library');
+      if (saved !== undefined) return parseLibrary(saved);
+      // Import the old localStorage library only once, after a successful IDB commit.
+      let raw: string | null = null;
+      try {
+        raw = localStorage.getItem(MUSIC_STORAGE_KEY);
+      } catch {
+        return [];
+      }
+      if (raw === null) return [];
+      if (raw.length > 300_000) throw new Error('Music storage too large');
+      const songs = parseLibrary(JSON.parse(raw));
+      await db.put('compositions', { version: 1, songs }, 'library');
+      localStorage.removeItem(MUSIC_STORAGE_KEY);
+      return songs;
+    } finally {
+      db.close();
+    }
+  }, []);
+}
+
+/** Commit before changing the UI so storage failures never pretend to save. */
+export async function saveCompositions(songs: Composition[]) {
+  const clean = parseLibrary({ version: 1, songs });
+  if (isGuest()) {
+    guestLibrary();
+    guestSongs = structuredClone(clean);
+    return;
+  }
+  return localOperation(async () => {
+    const db = await openDatabase();
+    try {
+      const current = await db.get('compositions', 'library');
+      if (current !== undefined) parseLibrary(current);
+      await db.put('compositions', { version: 1, songs: clean }, 'library');
+    } finally {
+      db.close();
+    }
+  }, undefined);
 }

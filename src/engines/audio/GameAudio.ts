@@ -37,6 +37,14 @@ export class GameAudio {
   private request: AbortController | undefined;
   private buffers = new Map<string, AudioBuffer>();
   private revision = 0;
+  private volume: number | undefined;
+  private master: GainNode | undefined;
+
+  setVolume(value: number) {
+    if (!Number.isFinite(value)) return;
+    this.volume = Math.max(0, Math.min(1, value));
+    if (this.master) this.master.gain.value = this.volume;
+  }
 
   constructor(private readonly ended: () => void) {}
 
@@ -68,6 +76,12 @@ export class GameAudio {
     const context = this.context;
     await context.resume();
     if (revision !== this.revision) return;
+    if (this.volume !== undefined && !this.master) {
+      this.master = context.createGain();
+      this.master.gain.value = this.volume;
+      this.master.connect(context.destination);
+    }
+    const output = this.master ?? context.destination;
     if (sound.audioSrc) {
       try {
         let buffer = this.buffers.get(sound.audioSrc);
@@ -88,7 +102,7 @@ export class GameAudio {
         this.recording = source;
         source.buffer = buffer;
         // Files are loudness-normalized offline; do not attenuate or transpose.
-        source.connect(context.destination);
+        source.connect(output);
         source.onended = () => {
           source.disconnect();
           if (revision === this.revision) {
@@ -123,7 +137,7 @@ export class GameAudio {
         envelope.gain.linearRampToValueAtTime(gain, start + 0.02);
         envelope.gain.exponentialRampToValueAtTime(0.001, end - 0.02);
         envelope.gain.linearRampToValueAtTime(0, end);
-        oscillator.connect(envelope).connect(context.destination);
+        oscillator.connect(envelope).connect(output);
         oscillator.onended = () => {
           oscillator.disconnect();
           envelope.disconnect();
@@ -172,6 +186,8 @@ export class GameAudio {
     this.stop();
     const context = this.context;
     this.context = undefined;
+    this.master?.disconnect();
+    this.master = undefined;
     this.buffers.clear();
     if (context && context.state !== 'closed') await context.close();
   }

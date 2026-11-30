@@ -176,7 +176,7 @@ for (const path of ['/help', '/settings', '/games/am-cao-am-tram']) {
       expect(
         await page.locator('.setting-option').evaluateAll(
           (fields) =>
-            fields.length === 4 &&
+            fields.length === 5 &&
             fields.every((field) => {
               const text = field.querySelector('span');
               return (

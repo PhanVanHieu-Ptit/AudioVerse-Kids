@@ -33,6 +33,7 @@ export class AudioEngine {
   private interrupted: InterruptedNarration | undefined;
   private disposed = false;
   private duckingFactor: number;
+  private backgroundMusicEnabled = true;
 
   constructor(options: AudioEngineOptions = {}) {
     this.store = options.store ?? createAudioStore();
@@ -105,7 +106,8 @@ export class AudioEngine {
     channel: AudioChannelName = 'narration',
     options: PlayOptions = {},
   ) {
-    if (this.disposed) return Promise.resolve(false);
+    if (this.disposed || (channel === 'music' && !this.backgroundMusicEnabled))
+      return Promise.resolve(false);
     void this.mixer.unlock();
     if (channel === 'narration') {
       this.resetInterruption();
@@ -118,6 +120,8 @@ export class AudioEngine {
     this.channels[channel].pause();
   }
   resume(channel: AudioChannelName = 'narration') {
+    if (channel === 'music' && !this.backgroundMusicEnabled)
+      return Promise.resolve(false);
     if (this.disposed || !this.channels[channel].getSnapshot().resource)
       return Promise.resolve(false);
     void this.mixer.unlock();
@@ -135,6 +139,8 @@ export class AudioEngine {
       this.stop(name);
   };
   replay(channel: AudioChannelName = 'narration') {
+    if (channel === 'music' && !this.backgroundMusicEnabled)
+      return Promise.resolve(false);
     if (this.disposed || !this.channels[channel].getSnapshot().resource)
       return Promise.resolve(false);
     void this.mixer.unlock();
@@ -157,6 +163,11 @@ export class AudioEngine {
         ? this.duckingFactor
         : 1,
     );
+  }
+
+  setBackgroundMusicEnabled(enabled: boolean) {
+    this.backgroundMusicEnabled = enabled;
+    if (!enabled) this.stop('music');
   }
 
   /** Queue only advances on ended; errors/blocked playback wait for explicit retry. */

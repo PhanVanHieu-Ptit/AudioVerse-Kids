@@ -140,3 +140,6 @@
   padding-block: 0.75rem;
 }
 /* No animated feedback: OS and in-app reduced-motion settings work unchanged. */
+.music-note-grid[hidden] {
+  display: none;
+}
