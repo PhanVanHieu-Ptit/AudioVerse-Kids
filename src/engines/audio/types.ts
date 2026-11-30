@@ -3,6 +3,7 @@ export interface AudioResource {
   src: string;
   title: string;
   transcript: string;
+  sha256?: string;
 }
 
 export type AudioChannelName = 'narration' | 'music' | 'effects';

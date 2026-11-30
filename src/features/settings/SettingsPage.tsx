@@ -6,6 +6,8 @@ import { FormField } from '@/components/molecules/FormField';
 import { VoiceSettings } from './VoiceSettings';
 import { PersonalizationSettings } from './PersonalizationSettings';
 import { DataSettings } from './DataSettings';
+import { OfflineSettings } from './OfflineSettings';
+import { PwaInstall } from './PwaInstall';
 import { useStore } from 'zustand';
 import { storageSession } from '@/lib/storage/storageSession';
 
@@ -90,6 +92,8 @@ export default function SettingsPage() {
         )}
       </fieldset>
       <DataSettings />
+      <PwaInstall />
+      <OfflineSettings />
       <aside className="privacy-panel">
         <h2>Không gian riêng của em</h2>
         <p>

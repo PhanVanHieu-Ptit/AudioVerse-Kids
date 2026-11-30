@@ -11,9 +11,11 @@ import { LiveAnnouncer } from '@/accessibility/LiveAnnouncer';
 import { GuidanceStatus } from '@/accessibility/GuidanceStatus';
 import { useStore } from 'zustand';
 import { storageSession } from '@/lib/storage/storageSession';
+import { captureInstallPrompt } from '@/lib/offline/install';
 
 export function AppLayout() {
   const mode = useStore(storageSession, (state) => state.mode);
+  useEffect(captureInstallPrompt, []);
   useEffect(() => {
     void activityStore.getState().initialize();
   }, []);

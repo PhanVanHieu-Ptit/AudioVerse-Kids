@@ -143,16 +143,9 @@ Các kiểm tra tự động không thay thế thử nghiệm thủ công với 
 
 ## Offline và PWA
 
-`vite-plugin-pwa` dùng `generateSW`, precache HTML, CSS, JS (bao gồm lazy chunks) và icon cục bộ. Sau khi tải thành công lần đầu và service worker cài đặt xong, các trang của vỏ ứng dụng có thể mở offline. Có thông báo khi sẵn sàng offline. Cập nhật dùng chế độ `prompt`: người dùng chọn cập nhật, tránh tự tải lại giữa hoạt động.
+Application shell được precache bằng service worker có kiểm tra SHA-256. Truyện JSON, dữ liệu trò chơi và audio có gói tải riêng, version, dung lượng dự kiến, tiến độ và kiểm chứng đầy đủ trước khi báo sẵn sàng. Bản cũ được giữ nếu cập nhật lỗi; hỗ trợ tiếp tục tải, quota, phát hiện tệp hỏng/thu hồi lưu trữ và khôi phục cache giao diện. Cài đặt có danh sách gói và hướng dẫn cài PWA.
 
-PWA tắt ở development để tránh cache làm nhiễu HMR. Kiểm tra offline bằng bản production:
-
-```sh
-npm run build
-npm run preview
-```
-
-Mở trang online, chờ thông báo sẵn sàng để giao diện/bản chữ dùng được offline. Với audio truyện, vào trang truyện, chọn **Tải truyện để nghe ngoại tuyến** và chờ thông báo đã lưu đủ trước khi tắt mạng. E2E kiểm tra nghe cảnh chưa mở từ IndexedDB sau reload. Trình duyệt có thể thu hồi cache/lưu trữ; không cam kết dữ liệu tồn tại vĩnh viễn.
+PWA tắt ở development. Kiểm tra bằng `npm run build` rồi `npm run preview`; tải đủ gói trước khi ngắt mạng. Xem [hướng dẫn offline, kiến trúc và ma trận kiểm thử](docs/offline-pwa.md). Kiểm thử Chromium không chứng minh khả năng offline trên mọi thiết bị; vẫn cần xác minh Safari/iOS và thiết bị thật.
 
 ## Phạm vi của bản khởi tạo
 

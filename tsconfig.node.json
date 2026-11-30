@@ -31,6 +31,7 @@
     "e2e",
     "tests",
     "scripts/story-content.ts",
+    "scripts/offline-content.ts",
     "scripts/generate-story-audio.ts",
     "scripts/local-tts/*.ts",
     "scripts/learning-content.ts",

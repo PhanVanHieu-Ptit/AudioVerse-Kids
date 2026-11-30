@@ -9,7 +9,8 @@
   },
   "scripts": {
     "dev": "vite --mode development",
-    "build": "npm run learning:validate && npm run typecheck && vite build --mode production",
+    "build": "npm run learning:validate && npm run offline:build && npm run typecheck && vite build --mode production",
+    "offline:build": "node --experimental-strip-types scripts/offline-content.ts",
     "preview": "vite preview",
     "typecheck": "tsc -b",
     "lint": "eslint . --max-warnings 0",
@@ -70,6 +71,10 @@
     "typescript-eslint": "^8.46.4",
     "vite": "^7.2.2",
     "vite-plugin-pwa": "^1.1.0",
-    "vitest": "4.1.12"
+    "vitest": "4.1.12",
+    "workbox-core": "7.4.1",
+    "workbox-precaching": "7.4.1",
+    "workbox-range-requests": "7.4.1",
+    "workbox-routing": "7.4.1"
   }
 }

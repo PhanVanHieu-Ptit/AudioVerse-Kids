@@ -1,6 +1,14 @@
 import { isGuest, localOperation, storageGeneration } from './storageSession';
 import { openDatabase } from './database';
 import type { AudioAssetSource, AudioResource } from '@/engines/audio/types';
+import catalog from '@/content/offline/packages.json';
+import { verifyBlob } from '../offline/integrity';
+
+const integrityByURL = new Map(
+  catalog.flatMap((pack) =>
+    pack.resources.map((item) => [item.src, item] as const),
+  ),
+);
 
 /** Explicit downloads only. A failed save rejects; never claim offline availability. */
 export const audioRepository = {
@@ -8,7 +16,12 @@ export const audioRepository = {
     if (isGuest()) return undefined;
     const db = await openDatabase();
     try {
-      const cached = await db.get('audioAssets', resource.id);
+      const checksum =
+        resource.sha256 ?? integrityByURL.get(resource.src)?.sha256;
+      const versioned = checksum
+        ? await db.get('audioAssets', `asset:${resource.src}:${checksum}`)
+        : undefined;
+      const cached = versioned ?? (await db.get('audioAssets', resource.id));
       return cached?.src === resource.src && cached.blob instanceof Blob
         ? cached.blob
         : undefined;
@@ -74,6 +87,8 @@ export const offlineAudioSource: AudioAssetSource = {
     let cached: Blob | undefined;
     try {
       cached = await audioRepository.read(resource);
+      const expected = integrityByURL.get(resource.src);
+      if (expected && !(await verifyBlob(cached, expected))) cached = undefined;
     } catch {
       /* Storage denial must not prevent online or bundled playback. */
     }
