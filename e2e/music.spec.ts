@@ -34,6 +34,9 @@ test('music: keyboard and touch controls, editing, reload persistence and access
   await page.getByRole('combobox', { name: 'Nốt ở bước 2' }).selectOption('G4');
   await page.getByRole('combobox', { name: 'Độ dài bước 2' }).selectOption('2');
   await page.getByRole('button', { name: 'Lưu bản nhạc', exact: true }).click();
+  await expect(
+    page.getByRole('status', { name: 'Thông báo sáng tác' }),
+  ).toContainText('Đã lưu');
   await page.reload();
   await page
     .getByRole('button', { name: 'Chỉnh sửa bản nhạc Vườn của em' })
@@ -104,6 +107,9 @@ test('music is available offline with local composition playback and both games'
     .getByRole('button', { name: 'Đô A, chơi nốt nhạc', exact: true })
     .click();
   await page.getByRole('button', { name: 'Lưu bản nhạc', exact: true }).click();
+  await expect(
+    page.getByRole('status', { name: 'Thông báo sáng tác' }),
+  ).toContainText('Đã lưu');
   await page.reload();
   await page
     .getByRole('button', { name: 'Nghe bản nhạc Giai điệu của em' })
@@ -162,6 +168,9 @@ test('music: sequential controls and rhythm exploration create a locally editabl
   await page.getByRole('button', { name: 'Thêm nhịp vào bản nhạc' }).click();
   await page.getByRole('textbox', { name: 'Tên bản nhạc' }).fill('Nhịp vui');
   await page.getByRole('button', { name: 'Lưu bản nhạc', exact: true }).click();
+  await expect(
+    page.getByRole('status', { name: 'Thông báo sáng tác' }),
+  ).toContainText('Đã lưu');
   await page.reload();
   await page
     .getByRole('button', { name: 'Chỉnh sửa bản nhạc Nhịp vui' })

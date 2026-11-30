@@ -1,9 +1,11 @@
+import { isGuest, localOperation, storageGeneration } from './storageSession';
 import { openDatabase } from './database';
 import type { AudioAssetSource, AudioResource } from '@/engines/audio/types';
 
 /** Explicit downloads only. A failed save rejects; never claim offline availability. */
 export const audioRepository = {
   async read(resource: AudioResource): Promise<Blob | undefined> {
+    if (isGuest()) return undefined;
     const db = await openDatabase();
     try {
       const cached = await db.get('audioAssets', resource.id);
@@ -19,6 +21,8 @@ export const audioRepository = {
     signal?: AbortSignal,
     integrity?: { bytes: number; sha256: string },
   ): Promise<void> {
+    if (isGuest()) throw new Error('Downloads are unavailable in guest mode');
+    const generation = storageGeneration();
     const response = await fetch(resource.src, signal ? { signal } : {});
     if (!response.ok) throw new Error('Audio download failed');
     const blob = await response.blob();
@@ -36,20 +40,31 @@ export const audioRepository = {
         throw new Error('Audio checksum mismatch');
     }
     signal?.throwIfAborted();
-    const db = await openDatabase();
-    try {
-      await db.put('audioAssets', { src: resource.src, blob }, resource.id);
-    } finally {
-      db.close();
-    }
+    const saved = await localOperation(
+      async () => {
+        signal?.throwIfAborted();
+        const db = await openDatabase();
+        try {
+          await db.put('audioAssets', { src: resource.src, blob }, resource.id);
+        } finally {
+          db.close();
+        }
+        return true;
+      },
+      false,
+      generation,
+    );
+    if (!saved) throw new Error('Storage session changed during download');
   },
   async remove(id: string): Promise<void> {
-    const db = await openDatabase();
-    try {
-      await db.delete('audioAssets', id);
-    } finally {
-      db.close();
-    }
+    await localOperation(async () => {
+      const db = await openDatabase();
+      try {
+        await db.delete('audioAssets', id);
+      } finally {
+        db.close();
+      }
+    }, undefined);
   },
 };
 

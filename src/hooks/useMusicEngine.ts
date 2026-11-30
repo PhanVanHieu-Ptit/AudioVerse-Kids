@@ -70,6 +70,9 @@ export function useMusicEngine() {
     status,
     play,
     stop,
-    setVolume: (value: number) => engine.current?.setVolume(value),
+    setVolume: useCallback(
+      (value: number) => engine.current?.setVolume(value),
+      [],
+    ),
   };
 }

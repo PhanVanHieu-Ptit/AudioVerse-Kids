@@ -1,7 +1,16 @@
-import { act, fireEvent, render, screen, within } from '@testing-library/react';
+import {
+  act,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { deleteDB } from 'idb';
+import { preferencesStore } from '@/stores/preferencesStore';
 import { stopAudio } from '@/engines/audio/audioFocus';
 import { deferred } from '@/test/audioTestUtils';
 import { musicAudioPlatform } from '@/test/musicAudioPlatform';
@@ -26,7 +35,9 @@ const pad = (label: string) =>
   });
 const composer = () =>
   screen.getByRole('status', { name: 'Thông báo sáng tác' });
-beforeEach(() => {
+beforeEach(async () => {
+  await deleteDB('audioverse-kids');
+  await preferencesStore.getState().resetSession();
   localStorage.clear();
 });
 afterEach(() => {
@@ -127,7 +138,7 @@ describe('Music Playground', () => {
     act(() => p.end());
     expect(composer()).toHaveTextContent('Đã phát xong');
     await user.click(screen.getByRole('button', { name: 'Lưu bản nhạc' }));
-    expect(loadCompositions()[0]).toMatchObject({
+    expect((await loadCompositions())[0]).toMatchObject({
       name: 'Hoa nắng',
       steps: [
         { note: 'E4', instrument: 'bell', beats: 2 },
@@ -138,22 +149,24 @@ describe('Music Playground', () => {
     view.unmount();
     open();
     await user.click(
-      screen.getByRole('button', { name: 'Chỉnh sửa bản nhạc Hoa nắng' }),
+      await screen.findByRole('button', {
+        name: 'Chỉnh sửa bản nhạc Hoa nắng',
+      }),
     );
     expect(
       screen.getByRole('heading', { name: '3. Bản nhạc của em' }),
     ).toHaveFocus();
     await user.click(screen.getByRole('button', { name: 'Xóa bước 3' }));
     await user.click(screen.getByRole('button', { name: 'Lưu thay đổi' }));
-    expect(loadCompositions()).toHaveLength(1);
-    expect(loadCompositions()[0]!.steps).toHaveLength(2);
+    expect(await loadCompositions()).toHaveLength(1);
+    expect((await loadCompositions())[0]!.steps).toHaveLength(2);
     await user.click(
       screen.getByRole('button', { name: 'Nghe bản nhạc Hoa nắng' }),
     );
     await user.click(
       screen.getByRole('button', { name: 'Xóa bản nhạc Hoa nắng' }),
     );
-    expect(loadCompositions()).toEqual([]);
+    expect(await loadCompositions()).toEqual([]);
     expect(
       screen.getByRole('heading', { name: 'Bản nhạc đã lưu trên thiết bị' }),
     ).toHaveFocus();
@@ -228,7 +241,7 @@ describe('Music Playground', () => {
       screen.getByRole('heading', { name: 'Chuỗi của em: 2 trên 64 bước' }),
     ).toBeVisible();
     await user.click(screen.getByRole('button', { name: 'Lưu bản nhạc' }));
-    expect(loadCompositions()[0]).toMatchObject({
+    expect((await loadCompositions())[0]).toMatchObject({
       tempo: 60,
       steps: [
         { note: 'E4', instrument: 'piano', beats: 2 },
@@ -283,15 +296,17 @@ describe('Music Playground', () => {
       '1',
     );
     await user.click(screen.getByRole('button', { name: 'Lưu bản nhạc' }));
-    expect(loadCompositions()[0]!.steps).toHaveLength(5);
+    expect((await loadCompositions())[0]!.steps).toHaveLength(5);
     expect(
-      loadCompositions()[0]!.steps.every((step) => step.instrument === 'drum'),
+      (await loadCompositions())[0]!.steps.every(
+        (step) => step.instrument === 'drum',
+      ),
     ).toBe(true);
   });
 
   it('keeps full compositions playable and prevents partial insertion of a rhythm', async () => {
     const p = musicAudioPlatform();
-    saveCompositions([
+    await saveCompositions([
       {
         id: 'full',
         name: 'Bản đầy',
@@ -306,7 +321,7 @@ describe('Music Playground', () => {
     const user = userEvent.setup();
     open();
     await user.click(
-      screen.getByRole('button', { name: 'Chỉnh sửa bản nhạc Bản đầy' }),
+      await screen.findByRole('button', { name: 'Chỉnh sửa bản nhạc Bản đầy' }),
     );
     expect(
       screen.getByRole('button', { name: 'Thêm nhịp vào bản nhạc' }),
@@ -319,7 +334,7 @@ describe('Music Playground', () => {
       screen.getByRole('button', { name: 'Thêm khoảng nghỉ' }),
     ).toBeDisabled();
     await user.click(screen.getByRole('button', { name: 'Lưu thay đổi' }));
-    expect(loadCompositions()[0]!.steps).toHaveLength(64);
+    expect((await loadCompositions())[0]!.steps).toHaveLength(64);
   });
 
   it('keeps the draft after a failed save and does not overwrite unreadable storage', async () => {
@@ -327,22 +342,27 @@ describe('Music Playground', () => {
     const user = userEvent.setup();
     const view = open();
     await user.click(pad('Đô'));
+    await waitFor(() =>
+      expect(
+        screen.getByRole('button', { name: 'Lưu bản nhạc' }),
+      ).toBeEnabled(),
+    );
     const save = vi
-      .spyOn(Storage.prototype, 'setItem')
+      .spyOn(IDBObjectStore.prototype, 'put')
       .mockImplementation(() => {
         throw new Error('Quota');
       });
     await user.click(screen.getByRole('button', { name: 'Lưu bản nhạc' }));
-    expect(composer()).toHaveTextContent('Chưa lưu được');
+    await waitFor(() => expect(composer()).toHaveTextContent('Chưa lưu được'));
     expect(
       screen.getByRole('heading', { name: 'Chuỗi của em: 1 trên 64 bước' }),
     ).toBeVisible();
-    expect(loadCompositions()).toEqual([]);
+    expect(await loadCompositions()).toEqual([]);
     save.mockRestore();
     view.unmount();
     localStorage.setItem(MUSIC_STORAGE_KEY, '{bad');
     open();
-    expect(screen.getByRole('alert')).toHaveTextContent(
+    expect(await screen.findByRole('alert')).toHaveTextContent(
       'Dữ liệu cũ được giữ nguyên',
     );
     await user.click(pad('Đô'));
@@ -350,7 +370,11 @@ describe('Music Playground', () => {
     expect(localStorage.getItem(MUSIC_STORAGE_KEY)).toBe('{bad');
     localStorage.removeItem(MUSIC_STORAGE_KEY);
     await user.click(screen.getByRole('button', { name: 'Tải lại thư viện' }));
-    expect(screen.getByRole('button', { name: 'Lưu bản nhạc' })).toBeEnabled();
+    await vi.waitFor(() =>
+      expect(
+        screen.getByRole('button', { name: 'Lưu bản nhạc' }),
+      ).toBeEnabled(),
+    );
   });
 
   it('cancels deferred playback on stop, other audio focus, backgrounding and unmount', async () => {

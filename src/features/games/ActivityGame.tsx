@@ -30,12 +30,13 @@ import { ChallengeControls } from './ChallengeControls';
 import './games.css';
 
 export function ActivityGame({ game }: { game: ActivityGameDefinition }) {
+  const preferenceStatus = useStore(preferencesStore, (state) => state.status);
   const status = useStore(activityStore, (state) => state.status);
   const record = useStore(
     activityStore,
     (state) => state.records[activityKey('game', game.id)],
   );
-  if (status === 'loading')
+  if (status === 'loading' || preferenceStatus === 'loading')
     return <LoadingState label="Đang mở tiến độ trên thiết bị…" />;
   return <GamePlayer game={game} initial={record?.game} />;
 }
@@ -56,7 +57,13 @@ function GamePlayer({
     preferencesStore,
     (state) => state.preferences.voiceGuidance,
   );
-  const [progress, setProgress] = useState(() => restoreGame(game, initial));
+  const [progress, setProgress] = useState(() => {
+    const restored = restoreGame(game, initial);
+    if (!initial)
+      restored.selectedLevel =
+        preferencesStore.getState().preferences.contentLevel ?? 1;
+    return restored;
+  });
   const latest = useRef(progress);
   const title = useRef<HTMLHeadingElement>(null);
   const wasActive = useRef(false);

@@ -12,10 +12,13 @@ import { storyInterface } from '@/content/storyInterface';
 import audioAvailability from '@/content/stories/audio-availability.json';
 import { filterStories } from '@/lib/stories/filterStories';
 import { activityPath } from '@/types/activity';
+import { usePreferences } from '@/hooks/usePreferences';
+import { personalizeContent } from '@/lib/personalization';
 import './Stories.css';
 
 export default function StoriesPage() {
   const [params, setParams] = useSearchParams();
+  const { preferences } = usePreferences();
   const searchInput = useRef<HTMLInputElement>(null);
   const query = params.get('q') ?? '';
   const level = storyLevels.find(
@@ -24,11 +27,17 @@ export default function StoriesPage() {
   const collection = storyCollections.collections.find(
     (item) => item.id === params.get('collection'),
   );
-  const results = filterStories(stories, {
-    query,
-    level: level?.id ?? null,
-    storyIds: collection?.storyIds ?? null,
-  });
+  const results = personalizeContent(
+    filterStories(stories, {
+      query,
+      level: level?.id ?? null,
+      storyIds: collection?.storyIds ?? null,
+    }),
+    preferences,
+    (story) => story.themes,
+    params.has('level'),
+    params.has('collection'),
+  );
 
   function changeFilter(key: string, value: string) {
     setParams(
@@ -49,6 +58,12 @@ export default function StoriesPage() {
         description={sections.stories.description}
       />
       <p className="story-notice">{storyInterface.audioAvailable}</p>
+      {(preferences.contentLevel || preferences.favoriteTopics.length > 0) && (
+        <p>
+          Các truyện hợp lựa chọn của em được gợi ý trước. Em vẫn có thể xem mọi
+          truyện và tự chọn cấp độ.
+        </p>
+      )}
       {stories.length === 0 ? (
         <EmptyState
           headingLevel={2}

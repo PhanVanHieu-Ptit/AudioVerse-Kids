@@ -9,6 +9,17 @@ export function AppProviders({ children }: PropsWithChildren) {
   useEffect(() => audioManager.attach(), []);
 
   useEffect(() => {
+    audioManager.setVolume(preferences.volume, 'narration');
+    audioManager.setVolume(preferences.volume, 'effects');
+    audioManager.setVolume(preferences.volume, 'music');
+    audioManager.setPlaybackRate(preferences.readingRate);
+    audioManager.setBackgroundMusicEnabled(preferences.backgroundMusic);
+  }, [
+    preferences.volume,
+    preferences.readingRate,
+    preferences.backgroundMusic,
+  ]);
+  useEffect(() => {
     void initialize();
   }, [initialize]);
   useEffect(() => {
@@ -20,6 +31,7 @@ export function AppProviders({ children }: PropsWithChildren) {
     document.documentElement.dataset.reducedMotion = String(
       preferences.reducedMotion,
     );
+    document.documentElement.dataset.controlMode = preferences.controlMode;
   }, [preferences]);
 
   return <ErrorBoundary>{children}</ErrorBoundary>;

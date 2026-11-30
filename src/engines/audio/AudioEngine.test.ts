@@ -31,6 +31,21 @@ afterEach(async () => {
 });
 
 describe('AudioEngine concurrency and interruption', () => {
+  it('requires allowed background music, stops it when disabled and never autoplays when enabled', async () => {
+    const { engine, media, state } = setup();
+    engine.setBackgroundMusicEnabled(false);
+    expect(await engine.play(resource('background'), 'music')).toBe(false);
+    expect(media).toHaveLength(0);
+    engine.setBackgroundMusicEnabled(true);
+    expect(media).toHaveLength(0);
+    expect(await engine.play(resource('background'), 'music')).toBe(true);
+    engine.setBackgroundMusicEnabled(false);
+    expect(state().channels.music.status).toBe('stopped');
+    expect(await engine.resume('music')).toBe(false);
+    expect(await engine.replay('music')).toBe(false);
+    expect(await engine.play(resource('foreground'))).toBe(true);
+    expect(state().channels.narration.status).toBe('playing');
+  });
   it('creates neither media nor AudioContext at construction', () => {
     const context = vi.fn();
     vi.stubGlobal('AudioContext', context);

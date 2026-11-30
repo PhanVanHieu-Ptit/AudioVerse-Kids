@@ -23,7 +23,8 @@ export function ActivityNavigationGuard() {
       event.returnValue = '';
     }
   });
-  const memoryOnly = status === 'memory' || saveStatus === 'error';
+  const guest = status === 'guest';
+  const memoryOnly = guest || status === 'memory' || saveStatus === 'error';
 
   async function leave() {
     if (blocker.state !== 'blocked') return;
@@ -41,9 +42,11 @@ export function ActivityNavigationGuard() {
       open={blocker.state === 'blocked'}
       title="Em muốn tạm rời hoạt động?"
       description={
-        memoryOnly
-          ? 'Chưa lưu được tiến độ trên thiết bị. Tiến độ chỉ được giữ trong phiên này; tải lại hoặc đóng trang có thể làm mất tiến độ.'
-          : 'Em có thể ở lại hoặc tạm rời. Tiến độ sẽ được lưu trên thiết bị để em tiếp tục sau.'
+        guest
+          ? 'Chế độ khách: tiến độ chỉ giữ trong phiên này. Em có thể tạm rời và tiếp tục khi chưa tải lại hoặc đóng trang.'
+          : memoryOnly
+            ? 'Chưa lưu được tiến độ trên thiết bị. Tiến độ chỉ được giữ trong phiên này; tải lại hoặc đóng trang có thể làm mất tiến độ.'
+            : 'Em có thể ở lại hoặc tạm rời. Tiến độ sẽ được lưu trên thiết bị để em tiếp tục sau.'
       }
       onClose={() => {
         if (!leaving && blocker.state === 'blocked') blocker.reset();
@@ -66,7 +69,7 @@ export function ActivityNavigationGuard() {
         >
           {memoryOnly ? 'Rời đi, giữ trong phiên' : 'Lưu và tạm rời'}
         </AccessibleButton>
-        {memoryOnly && (
+        {memoryOnly && !guest && (
           <AccessibleButton
             variant="quiet"
             loading={saveStatus === 'saving'}

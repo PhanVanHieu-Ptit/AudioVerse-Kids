@@ -4,79 +4,98 @@ import { displayOptions } from '@/content/settings';
 import { usePreferences } from '@/hooks/usePreferences';
 import { FormField } from '@/components/molecules/FormField';
 import { VoiceSettings } from './VoiceSettings';
+import { PersonalizationSettings } from './PersonalizationSettings';
+import { DataSettings } from './DataSettings';
+import { useStore } from 'zustand';
+import { storageSession } from '@/lib/storage/storageSession';
 
 export default function SettingsPage() {
   const { preferences, status, saveStatus, updatePreference } =
     usePreferences();
+  const busy = useStore(storageSession, (state) => state.busy);
   return (
     <>
       <PageHeading
         title="Cài đặt cho em"
-        description="Chọn cách hiển thị giúp em sử dụng thoải mái nhất."
+        description="Chọn nội dung, âm thanh và cách điều khiển phù hợp với em. Không cần tài khoản."
       />
-      {status === 'loading' ? (
-        <LoadingState />
-      ) : (
-        <section className="settings-panel" aria-labelledby="display-title">
-          <h2 id="display-title">Hiển thị và chuyển động</h2>
-          <p>Các lựa chọn được áp dụng ngay và chỉ lưu trên thiết bị này.</p>
-          <FormField label="Giao diện">
-            {(control) => (
-              <select
-                {...control}
-                value={preferences.theme}
-                onChange={(event) => {
-                  void updatePreference(
-                    'theme',
-                    event.target.value === 'dark' ? 'dark' : 'light',
-                  );
-                }}
-              >
-                <option value="light">Sáng</option>
-                <option value="dark">Tối</option>
-              </select>
-            )}
-          </FormField>
-          <div className="settings-options">
-            {displayOptions.map((option) => (
-              <label className="setting-option" key={option.key}>
-                <span>
-                  <strong>{option.title}</strong>
-                  <span id={`${option.key}-description`}>
-                    {option.description}
-                  </span>
-                </span>
-                <input
-                  type="checkbox"
-                  role="switch"
-                  aria-label={option.title}
-                  aria-describedby={`${option.key}-description`}
-                  checked={preferences[option.key]}
+      <fieldset className="settings-fields" disabled={busy}>
+        <legend className="sr-only">Cá nhân hóa trải nghiệm</legend>
+        {status === 'loading' ? (
+          <LoadingState />
+        ) : (
+          <section className="settings-panel" aria-labelledby="display-title">
+            <h2 id="display-title">Hiển thị và chuyển động</h2>
+            <p>
+              Các lựa chọn được áp dụng ngay. Chọn cách lưu trong phần Dữ liệu
+              trên thiết bị.
+            </p>
+            <FormField label="Giao diện">
+              {(control) => (
+                <select
+                  {...control}
+                  value={preferences.theme}
                   onChange={(event) => {
-                    void updatePreference(option.key, event.target.checked);
+                    void updatePreference(
+                      'theme',
+                      event.target.value === 'dark' ? 'dark' : 'light',
+                    );
                   }}
-                />
-              </label>
-            ))}
-          </div>
-          <p role="status" className="save-status">
-            {status === 'memory'
-              ? 'Không thể lưu trên thiết bị. Em vẫn dùng được cài đặt trong phiên này.'
-              : saveStatus === 'saving'
-                ? 'Đang lưu cài đặt…'
-                : saveStatus === 'saved'
-                  ? 'Đã lưu cài đặt trên thiết bị.'
-                  : 'Em có thể thay đổi bất cứ lúc nào.'}
-          </p>
-        </section>
-      )}
-      {status !== 'loading' && <VoiceSettings />}
+                >
+                  <option value="light">Sáng</option>
+                  <option value="dark">Tối</option>
+                </select>
+              )}
+            </FormField>
+            <div className="settings-options">
+              {displayOptions.map((option) => (
+                <label className="setting-option" key={option.key}>
+                  <span>
+                    <strong>{option.title}</strong>
+                    <span id={`${option.key}-description`}>
+                      {option.description}
+                    </span>
+                  </span>
+                  <input
+                    type="checkbox"
+                    role="switch"
+                    aria-label={option.title}
+                    aria-describedby={`${option.key}-description`}
+                    checked={preferences[option.key]}
+                    onChange={(event) => {
+                      void updatePreference(option.key, event.target.checked);
+                    }}
+                  />
+                </label>
+              ))}
+            </div>
+            <p role="status" className="save-status">
+              {status === 'guest'
+                ? 'Chế độ khách: cài đặt chỉ giữ trong phiên này.'
+                : status === 'memory'
+                  ? 'Không thể lưu trên thiết bị. Em vẫn dùng được cài đặt trong phiên này.'
+                  : saveStatus === 'saving'
+                    ? 'Đang lưu cài đặt…'
+                    : saveStatus === 'saved'
+                      ? 'Đã lưu cài đặt trên thiết bị.'
+                      : 'Em có thể thay đổi bất cứ lúc nào.'}
+            </p>
+          </section>
+        )}
+        {status !== 'loading' && (
+          <>
+            <PersonalizationSettings />
+            <VoiceSettings />
+          </>
+        )}
+      </fieldset>
+      <DataSettings />
       <aside className="privacy-panel">
         <h2>Không gian riêng của em</h2>
         <p>
           Không đăng nhập, không quảng cáo, không theo dõi. Cài đặt được lưu cục
-          bộ; xóa dữ liệu trang web trong trình duyệt sẽ xóa các lựa chọn đã
-          lưu.
+          bộ. Ứng dụng không yêu cầu tên thật, ngày sinh hay dữ liệu nhạy cảm.
+          Em có thể xóa toàn bộ dữ liệu ở bên trên.
         </p>
         <p>
           Ứng dụng tôn trọng cài đặt giảm chuyển động của thiết bị, ngay cả khi

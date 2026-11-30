@@ -5,48 +5,21 @@ import {
 } from '@/lib/storage/preferencesRepository';
 import type { Preferences, PreferenceKey } from '@/types/preferences';
 
-export const defaultPreferences: Preferences = {
-  theme: 'light',
-  largeText: false,
-  highContrast: false,
-  reducedMotion: false,
-  voiceGuidance: false,
-  guidanceRate: 1,
-  guidanceVolume: 0.7,
-  guidanceTts: true,
-};
-
-export function parsePreferences(value: unknown): Preferences {
-  if (typeof value !== 'object' || value === null)
-    return { ...defaultPreferences };
-  return {
-    theme: 'theme' in value && value.theme === 'dark' ? 'dark' : 'light',
-    largeText: 'largeText' in value && value.largeText === true,
-    highContrast: 'highContrast' in value && value.highContrast === true,
-    reducedMotion: 'reducedMotion' in value && value.reducedMotion === true,
-    voiceGuidance: 'voiceGuidance' in value && value.voiceGuidance === true,
-    guidanceRate:
-      'guidanceRate' in value &&
-      (value.guidanceRate === 0.8 || value.guidanceRate === 1.2)
-        ? value.guidanceRate
-        : 1,
-    guidanceVolume:
-      'guidanceVolume' in value &&
-      typeof value.guidanceVolume === 'number' &&
-      Number.isFinite(value.guidanceVolume) &&
-      value.guidanceVolume >= 0 &&
-      value.guidanceVolume <= 1
-        ? value.guidanceVolume
-        : defaultPreferences.guidanceVolume,
-    guidanceTts: !('guidanceTts' in value) || value.guidanceTts !== false,
-  };
-}
+import { parsePreferences } from '@/lib/storage/settingsSchema';
+import { isGuest } from '@/lib/storage/storageSession';
+export {
+  defaultPreferences,
+  parsePreferences,
+} from '@/lib/storage/settingsSchema';
 
 interface PreferencesState {
   preferences: Preferences;
-  status: 'loading' | 'ready' | 'memory';
+  status: 'loading' | 'ready' | 'memory' | 'guest';
   saveStatus: 'idle' | 'saving' | 'saved' | 'error';
   initialize: () => Promise<void>;
+  resetDefaults: () => Promise<void>;
+  resetSession: () => Promise<void>;
+  flush: () => Promise<void>;
   updatePreference: <K extends PreferenceKey>(
     key: K,
     value: Preferences[K],
@@ -57,35 +30,86 @@ export function createPreferencesStore(repository: PreferencesRepository) {
   let initialization: Promise<void> | undefined;
   let writes = Promise.resolve();
   let revision = 0;
+  let generation = 0;
 
   return createStore<PreferencesState>((set, get) => ({
-    preferences: { ...defaultPreferences },
+    preferences: parsePreferences(null),
     status: 'loading',
     saveStatus: 'idle',
     initialize() {
+      const session = generation;
+      if (isGuest()) {
+        set({ status: 'guest' });
+        return Promise.resolve();
+      }
       initialization ??= (async () => {
         try {
           const preferences = parsePreferences(await repository.load());
-          set({ preferences, status: 'ready' });
+          if (session === generation) set({ preferences, status: 'ready' });
         } catch {
-          set({ status: 'memory' });
+          if (session === generation) set({ status: 'memory' });
         }
       })();
       return initialization;
     },
-    async updatePreference(key, value) {
+    async flush() {
+      await writes;
+    },
+    async resetSession() {
+      generation++;
+      revision++;
+      initialization = undefined;
+      set({
+        preferences: parsePreferences(null),
+        status: isGuest() ? 'guest' : 'loading',
+        saveStatus: 'idle',
+      });
       await get().initialize();
-      const preferences = { ...get().preferences, [key]: value };
+    },
+    async resetDefaults() {
+      const session = generation;
+      await get().initialize();
+      if (session !== generation) return;
+      const preferences = parsePreferences(null);
+      const currentRevision = ++revision;
+      set({ preferences, saveStatus: isGuest() ? 'idle' : 'saving' });
+      if (isGuest()) return;
+      writes = writes.then(async () => {
+        if (session !== generation) return;
+        try {
+          await repository.save(preferences);
+          if (session === generation && revision === currentRevision)
+            set({ saveStatus: 'saved', status: 'ready' });
+        } catch {
+          if (session === generation && revision === currentRevision)
+            set({ saveStatus: 'error', status: 'memory' });
+        }
+      });
+      await writes;
+    },
+    async updatePreference(key, value) {
+      const session = generation;
+      await get().initialize();
+      if (session !== generation) return;
+      const preferences = parsePreferences({
+        ...get().preferences,
+        [key]: value,
+      });
+      if (isGuest()) {
+        set({ preferences, status: 'guest', saveStatus: 'idle' });
+        return;
+      }
       const currentRevision = ++revision;
       set({ preferences, saveStatus: 'saving' });
       // Serialize writes so rapid changes cannot persist an older snapshot last.
       writes = writes.then(async () => {
+        if (session !== generation) return;
         try {
           await repository.save(preferences);
-          if (currentRevision === revision)
+          if (session === generation && currentRevision === revision)
             set({ saveStatus: 'saved', status: 'ready' });
         } catch {
-          if (currentRevision === revision)
+          if (session === generation && currentRevision === revision)
             set({ saveStatus: 'error', status: 'memory' });
         }
       });

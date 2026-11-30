@@ -8,15 +8,26 @@ import { activityStore } from '@/stores/activityStore';
 import { progressStore } from '@/stores/progressStore';
 import { LessonFilters } from './LessonFilters';
 import { filterLessons } from '@/lib/learning/filterLessons';
+import { usePreferences } from '@/hooks/usePreferences';
+import { personalizeContent } from '@/lib/personalization';
 import './learning.css';
 
 export default function LearningPage() {
   const [params, setParams] = useSearchParams();
+  const { preferences } = usePreferences();
   const records = useStore(activityStore, (state) => state.records);
   useEffect(() => {
     void progressStore.initialize();
   }, []);
-  const visible = filterLessons(publishedLessons, params);
+  const visible = personalizeContent(
+    filterLessons(publishedLessons, params),
+    preferences,
+    (lesson) => [
+      lesson.topic === 'daily-living' ? 'life-skills' : lesson.topic,
+    ],
+    params.has('level'),
+    params.has('topic'),
+  );
   return (
     <>
       <PageHeader
@@ -32,6 +43,13 @@ export default function LearningPage() {
             lực từ tuổi, tình trạng thị lực hoặc kết quả trả lời.
           </p>
           <LessonFilters />
+          {(preferences.contentLevel ||
+            preferences.favoriteTopics.length > 0) && (
+            <p>
+              Bài học hợp lựa chọn trong cài đặt được gợi ý trước. Các bộ lọc ở
+              đây luôn được ưu tiên.
+            </p>
+          )}
           <AccessibleButton variant="secondary" onClick={() => setParams({})}>
             Xem tất cả bài học
           </AccessibleButton>

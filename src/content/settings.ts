@@ -19,3 +19,18 @@ export const displayOptions = [
   title: string;
   description: string;
 }>;
+import type { FavoriteTopic } from '@/types/preferences';
+
+export const topicOptions: { id: FavoriteTopic; label: string }[] = [
+  { id: 'friendship', label: 'Tình bạn' },
+  { id: 'nature', label: 'Thiên nhiên' },
+  { id: 'animals', label: 'Động vật' },
+  { id: 'exploration', label: 'Khám phá' },
+  { id: 'science', label: 'Khoa học' },
+  { id: 'life-skills', label: 'Kỹ năng sống' },
+  { id: 'imagination', label: 'Tưởng tượng' },
+  { id: 'math', label: 'Toán học' },
+  { id: 'language', label: 'Ngôn ngữ' },
+  { id: 'music', label: 'Âm nhạc' },
+  { id: 'society', label: 'Xã hội' },
+];

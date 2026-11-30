@@ -4,11 +4,12 @@ interface AudioVerseDatabase extends DBSchema {
   preferences: { key: string; value: unknown };
   activityProgress: { key: string; value: unknown };
   audioAssets: { key: string; value: { src: string; blob: Blob } };
+  compositions: { key: string; value: unknown };
 }
 
 // Open lazily: storage restrictions must never prevent the application rendering.
 export function openDatabase() {
-  return openDB<AudioVerseDatabase>('audioverse-kids', 3, {
+  return openDB<AudioVerseDatabase>('audioverse-kids', 4, {
     upgrade(database) {
       if (!database.objectStoreNames.contains('preferences'))
         database.createObjectStore('preferences');
@@ -16,6 +17,8 @@ export function openDatabase() {
         database.createObjectStore('activityProgress');
       if (!database.objectStoreNames.contains('audioAssets'))
         database.createObjectStore('audioAssets');
+      if (!database.objectStoreNames.contains('compositions'))
+        database.createObjectStore('compositions');
     },
     blocking(_currentVersion, _blockedVersion, event) {
       const target = event.target;

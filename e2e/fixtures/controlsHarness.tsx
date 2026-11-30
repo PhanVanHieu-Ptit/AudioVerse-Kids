@@ -17,6 +17,8 @@ const playlist: AudioResource[] = ['Một', 'Hai'].map((name) => ({
   title: `Nội dung ${name}`,
   transcript: 'Nốt nhạc tổng hợp thật, chỉ dùng cho kiểm thử.',
 }));
+// Match AppProviders: hydrate before overriding test-only voice preferences.
+await preferencesStore.getState().initialize();
 preferencesStore.setState({
   status: 'ready',
   preferences: {
