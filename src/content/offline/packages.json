@@ -1,0 +1,3444 @@
+[
+  {
+    "id": "games",
+    "title": "Trò chơi và hướng dẫn âm thanh",
+    "version": "7d72e6cc470e7c53",
+    "bytes": 7685472,
+    "resources": [
+      {
+        "id": "/content/games.68d86390369c4c14.json",
+        "src": "/content/games.68d86390369c4c14.json",
+        "bytes": 152293,
+        "sha256": "68d86390369c4c1479fd69871353fe42b79dae6fc74c95b44c4c03735d032d7c"
+      },
+      {
+        "id": "/audio/guidance/am-cao-am-tram.v2.mp3",
+        "src": "/audio/guidance/am-cao-am-tram.v2.mp3",
+        "bytes": 200492,
+        "sha256": "bee93358b7534f9edbc3e7641fbd38354e802aaf5a881137cc61100ac6dd63ad"
+      },
+      {
+        "id": "/audio/guidance/app-help.v1.mp3",
+        "src": "/audio/guidance/app-help.v1.mp3",
+        "bytes": 208813,
+        "sha256": "571f3ab10c236af31d486487042078ad63dd19149ce2f2797ddb1b22c4db440b"
+      },
+      {
+        "id": "/audio/guidance/audio-error.v1.mp3",
+        "src": "/audio/guidance/audio-error.v1.mp3",
+        "bytes": 50825,
+        "sha256": "460e8161d8a4fb34f5aa992a560143047f21b63ec77f3797f8523f4464d1ecf3"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-1.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-1.v1.mp3",
+        "bytes": 20940,
+        "sha256": "32d3b6bc342e701c1eb92ee199f33660c3d5a50b02b8fe385f9cc104c564b0b6"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-10.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-10.v1.mp3",
+        "bytes": 16970,
+        "sha256": "dc53841b079e7912f1978bf139203dbea67012f74fc08f2bdf766a0e53cd8400"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-11.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-11.v1.mp3",
+        "bytes": 21776,
+        "sha256": "21ca10e5041c340cff33368b1c43b953a704aece2b3458a8adf26638c69e3f84"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-12.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-12.v1.mp3",
+        "bytes": 21149,
+        "sha256": "55bc616f43fbe77b82f38c54ad33cc79bf8966c08e424abb22ffd94336bbcf24"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-13.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-13.v1.mp3",
+        "bytes": 15716,
+        "sha256": "7230b19daac84432271c660357d5214a90936a999f28513db552decdf8ea4633"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-14.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-14.v1.mp3",
+        "bytes": 25120,
+        "sha256": "a5d9b3118747fd8d62e95af57eb43b94894b3bd2e1db0821bd0e13d831cf4d87"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-15.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-15.v1.mp3",
+        "bytes": 28673,
+        "sha256": "9dc755dc212a7411baf5cc6b371546aa2d8129d870dfbe0d696a24809f676f32"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-16.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-16.v1.mp3",
+        "bytes": 16552,
+        "sha256": "f4b4c6342edd861bf875efe57138de723418890f644e7d8dc7fef550842480da"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-17.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-17.v1.mp3",
+        "bytes": 24702,
+        "sha256": "6a2392c690b34bc6f5ee543f9803cbd4d152059156a0cdd2a4831de31c9e6a47"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-18.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-18.v1.mp3",
+        "bytes": 23657,
+        "sha256": "248b45c270ea5516462e6f782a0b69070d3a9bb113ff9ac5cd772745b0c68452"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-19.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-19.v1.mp3",
+        "bytes": 23866,
+        "sha256": "2c528071f569e0b43e379099920f0ec8403f199df394397d521f9858785db072"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-2.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-2.v1.mp3",
+        "bytes": 15716,
+        "sha256": "092ccd798f58e0fe6ef780d2aaf1e3049ad3e8088466edceb05a54f17cc62297"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-20.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-20.v1.mp3",
+        "bytes": 30345,
+        "sha256": "8f116f1af12888c29f95a357586b972c1ea9a3ffc465484ba142beffbea3e2ec"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-21.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-21.v1.mp3",
+        "bytes": 33061,
+        "sha256": "0f551bb101f526abc47fa3e739ea3eb63a73ef7a0475ccd6b398d73bf39ecfa5"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-22.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-22.v1.mp3",
+        "bytes": 24493,
+        "sha256": "b5cde97de73aa2f6a5fdc6c99777cbd84916c7c0676a520290e20c235490923a"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-23.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-23.v1.mp3",
+        "bytes": 18642,
+        "sha256": "993f5740308f9dca1e8f68409a7584829753a67d32db045a3a3ba1106a385bc9"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-24.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-24.v1.mp3",
+        "bytes": 21149,
+        "sha256": "6b832b95d0bea2f4f22ade48fe083bddc87f9391d03ead3dd9fe0e6dc25b53be"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-3.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-3.v1.mp3",
+        "bytes": 14044,
+        "sha256": "2e376fcd85d91d263e680163002b22e4742c2dd3d1cdb4c3551b9ab77b3995e4"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-4.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-4.v1.mp3",
+        "bytes": 27628,
+        "sha256": "b116067f7eca22b46bcafbd737626d34332c6d8c7add64207b9aa6937ea8a722"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-5.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-5.v1.mp3",
+        "bytes": 16970,
+        "sha256": "4fdf61143d23f54389d68e2af002d360782b1b3e4f48db43593e2ed843ef359a"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-6.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-6.v1.mp3",
+        "bytes": 21985,
+        "sha256": "df7b4a9b6c2f86d10b7d814203490c9c78b9a0c62a1b5edb4737ae3c5183db42"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-7.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-7.v1.mp3",
+        "bytes": 23657,
+        "sha256": "9dd49dd15519b5a668761ac3e77b88b33ae5321253457ec8280b6d73bfccd91e"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-8.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-8.v1.mp3",
+        "bytes": 20105,
+        "sha256": "33e5c74a86af2a46dd83ed3089b2b08a0df76a3e52bda553f39197dc19e499d8"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc-9.v1.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc-9.v1.mp3",
+        "bytes": 15089,
+        "sha256": "f11eb531c63d218b4b486a52ac4eacfeb85a96dbd9f221e466c1123f5c84b4b7"
+      },
+      {
+        "id": "/audio/guidance/do-vui-kien-thuc.v2.mp3",
+        "src": "/audio/guidance/do-vui-kien-thuc.v2.mp3",
+        "bytes": 279404,
+        "sha256": "86ec706e899b6639b494560ffd4ccc2f9166cc96a05acb107054d1746d4d0891"
+      },
+      {
+        "id": "/audio/guidance/doan-nhac-cu.v2.mp3",
+        "src": "/audio/guidance/doan-nhac-cu.v2.mp3",
+        "bytes": 279404,
+        "sha256": "676fd54ba617bcec75f56287ca13e3a4a6e290ebf19ab3ca4406f546482f02fa"
+      },
+      {
+        "id": "/audio/guidance/doan-tieng-dong-vat.v2.mp3",
+        "src": "/audio/guidance/doan-tieng-dong-vat.v2.mp3",
+        "bytes": 285164,
+        "sha256": "7c48826cebc6c65b65a58e94d19ffc8c3a9535c8286f2c9abfafcc650dc4a174"
+      },
+      {
+        "id": "/audio/guidance/game-completed.v2.mp3",
+        "src": "/audio/guidance/game-completed.v2.mp3",
+        "bytes": 74060,
+        "sha256": "c91c040c760b88e948d0ec08219fffaefb34afebd85c5984f4411c273e165fd0"
+      },
+      {
+        "id": "/audio/guidance/game-correct.v2.mp3",
+        "src": "/audio/guidance/game-correct.v2.mp3",
+        "bytes": 55628,
+        "sha256": "49184a38246afae5413997362e45852556b592a8fccf056aeab877c9de7c2e7e"
+      },
+      {
+        "id": "/audio/guidance/game-incorrect.v2.mp3",
+        "src": "/audio/guidance/game-incorrect.v2.mp3",
+        "bytes": 65132,
+        "sha256": "524a41364e27a39a4e5d330c7630694bfe49b3a5b1742237bf7db6850eda70c0"
+      },
+      {
+        "id": "/audio/guidance/game-pair-correct.v2.mp3",
+        "src": "/audio/guidance/game-pair-correct.v2.mp3",
+        "bytes": 42668,
+        "sha256": "e1430baed7aa3db8cfe7d6649c0f906edf6c6691e55b617b53f09c8f355fbcd4"
+      },
+      {
+        "id": "/audio/guidance/game-pair-incorrect.v2.mp3",
+        "src": "/audio/guidance/game-pair-incorrect.v2.mp3",
+        "bytes": 55628,
+        "sha256": "cd7aad620bdddfb278eb42e9ba60d57af6ec30a53f74ae8a300f307e7cf1c839"
+      },
+      {
+        "id": "/audio/guidance/ghi-nho-nhip-dieu.v2.mp3",
+        "src": "/audio/guidance/ghi-nho-nhip-dieu.v2.mp3",
+        "bytes": 327212,
+        "sha256": "cde473c5afa59af9cf7fad220b27628d91d940725650ccc17a7a1842707c6278"
+      },
+      {
+        "id": "/audio/guidance/music-game-listening.v2.mp3",
+        "src": "/audio/guidance/music-game-listening.v2.mp3",
+        "bytes": 49004,
+        "sha256": "57cfdc7a3827fc3f3c1b8850424be1a77b14df7475670c830655ecad0c00f534"
+      },
+      {
+        "id": "/audio/guidance/music-game-melody.v2.mp3",
+        "src": "/audio/guidance/music-game-melody.v2.mp3",
+        "bytes": 159596,
+        "sha256": "71c683638ab3d5567f2ebbf97ceeea955410452a1a85fb2f974c65633fd58ad9"
+      },
+      {
+        "id": "/audio/guidance/music-game-ready.v2.mp3",
+        "src": "/audio/guidance/music-game-ready.v2.mp3",
+        "bytes": 32300,
+        "sha256": "698cf84abdfdec8b220158649bb2c04ea117709470112ab90546c987ec8c7bb3"
+      },
+      {
+        "id": "/audio/guidance/music-game-rhythm.v2.mp3",
+        "src": "/audio/guidance/music-game-rhythm.v2.mp3",
+        "bytes": 147500,
+        "sha256": "f270e3bef991b0b6757addcd81c8311e84e9331c8e13736ea2f8ba9c255f133c"
+      },
+      {
+        "id": "/audio/guidance/music-melody-correct.v2.mp3",
+        "src": "/audio/guidance/music-melody-correct.v2.mp3",
+        "bytes": 61964,
+        "sha256": "0e4ee01582b73e8b8dd5e5e102d7acf9cf42d635e70b817d1dfcf0d899937dc9"
+      },
+      {
+        "id": "/audio/guidance/music-melody-incorrect.v2.mp3",
+        "src": "/audio/guidance/music-melody-incorrect.v2.mp3",
+        "bytes": 70892,
+        "sha256": "79165cf7a9ded97215631b90fc008c91d9dd59b77cda080ed5e7a4701e519eea"
+      },
+      {
+        "id": "/audio/guidance/music-melody-ready.v2.mp3",
+        "src": "/audio/guidance/music-melody-ready.v2.mp3",
+        "bytes": 44108,
+        "sha256": "39b7f01f7bc5fcafc25331f8ff627aa9427954a2c28c26fa81a6d7a1561bdb91"
+      },
+      {
+        "id": "/audio/guidance/music-note-cleared.v2.mp3",
+        "src": "/audio/guidance/music-note-cleared.v2.mp3",
+        "bytes": 42092,
+        "sha256": "b1a255774928f14e1afd559b3cdb23a2365e5be7e03d3441a92d0e043ffd4712"
+      },
+      {
+        "id": "/audio/guidance/music-note-one.v2.mp3",
+        "src": "/audio/guidance/music-note-one.v2.mp3",
+        "bytes": 30284,
+        "sha256": "89ef072d2ac189aa1363ce8370fe01ee5e218ce09995d73743284e27d5668a89"
+      },
+      {
+        "id": "/audio/guidance/music-note-two.v2.mp3",
+        "src": "/audio/guidance/music-note-two.v2.mp3",
+        "bytes": 32300,
+        "sha256": "fa212921a5501d2cb819cffabb2f7c524119314bf3ef69c30fd6e86c5329567a"
+      },
+      {
+        "id": "/audio/guidance/music-playground-guide.v2.mp3",
+        "src": "/audio/guidance/music-playground-guide.v2.mp3",
+        "bytes": 320588,
+        "sha256": "1040df077f3cd160ef6b79167193c6a5a326f78c425cd070f9a320f531d84f65"
+      },
+      {
+        "id": "/audio/guidance/music-rhythm-correct.v2.mp3",
+        "src": "/audio/guidance/music-rhythm-correct.v2.mp3",
+        "bytes": 61100,
+        "sha256": "d1084321f4c4e30642be40d7374ba6d286f2e711faf5da07bcb7a84410af5e2c"
+      },
+      {
+        "id": "/audio/guidance/music-rhythm-incorrect.v2.mp3",
+        "src": "/audio/guidance/music-rhythm-incorrect.v2.mp3",
+        "bytes": 55628,
+        "sha256": "e59c495b350d79cbb0bcd4e3661797f234b82f260611749c431be26c35b26c7d"
+      },
+      {
+        "id": "/audio/guidance/music-rhythm-ready.v2.mp3",
+        "src": "/audio/guidance/music-rhythm-ready.v2.mp3",
+        "bytes": 49004,
+        "sha256": "946e8577a8da11fcf5aa041e8f2127992f2b603b257b41c52a7a13228267dee5"
+      },
+      {
+        "id": "/audio/guidance/nho-chuoi-am-thanh.v2.mp3",
+        "src": "/audio/guidance/nho-chuoi-am-thanh.v2.mp3",
+        "bytes": 330668,
+        "sha256": "936d8b2c30378247e5cd9809f1739b99200057d4291fdb0beb9b5300a68a8de4"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-1.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-1.v1.mp3",
+        "bytes": 47272,
+        "sha256": "a06eb3b41dda5910c4ccc0d68a43b03097954a0acbd044d08aa4550e4450fdbd"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-10.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-10.v1.mp3",
+        "bytes": 46227,
+        "sha256": "391c2fdbe8f97657b6e3467ab2ee76b35d88c2d2ef5cf13c03642bc2f4a7c25d"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-11.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-11.v1.mp3",
+        "bytes": 36405,
+        "sha256": "bfbdb27b7dcebb40633d3d8534885bbc9a162902e1416f2dd93f09dfce3c7de1"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-12.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-12.v1.mp3",
+        "bytes": 50407,
+        "sha256": "1537fb11e987bff357ab2fbb7c92da1196564b6be6dc6aadb2e3cc610a5336af"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-13.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-13.v1.mp3",
+        "bytes": 39122,
+        "sha256": "78e1f370aa2730212bed3c1afc456f875e2b8b64d343d6b3ea55b6cd6967644e"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-14.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-14.v1.mp3",
+        "bytes": 38704,
+        "sha256": "6a8734a11c4d39f105ea09be30b4602d3602c4be43ea601feba30b2f4906f81e"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-15.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-15.v1.mp3",
+        "bytes": 28882,
+        "sha256": "e656d7e6532c001b10c03be747f58309db6156b2adaf8232768849383f861fa4"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-16.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-16.v1.mp3",
+        "bytes": 43928,
+        "sha256": "c7db21b27435587abd8a2305568868d4feaca286de949dddfa81ed434a5f43a6"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-17.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-17.v1.mp3",
+        "bytes": 49362,
+        "sha256": "57ac8f6826602889ba745d614f73280702a8b2335cbb16a3fbb3cea2a039a1bb"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-18.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-18.v1.mp3",
+        "bytes": 37241,
+        "sha256": "48841fd8d5eabc8e299773ee48db72166b7acaf054da76ef03669c8a1c4a3886"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-19.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-19.v1.mp3",
+        "bytes": 37032,
+        "sha256": "1fb5a27b6b07dd2d45c3b0ecace7b54709d5d232d1662086e8ed0acdda570234"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-2.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-2.v1.mp3",
+        "bytes": 39958,
+        "sha256": "aec71ba3f45a436d932102cee3e494fdf30c4fabb82e057d4566a99331401051"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-20.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-20.v1.mp3",
+        "bytes": 52914,
+        "sha256": "29aa37ff0c376654266bb67956a8ddf6298c641cbe68b63a443a74ab96b6e44c"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-21.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-21.v1.mp3",
+        "bytes": 43510,
+        "sha256": "6ab4ff69b561e5190c47851565a9b45b49f594774e67def29ce89ab7d905cafd"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-22.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-22.v1.mp3",
+        "bytes": 33479,
+        "sha256": "aaa1c16023603ce711c81f3a64aa763a1d8b95c6b8500389f17d73df9671fc83"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-23.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-23.v1.mp3",
+        "bytes": 26583,
+        "sha256": "80583382ea27eb6d33bad0fdc3a02f032c9337ee8e7a1aa556f7c5a012b3d9cb"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-24.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-24.v1.mp3",
+        "bytes": 45182,
+        "sha256": "39807474b2aac2641b3649aaec53725f9e053eafb92fb6f5733647c1b57c31d6"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-3.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-3.v1.mp3",
+        "bytes": 43719,
+        "sha256": "3d3ceedcb9e1d86615c42f42c02deb10d966c646cb227abb48768d792ef948ab"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-4.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-4.v1.mp3",
+        "bytes": 28255,
+        "sha256": "0f604b38361e94ffea8fe3ae47f1ec5ee6fdc7fe8a0ccba13571478880c1a50c"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-5.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-5.v1.mp3",
+        "bytes": 47063,
+        "sha256": "c3fbffd5d0c6241ed7930b2a57f7b98524f50063f9b124148501c81a36cba538"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-6.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-6.v1.mp3",
+        "bytes": 50616,
+        "sha256": "8cb9792af2c4372f091fc106657f8a4531bfa63cd5babdec008fbde6d28b0b9a"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-7.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-7.v1.mp3",
+        "bytes": 33688,
+        "sha256": "ece7df5c93ff466c828858690a2f6cef3904e269c807502074b3ee2abcbab380"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-8.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-8.v1.mp3",
+        "bytes": 34106,
+        "sha256": "5f154a6e708d09f12fbbe46473abd211661ef0991bd05a9e98b628746b2f71f3"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do-9.v1.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do-9.v1.mp3",
+        "bytes": 38286,
+        "sha256": "d8d131a07011cd4d36cba92c3f0bb99e4204e307789ec674a8cc8e5f4587887e"
+      },
+      {
+        "id": "/audio/guidance/phieu-luu-giai-do.v2.mp3",
+        "src": "/audio/guidance/phieu-luu-giai-do.v2.mp3",
+        "bytes": 301004,
+        "sha256": "893368390217abaf2eef4ff6b04a79cf6b44526981c1d1645c80cad9b02634e8"
+      },
+      {
+        "id": "/audio/guidance/result-completed.v2.mp3",
+        "src": "/audio/guidance/result-completed.v2.mp3",
+        "bytes": 57644,
+        "sha256": "54f9742d442c97e851790aa138b7c1f7f4d84d141618853f1a4e27847f5ec4f3"
+      },
+      {
+        "id": "/audio/guidance/result-correct.v2.mp3",
+        "src": "/audio/guidance/result-correct.v2.mp3",
+        "bytes": 49292,
+        "sha256": "e9f3516258be24d38e111d4a3d9dcc38b6ba9df1a985f36cda5834aaa2b307d8"
+      },
+      {
+        "id": "/audio/guidance/result-incorrect.v2.mp3",
+        "src": "/audio/guidance/result-incorrect.v2.mp3",
+        "bytes": 59372,
+        "sha256": "612419248e09259efd85f110b345c66d3dd6fda6fbdcc841d5e704b09ad5e2e8"
+      },
+      {
+        "id": "/audio/guidance/settings.v1.mp3",
+        "src": "/audio/guidance/settings.v1.mp3",
+        "bytes": 150926,
+        "sha256": "5c4c59fe9bcfe6855bb2a33f684bc2ee8e470e8db67493145e0d554112f0fd55"
+      },
+      {
+        "id": "/audio/guidance/tim-cap-am-thanh.v2.mp3",
+        "src": "/audio/guidance/tim-cap-am-thanh.v2.mp3",
+        "bytes": 319148,
+        "sha256": "8b33983505802d6115cc1d25f081f0ef073448754232a1acc72c0ffabde6e0a1"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-1.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-1.v1.mp3",
+        "bytes": 38704,
+        "sha256": "defc707b48d910df37b16b224670cc7a9d3a16c41256eca5bc9f423c95c2b853"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-10.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-10.v1.mp3",
+        "bytes": 31180,
+        "sha256": "38c9034b5fb866ca478dadb53e8a3a9910eeec2d8238f9bf49148a71b5e5fbf8"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-11.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-11.v1.mp3",
+        "bytes": 35360,
+        "sha256": "2dc296d6b35a38106d1ae8c832d5adc5547fc80bb75f92544f7abfd8a3426c2b"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-12.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-12.v1.mp3",
+        "bytes": 36405,
+        "sha256": "6670a18d29de07d6655c4cfce1d1505545c94dad10ca01623b2eb1289035f144"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-13.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-13.v1.mp3",
+        "bytes": 27837,
+        "sha256": "35cd7c6a3d7e81848e0549284ddca7d9d142a4a31919426158ccb2f32ab32060"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-14.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-14.v1.mp3",
+        "bytes": 36405,
+        "sha256": "bd0df748829e64eb7798fe7ddb1e44b1d01f6223e814a0e362676bdf749e0866"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-15.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-15.v1.mp3",
+        "bytes": 36405,
+        "sha256": "6d8959d6553e579f24719d5bbfd8c19f2e22c79df5e6a76148c186247f7f3bdf"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-16.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-16.v1.mp3",
+        "bytes": 33270,
+        "sha256": "7586fbf75b03427001b3a955e67e8dc97e0becb82cb5753f0b7063a0f5ef056d"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-17.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-17.v1.mp3",
+        "bytes": 36405,
+        "sha256": "7e9cae8ef875f31a78162c3ff6b5d1a08b41a0328af19d66d72e6f819e60a9fc"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-18.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-18.v1.mp3",
+        "bytes": 39540,
+        "sha256": "ac4d021ba6ec1704dcb80e1ab6381f0f0d48d137e5f87991f117f29e95c61238"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-19.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-19.v1.mp3",
+        "bytes": 38704,
+        "sha256": "2003f41f04266c7d4e482078a243623088e32c922b40bfe61522db42a066ce72"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-2.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-2.v1.mp3",
+        "bytes": 36823,
+        "sha256": "8c14a8a9c0507998de6b881f768e4d5d39b0704f694f3fccc6e93d4306f9e56d"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-20.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-20.v1.mp3",
+        "bytes": 35987,
+        "sha256": "0ff79772d58a56a654ecb69979091131811816e06b868bd82fbca02e30793663"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-21.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-21.v1.mp3",
+        "bytes": 27001,
+        "sha256": "7b475508c6f1fbbb6d46f6cde4dcd9d22119d28d8a2949f1b2c2d4519a4b726f"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-22.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-22.v1.mp3",
+        "bytes": 51243,
+        "sha256": "dfc78aea9e6d92593e3afe9720bd84958d5f4e9fa5d9ee64996e66e09fd40068"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-23.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-23.v1.mp3",
+        "bytes": 40585,
+        "sha256": "a778be2f64583cfd863045e7fdc969e06ff3d01e9a0875050c76303f6868d8c1"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-24.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-24.v1.mp3",
+        "bytes": 39958,
+        "sha256": "15d51580e6d470d42cfbc9c65abaa13617dfdef294c99727b8ab724835b66129"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-3.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-3.v1.mp3",
+        "bytes": 38495,
+        "sha256": "a942acb1ab2723b744c4516f3e6265a51b2391b9825168479e976b5e91042b44"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-4.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-4.v1.mp3",
+        "bytes": 35987,
+        "sha256": "a726571cf2289a7d877cc2e0ee50c5178f9f0333bb806a5bf436fdc9cc7d8a44"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-5.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-5.v1.mp3",
+        "bytes": 33897,
+        "sha256": "d8c7aa5bb7b91ab3af6b0733db2ef19f9856427cdf912d14eccf28737595be48"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-6.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-6.v1.mp3",
+        "bytes": 37032,
+        "sha256": "b8aad8134b3c132ace1cf8ec665cb87668bd54dfabe6ae6518678c564eedead7"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-7.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-7.v1.mp3",
+        "bytes": 32016,
+        "sha256": "4272c9b0992eeb6f88112727b9450eba25b13e6192e4ce0c147b18b055ee0dd9"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-8.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-8.v1.mp3",
+        "bytes": 34733,
+        "sha256": "97b84e9b163478219bfa9f9a55570fc361bfe78d77df5bc4afa31565da5663dc"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh-9.v1.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh-9.v1.mp3",
+        "bytes": 27001,
+        "sha256": "47ac65e8065b986b9bdf6a0a8e2c012fbe25157dbe25d6009c43d06f8413eda8"
+      },
+      {
+        "id": "/audio/guidance/toan-hoc-am-thanh.v2.mp3",
+        "src": "/audio/guidance/toan-hoc-am-thanh.v2.mp3",
+        "bytes": 331244,
+        "sha256": "8a2e94fa25c67a53c6716411a8acb3f293806749995e576450b7ad41345230dc"
+      },
+      {
+        "id": "/audio/guidance/welcome.v1.mp3",
+        "src": "/audio/guidance/welcome.v1.mp3",
+        "bytes": 112892,
+        "sha256": "bdbab4d49539af779494599dab8a67634de4f1a68e26d3842a305e86b7a22990"
+      },
+      {
+        "id": "/audio/animals/bee.v1.mp3",
+        "src": "/audio/animals/bee.v1.mp3",
+        "bytes": 46018,
+        "sha256": "568c691710e5b568b2abe9138366dd21d9fc3f9dfd8054f1818174c544b6d0d8"
+      },
+      {
+        "id": "/audio/animals/bird.v1.mp3",
+        "src": "/audio/animals/bird.v1.mp3",
+        "bytes": 52287,
+        "sha256": "438117b6336bb25370cf3389b6e9f38998a325a37d7897486d5d928071e128c9"
+      },
+      {
+        "id": "/audio/animals/cat.v1.mp3",
+        "src": "/audio/animals/cat.v1.mp3",
+        "bytes": 52287,
+        "sha256": "4226dc02e4492bdae73fa35539fbda7faa18d0545c6fa3ffeafcd23c75724787"
+      },
+      {
+        "id": "/audio/animals/cow.v1.mp3",
+        "src": "/audio/animals/cow.v1.mp3",
+        "bytes": 41003,
+        "sha256": "d9b416e92d5bdd550ea7b8550fe4e849e5b501de25bc67755f8cfee288a6a722"
+      },
+      {
+        "id": "/audio/animals/dog.v1.mp3",
+        "src": "/audio/animals/dog.v1.mp3",
+        "bytes": 22612,
+        "sha256": "dc8c092b920381116723d53e708b89b4df2aafc63952c6696694b823e0b6cb69"
+      },
+      {
+        "id": "/audio/animals/duck.v1.mp3",
+        "src": "/audio/animals/duck.v1.mp3",
+        "bytes": 73185,
+        "sha256": "a0e4eecfdb7340a2ea79d6f8da62e2a49e53acdb5ede1e6630678918562edc28"
+      },
+      {
+        "id": "/audio/animals/frog.v1.mp3",
+        "src": "/audio/animals/frog.v1.mp3",
+        "bytes": 48944,
+        "sha256": "8e1cd531c3d8bdfce8a2ab17996a6804bc6f95a303dd13c55fee322caf78079e"
+      },
+      {
+        "id": "/audio/animals/rooster.v1.mp3",
+        "src": "/audio/animals/rooster.v1.mp3",
+        "bytes": 48944,
+        "sha256": "7c0e83695f9f2486f72f43d9afab6d922b8e86d5eb7a8004dab0150d23e9fe7c"
+      }
+    ]
+  },
+  {
+    "id": "story-chiec-ghe-trong-vong-ban",
+    "title": "Chiếc ghế trong vòng bạn",
+    "version": "669c91736c46a15d",
+    "bytes": 2139760,
+    "resources": [
+      {
+        "id": "/content/chiec-ghe-trong-vong-ban.2f8712cfb793acf1.json",
+        "src": "/content/chiec-ghe-trong-vong-ban.2f8712cfb793acf1.json",
+        "bytes": 7212,
+        "sha256": "2f8712cfb793acf1de1d401104cc391036e0e395c768920a0f4fc674442197ed"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.gap-ban.reading",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.gap-ban.reading.f4d8f84a98970461.v2.mp3",
+        "bytes": 496268,
+        "sha256": "f0481b16fe7f0fc5d58c2303c282fdb3e9baf8972e7e484580b6f787285b6d53"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ke-tro.reading",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ke-tro.reading.3be297904607ea75.v2.mp3",
+        "bytes": 254924,
+        "sha256": "34397ec9d181cc5adb81f40775c1d898553280f5a03d9ae52538d1f065a067f9"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.hoi-ban.reading",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.hoi-ban.reading.55a0bcfcf106f2d1.v2.mp3",
+        "bytes": 279980,
+        "sha256": "ca3bc60e81e1f5a0bedb02398784e9fc860f5960befac88e12633a1c16e1df27"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-nhip.reading",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-nhip.reading.f0f8d6746b41d483.v2.mp3",
+        "bytes": 378188,
+        "sha256": "e10d89cf622f11fc99275d12952802273b014450af3ea49a52c299e7b66b3a62"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-nhip.question.question-1.reading",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-nhip.question.question-1.reading.d58fca8385ae2a04.v2.mp3",
+        "bytes": 115532,
+        "sha256": "2bc2d2e110050eb17edff4b091308e732e4c6372a1136c5df63e99aa27fd8cd7"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-nhip.question.question-1.feedback.option-1",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-nhip.question.question-1.feedback.option-1.2a77acc845d82152.v2.mp3",
+        "bytes": 35756,
+        "sha256": "3acbd1b5f1bafa7b6e0464818cfcab3efe916de470daf15df74e3d44cb1ef507"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-nhip.question.question-1.feedback.option-2",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-nhip.question.question-1.feedback.option-2.01714a1ee8ecc2f6.v2.mp3",
+        "bytes": 38636,
+        "sha256": "8e8c324e965ef314040f4d72b4b56dab6026442919f59d85d7f71fd06383da3c"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-mon.reading",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-mon.reading.76a4dd8973841c9d.v2.mp3",
+        "bytes": 376172,
+        "sha256": "f210bbef9b8b0f4dfe1727a8f4255d07bbceb96d2a9c9506fc8ae5f38f58f2b9"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-mon.question.question-1.reading",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-mon.question.question-1.reading.515d6063e86b8daa.v2.mp3",
+        "bytes": 95084,
+        "sha256": "375a06e7aa9980b0cc00bb8281447dba53631f6c72bb1ba92441b5bafddf806e"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-mon.question.question-1.feedback.option-1",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-mon.question.question-1.feedback.option-1.932f439bf3aa23ea.v2.mp3",
+        "bytes": 23372,
+        "sha256": "e6092f3521bb85495d63afb8b97523c88fac1396faafd79c045c7bc79a9d0829"
+      },
+      {
+        "id": "chiec-ghe-trong-vong-ban.scene.ket-mon.question.question-1.feedback.option-2",
+        "src": "/audio/stories/chiec-ghe-trong-vong-ban/chiec-ghe-trong-vong-ban.scene.ket-mon.question.question-1.feedback.option-2.894f3771538e278b.v2.mp3",
+        "bytes": 38636,
+        "sha256": "cb3d0314100827b477ccc517fd03254bf334f70456b005dbe8f2a9999f751da7"
+      }
+    ]
+  },
+  {
+    "id": "story-chuyen-tau-go-nhip",
+    "title": "Chuyến tàu gõ nhịp",
+    "version": "87cebfe132c3c428",
+    "bytes": 1983167,
+    "resources": [
+      {
+        "id": "/content/chuyen-tau-go-nhip.d490944100c290f3.json",
+        "src": "/content/chuyen-tau-go-nhip.d490944100c290f3.json",
+        "bytes": 7003,
+        "sha256": "d490944100c290f3ae38eab7ee36da8cc042a58688b05b7e08789636cedebda6"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.len-tau.reading",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.len-tau.reading.1fd3a6e6df5c48c2.v2.mp3",
+        "bytes": 464588,
+        "sha256": "9e53558b6055c5157807b3ced0a9ab2b4e006400fec2c8930c0ebfdd1e78e407"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ga-banh.reading",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ga-banh.reading.38a24c3a5427b040.v2.mp3",
+        "bytes": 275372,
+        "sha256": "7695252764998433b0bc97d828190bd5c7e04446e4da673db1850c68243f23d8"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ga-goi.reading",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ga-goi.reading.fe21f5e69996efaf.v2.mp3",
+        "bytes": 209708,
+        "sha256": "321273cf33b5fc77e5952c54f8f5cdfd6b1082099a9fd48e9de82acb3b44977c"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-banh.reading",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-banh.reading.e410d85d47cdcaca.v2.mp3",
+        "bytes": 351116,
+        "sha256": "00181cd848f236f472f4735102ecd7e43475f42fc740251100ff0dee248f7740"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-banh.question.question-1.reading",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-banh.question.question-1.reading.8a8fb5686e72f992.v2.mp3",
+        "bytes": 106604,
+        "sha256": "db08fc6d22e059a2e2808f9a5cb7f461bfb2468123487a3d06f798505c2a0a0a"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-banh.question.question-1.feedback.option-1",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-banh.question.question-1.feedback.option-1.ad6da755f253fc6d.v2.mp3",
+        "bytes": 32012,
+        "sha256": "fc9d7bd67174cee6aa6dc3c2dca272ad94136fc9fda34849939c64393903cc5f"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-banh.question.question-1.feedback.option-2",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-banh.question.question-1.feedback.option-2.c5cca9e16f707971.v2.mp3",
+        "bytes": 34892,
+        "sha256": "58f1c8615792ca64c4e87274cb8b54b04f4ff4f75e4e817832382b0bad2f170b"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-nghi.reading",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-nghi.reading.75b8645e4ac9b951.v2.mp3",
+        "bytes": 337004,
+        "sha256": "167294ac056642305f9d3999375ecf09fe32862eec34d30b7eac9f8b5c16d149"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-nghi.question.question-1.reading",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-nghi.question.question-1.reading.2193128da57fa34f.v2.mp3",
+        "bytes": 90476,
+        "sha256": "c1cd95490e6bd199e16ba9a87ee62ca97b1a620411db200c969a32b03db2df98"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-nghi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-nghi.question.question-1.feedback.option-1.66f0b999444b5e03.v2.mp3",
+        "bytes": 36620,
+        "sha256": "51b2855ff419ac150890c2886f7221ee15d30671bd6e4465acf7744f7ed04e4e"
+      },
+      {
+        "id": "chuyen-tau-go-nhip.scene.ket-nghi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/chuyen-tau-go-nhip/chuyen-tau-go-nhip.scene.ket-nghi.question.question-1.feedback.option-2.2bb4ccb069a16305.v2.mp3",
+        "bytes": 37772,
+        "sha256": "e32e7bb7a51b831e4596289e3dd57db7e39f98b0a8540ebc2bf7fdd1b0e2bb5f"
+      }
+    ]
+  },
+  {
+    "id": "story-hat-mua-xin-nghi",
+    "title": "Hạt mưa xin nghỉ",
+    "version": "fe9a02efad6eb5b9",
+    "bytes": 2010222,
+    "resources": [
+      {
+        "id": "/content/hat-mua-xin-nghi.d38b1dc5b8c9d48d.json",
+        "src": "/content/hat-mua-xin-nghi.d38b1dc5b8c9d48d.json",
+        "bytes": 6986,
+        "sha256": "d38b1dc5b8c9d48d27690b4b212f9492fdbcd31ef0c72905851e2f554f622c94"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.hien-mua.reading",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.hien-mua.reading.38bffcec94d6e70b.v2.mp3",
+        "bytes": 447596,
+        "sha256": "a2fe0581d17f4b02c4c4fc1f307c166a0cfd0cf2a00f09b834794c837821edeb"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.hoi-dat.reading",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.hoi-dat.reading.8395a696bc0b3c4a.v2.mp3",
+        "bytes": 247436,
+        "sha256": "f8e63d160eb8d433db6282ef45fbb3f71f68ee19c35f464a1266a79e423a86aa"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ke-mua.reading",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ke-mua.reading.20c21f297dc0e21a.v2.mp3",
+        "bytes": 253484,
+        "sha256": "34e17533b8b75ccf945c5c6d166d116c9debe9559013fa230476d2861bfc8851"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-cham.reading",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-cham.reading.6dfcc252e6a427ec.v2.mp3",
+        "bytes": 339308,
+        "sha256": "ba489869073165e02d8eb3f32b693f9c3df7f6614cf7f3c769c9ed00191e798d"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-cham.question.question-1.reading",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-cham.question.question-1.reading.810d4fbf622fb6a2.v2.mp3",
+        "bytes": 106316,
+        "sha256": "0dc7df27a21dfc8d9e0bff8547d4beb65134a66b03a727eb91e4290c910a05d6"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-cham.question.question-1.feedback.option-1",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-cham.question.question-1.feedback.option-1.aa4aac4694dea25e.v2.mp3",
+        "bytes": 36620,
+        "sha256": "e4f7b739cd184fe4b92c701f8b26236581fe1063a9e01d93bef577317eeab573"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-cham.question.question-1.feedback.option-2",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-cham.question.question-1.feedback.option-2.8339caf4b6b2e733.v2.mp3",
+        "bytes": 46412,
+        "sha256": "48a54edf3f50c80093a4074f40f3e439230e38ae89f3c102323a27c079204f33"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-ke.reading",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-ke.reading.64e3c245364f3848.v2.mp3",
+        "bytes": 359756,
+        "sha256": "0b5080ce63fc9cba93ff59ddad6a761930644f2658abc24963440bba49f88b1d"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-ke.question.question-1.reading",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-ke.question.question-1.reading.86f8fa76d2a1cc46.v2.mp3",
+        "bytes": 95948,
+        "sha256": "de27ae3b2a6872870741421c0cffa7a0f04d7749418ca0fcd9f0114bf9b2b066"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-ke.question.question-1.feedback.option-1",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-ke.question.question-1.feedback.option-1.5f2eee3a331c6e90.v2.mp3",
+        "bytes": 38636,
+        "sha256": "d226ad263a29568b97debca8924207b4b149add6e1ae7bdf1abdeec8c1ba4607"
+      },
+      {
+        "id": "hat-mua-xin-nghi.scene.ket-ke.question.question-1.feedback.option-2",
+        "src": "/audio/stories/hat-mua-xin-nghi/hat-mua-xin-nghi.scene.ket-ke.question.question-1.feedback.option-2.a6f357800f51f500.v2.mp3",
+        "bytes": 31724,
+        "sha256": "c40935435e809863fb616b7607aaf93baba7ce90f102c2a2c4813b2c0204bfbb"
+      }
+    ]
+  },
+  {
+    "id": "story-loi-nhan-trong-tui-vai",
+    "title": "Lời nhắn trong túi vải",
+    "version": "9373876cf9860eba",
+    "bytes": 2172079,
+    "resources": [
+      {
+        "id": "/content/loi-nhan-trong-tui-vai.9422f86331cdc3df.json",
+        "src": "/content/loi-nhan-trong-tui-vai.9422f86331cdc3df.json",
+        "bytes": 7275,
+        "sha256": "9422f86331cdc3df8822495bd4fc384c8b4ef4d33f7bda60afd29880f0d154aa"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.nham-tui.reading",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.nham-tui.reading.e6e25fa5b6bda3af.v2.mp3",
+        "bytes": 538892,
+        "sha256": "56d666c6aa70e273bb2d01a169b0cd4c00736d3fa3fa9c82051d0ba5c8e2fe82"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.hoi-ngay.reading",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.hoi-ngay.reading.ac13edfa4912b7b4.v2.mp3",
+        "bytes": 225260,
+        "sha256": "204acabb3814d2131110f2ea7322e9e9db2e543fee6688a8136487682338b01b"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.giu-tui.reading",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.giu-tui.reading.eaf0753902858b2d.v2.mp3",
+        "bytes": 236780,
+        "sha256": "f292f6451abc17abd1c9f1be8e10f63ca897737542337ebd2a6a3f0d581d5618"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-tra.reading",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-tra.reading.da7794698637d094.v2.mp3",
+        "bytes": 369260,
+        "sha256": "0a6d23d553532b9ce24597ec316f0c7e8b73e4f94474916b4288cca6ce100a81"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-tra.question.question-1.reading",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-tra.question.question-1.reading.b226970a2d408022.v2.mp3",
+        "bytes": 115244,
+        "sha256": "4a309cf38bce08c00f48b3596d180629e16ac98ae82451333fce91c5027d442a"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-tra.question.question-1.feedback.option-1",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-tra.question.question-1.feedback.option-1.7b80ad158e907bbf.v2.mp3",
+        "bytes": 39500,
+        "sha256": "e8d3126a674757fb09d7fd9c45f8999a7fc7943a0eb1dfc9ab044450b7cb53c7"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-tra.question.question-1.feedback.option-2",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-tra.question.question-1.feedback.option-2.7939e67d1eacb99c.v2.mp3",
+        "bytes": 40652,
+        "sha256": "11e30406150c31ac39538d17fa248da3270878419797a93b12235cc3702e8687"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-giu.reading",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-giu.reading.26bd39767ade9378.v2.mp3",
+        "bytes": 405836,
+        "sha256": "1a5523313c40a4dc354b83ba6f613c3e3374bfbe1d8d3e06720301bcf0e1daf9"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-giu.question.question-1.reading",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-giu.question.question-1.reading.bddbb2041c1ce9a5.v2.mp3",
+        "bytes": 104588,
+        "sha256": "0e2a21c288a9027984b54aaa94f77304eb99de5ffd989cf27ceae550965e84b9"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-giu.question.question-1.feedback.option-1",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-giu.question.question-1.feedback.option-1.42cfd53dd934a5e2.v2.mp3",
+        "bytes": 37772,
+        "sha256": "029794763041e02ef2cd762b1c137f4ba59a82431d9554b25ed4266779596719"
+      },
+      {
+        "id": "loi-nhan-trong-tui-vai.scene.ket-giu.question.question-1.feedback.option-2",
+        "src": "/audio/stories/loi-nhan-trong-tui-vai/loi-nhan-trong-tui-vai.scene.ket-giu.question.question-1.feedback.option-2.00f705884e4b2077.v2.mp3",
+        "bytes": 51020,
+        "sha256": "7e9feea3462758a210728ec9ed114609d33494aaaae2d587d320405d7ecc2059"
+      }
+    ]
+  },
+  {
+    "id": "story-soc-bong-va-hop-hat",
+    "title": "Sóc Bông và hộp hạt",
+    "version": "6c6145d47ba165c7",
+    "bytes": 1981080,
+    "resources": [
+      {
+        "id": "/content/soc-bong-va-hop-hat.0b078d4aa3158ca0.json",
+        "src": "/content/soc-bong-va-hop-hat.0b078d4aa3158ca0.json",
+        "bytes": 6932,
+        "sha256": "0b078d4aa3158ca04941cc30c82111b20235617fea0cf91792d3072169db6c3d"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.hop-hat.reading",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.hop-hat.reading.d6b1f45edd68736f.v2.mp3",
+        "bytes": 485036,
+        "sha256": "625c67dbae0598c5ad727ddb74248d3a28db974a35e632ebc1a20eaf7790fe47"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.hoi-tho.reading",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.hoi-tho.reading.45a7660ea39446a8.v2.mp3",
+        "bytes": 267020,
+        "sha256": "03dfd99a846985af63f7a737ad4083da0e19476ab6557c9205781ba84c20cbc2"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.moi-choi.reading",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.moi-choi.reading.fbf7c3ec1f7f7ce4.v2.mp3",
+        "bytes": 244556,
+        "sha256": "bd7a83fbc033cf3ad1f6b3d7d4d040c6dd68f5c8f5eb4ef415b6355100027474"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-an.reading",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-an.reading.ca0539d56c95b16e.v2.mp3",
+        "bytes": 309932,
+        "sha256": "4666ffecc99e635048c60e5dae41594a4152607c93f1b1443a302101bf3df9ba"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-an.question.question-1.reading",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-an.question.question-1.reading.06c1512a63b2b9e6.v2.mp3",
+        "bytes": 92204,
+        "sha256": "78ae2aa1cb9df2c7ce413d2d6fab1c6f290c8a6f8791fa5306076359ab93950c"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-an.question.question-1.feedback.option-1",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-an.question.question-1.feedback.option-1.6d3392f8a1753fd0.v2.mp3",
+        "bytes": 32876,
+        "sha256": "db851e038216abf5a08de1ad82f491c230c1e58613fcacdcf6788a7544d8fa85"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-an.question.question-1.feedback.option-2",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-an.question.question-1.feedback.option-2.76d8782c5e216b2c.v2.mp3",
+        "bytes": 37772,
+        "sha256": "34588cf5802b2ab11e95a960982b2b343fe75b4dd6db42c932cea626739b689c"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-choi.reading",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-choi.reading.73f7ba90ed1c8f10.v2.mp3",
+        "bytes": 327788,
+        "sha256": "fa9b2a03f405b8f46f7ac1e198f711c7134a7a895e3a3505e92b656b2bfe8793"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-choi.question.question-1.reading",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-choi.question.question-1.reading.5cf3cfd361814bb6.v2.mp3",
+        "bytes": 106316,
+        "sha256": "570bc3b5156748f9d7da286360ade6ddf1194cde00e3050680cddd56607ac5b0"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-choi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-choi.question.question-1.feedback.option-1.133b939e75895672.v2.mp3",
+        "bytes": 32012,
+        "sha256": "a0d1f2597935eaf2e60bc51da055c38641a3fba2555c0c22cec0bc028198149e"
+      },
+      {
+        "id": "soc-bong-va-hop-hat.scene.ket-choi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/soc-bong-va-hop-hat/soc-bong-va-hop-hat.scene.ket-choi.question.question-1.feedback.option-2.aa55a38dbed36550.v2.mp3",
+        "bytes": 38636,
+        "sha256": "648eb93b382e81dd1632c6a39150ffd229f74143e9ecee1aedf8f102907768cd"
+      }
+    ]
+  },
+  {
+    "id": "story-ban-do-mui-huong",
+    "title": "Bản đồ mùi hương",
+    "version": "7fe98167675652b7",
+    "bytes": 3137484,
+    "resources": [
+      {
+        "id": "/content/ban-do-mui-huong.1b36d739f182ab86.json",
+        "src": "/content/ban-do-mui-huong.1b36d739f182ab86.json",
+        "bytes": 10008,
+        "sha256": "1b36d739f182ab861a1427084bbdcf17560de0ee93fa61a3fc2f343dbcd5d6fa"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.loi-moi.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.loi-moi.reading.f54592e86c92f918.v2.mp3",
+        "bytes": 585260,
+        "sha256": "00985dd286a5856a1ae2ff007d2319e1f54a344c0a8072fa77529524884f12b1"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.moc-duong.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.moc-duong.reading.c8ec6b855ec6ed45.v2.mp3",
+        "bytes": 307052,
+        "sha256": "c6dc5c3b14148294c54eb4ed97557c5f05650b09a267c3dfb27c2e313c434c4e"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.mui-huong.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.mui-huong.reading.99649ca7d5e241db.v2.mp3",
+        "bytes": 303308,
+        "sha256": "b5f17e8cda84d02e03db98ef79d1e015775e49ab5dcf4967fe90786c3e631683"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ban-thu.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ban-thu.reading.b60d00d3882a2196.v2.mp3",
+        "bytes": 545516,
+        "sha256": "6764bb03fde49fd74e938d960622f5c9e4f3d549ec47a45d4c8ce691263adabc"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ban-thu.question.question-1.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ban-thu.question.question-1.reading.45dc2204ebfe45fc.v2.mp3",
+        "bytes": 115532,
+        "sha256": "74c9b21915a54817c9bba481f7bb8e9fec4007f76ddc3410ab8311dda36aa273"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ban-thu.question.question-1.feedback.option-1",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ban-thu.question.question-1.feedback.option-1.ad2ac2c28b4499df.v2.mp3",
+        "bytes": 29132,
+        "sha256": "7c89f47ea61f2b1e61a4d00a9e2fa0b771cf94b1c95663e5e5c7f677fbef20cb"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ban-thu.question.question-1.feedback.option-2",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ban-thu.question.question-1.feedback.option-2.dca75b152c4020f1.v2.mp3",
+        "bytes": 46412,
+        "sha256": "4915772358d0bc7c9c50dcb5989f38c88d3255f075e7b5ff79e0abe78dc1fd42"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-loi.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-loi.reading.cd591d22eb17b60f.v2.mp3",
+        "bytes": 432908,
+        "sha256": "4b7a2f83ddfdcdd92c4876603b4148fc49af5cf4e330ca552b972ee6512f802c"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-loi.question.question-1.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-loi.question.question-1.reading.fd5786bda24c47fe.v2.mp3",
+        "bytes": 100268,
+        "sha256": "be38cfa20d93371d8d162376174c83f1c3b454b3986ada42cae6ed1fca0bd1f0"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-loi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-loi.question.question-1.feedback.option-1.f1551a87b0541380.v2.mp3",
+        "bytes": 26252,
+        "sha256": "a98bc592a145f41682b59bc2a4b8bfea78e201944a506c7b4ff5ae68e8822233"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-loi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-loi.question.question-1.feedback.option-2.bbbd669c626920c9.v2.mp3",
+        "bytes": 32012,
+        "sha256": "8dba2c24bccef4f8a885b24d18ed088838a4f12e8ad4730ec9381ab81a86aa8f"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-chon.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-chon.reading.75de9725c9769300.v2.mp3",
+        "bytes": 438956,
+        "sha256": "f2e22986bd05914705eac183710b60561b87d3c56ed74705d0fd257aaea5a841"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-chon.question.question-1.reading",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-chon.question.question-1.reading.00bfa1027afb6dc5.v2.mp3",
+        "bytes": 98252,
+        "sha256": "61a7f05fe69291b90a885f43af062778a13782ed96004babeaa5c8b945e79181"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-chon.question.question-1.feedback.option-1",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-chon.question.question-1.feedback.option-1.a6c7fdc136870ce0.v2.mp3",
+        "bytes": 29996,
+        "sha256": "675ab46a44bf2aed30a3f1a2772377d7754c7a11cb5ebfef9f6b7f436a0e1391"
+      },
+      {
+        "id": "ban-do-mui-huong.scene.ket-chon.question.question-1.feedback.option-2",
+        "src": "/audio/stories/ban-do-mui-huong/ban-do-mui-huong.scene.ket-chon.question.question-1.feedback.option-2.df0ed462750ae7a3.v2.mp3",
+        "bytes": 36620,
+        "sha256": "67deab57aecf460b7235c7fc3fb139d409fe599cd17cb8516d22aa391f89a31a"
+      }
+    ]
+  },
+  {
+    "id": "story-buoi-hop-duoi-goc-me",
+    "title": "Buổi họp dưới gốc me",
+    "version": "de13023f77a667ca",
+    "bytes": 2904144,
+    "resources": [
+      {
+        "id": "/content/buoi-hop-duoi-goc-me.39a97a65aa6d562c.json",
+        "src": "/content/buoi-hop-duoi-goc-me.39a97a65aa6d562c.json",
+        "bytes": 9372,
+        "sha256": "39a97a65aa6d562c030aed7eb8bd872d9a1b91890c5dcf6147abcf82cda55ac8"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.loi-phan-nan.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.loi-phan-nan.reading.7e48757f82866198.v2.mp3",
+        "bytes": 553868,
+        "sha256": "da53f06f73e158a56cdc145e345d5bc945d43f130cea3f5f4be6eb4198dfc092"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.nghe-de.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.nghe-de.reading.259f3077438d373c.v2.mp3",
+        "bytes": 269324,
+        "sha256": "f12fe156f160f54886199a0589e9fb5a09e23aa765c057b3493d2f877b2625b5"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.nghe-nhim.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.nghe-nhim.reading.449cfd26f762dccd.v2.mp3",
+        "bytes": 260684,
+        "sha256": "6994d0a62ee299fc2e897cc512b24b75a87f1d8f19091a3b8dd96616848bcb0e"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.thoa-thuan.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.thoa-thuan.reading.270a97c98e5e3f4d.v2.mp3",
+        "bytes": 465164,
+        "sha256": "f1dbc6ad6fadef47b3438f07ea67bbbd5dbab1c19286b10845acc33ce6d28310"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.thoa-thuan.question.question-1.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.thoa-thuan.question.question-1.reading.391159f65bacf9cd.v2.mp3",
+        "bytes": 93356,
+        "sha256": "e5b563b3bfc002baecc4bed38a3a2871b636a3eaf3654f11f66b879bfbfa6448"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.thoa-thuan.question.question-1.feedback.option-1",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.thoa-thuan.question.question-1.feedback.option-1.9918941f06f1437f.v2.mp3",
+        "bytes": 45260,
+        "sha256": "bcc40aa0a6531406a5c5902daba84f9e6f4971a7fdc8b22f55128849369825a2"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.thoa-thuan.question.question-1.feedback.option-2",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.thoa-thuan.question.question-1.feedback.option-2.e4070acf937ff639.v2.mp3",
+        "bytes": 33740,
+        "sha256": "d3cf71032d7850a79ad5fe89bc461b1ab59d64d063301f5f64ade5f6173abd3a"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-gio.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-gio.reading.f5e8d68a167bef44.v2.mp3",
+        "bytes": 400364,
+        "sha256": "e49628d1e53c7e8f80adf59252b86d6305fada4cbda4f84be466c84f3af1f653"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-gio.question.question-1.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-gio.question.question-1.reading.ead02214ae2ad256.v2.mp3",
+        "bytes": 105164,
+        "sha256": "d6ae3fe1049b32c5795464048b9c1f0b39d0215c2accaa0781265752b26b8210"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-gio.question.question-1.feedback.option-1",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-gio.question.question-1.feedback.option-1.d63e098a588a0390.v2.mp3",
+        "bytes": 35756,
+        "sha256": "37aeecbfa7de9ceca12e2320a88c63fdc9e31fa9134c87b798eb29b09798841f"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-gio.question.question-1.feedback.option-2",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-gio.question.question-1.feedback.option-2.214835c57c918dee.v2.mp3",
+        "bytes": 29996,
+        "sha256": "021f65f95094a33ecfbeb1892ac25c90c171d76759c34b6e39ceb59f48ac15ca"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-cho.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-cho.reading.c34c1efcc16e6449.v2.mp3",
+        "bytes": 423116,
+        "sha256": "85bbb5d71359cdeba6e075648182971b7bdef9a1565fd681aee276cacb23f330"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-cho.question.question-1.reading",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-cho.question.question-1.reading.395cf2b3bdea7c1b.v2.mp3",
+        "bytes": 101708,
+        "sha256": "a5dc631dbb29ca8e945b2fed1f90d7d75a5d579131e44795bd6070a2d5d6e567"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-cho.question.question-1.feedback.option-1",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-cho.question.question-1.feedback.option-1.7a0d972a74f0a1fc.v2.mp3",
+        "bytes": 40652,
+        "sha256": "3d33730b223fbd3a56d8b8c083e4053030b8db90d2ff3e7e042c6fd853c16448"
+      },
+      {
+        "id": "buoi-hop-duoi-goc-me.scene.ket-cho.question.question-1.feedback.option-2",
+        "src": "/audio/stories/buoi-hop-duoi-goc-me/buoi-hop-duoi-goc-me.scene.ket-cho.question.question-1.feedback.option-2.ce9167f14665ce86.v2.mp3",
+        "bytes": 36620,
+        "sha256": "e663084ebbf94ab6f3f8f25b4b8d3195a4ae5e754c1cebc7db773a4a87019d2f"
+      }
+    ]
+  },
+  {
+    "id": "story-cau-lac-bo-bong-bong-khong-xa-phong",
+    "title": "Câu lạc bộ bong bóng không xà phòng",
+    "version": "31c2946383c36d7f",
+    "bytes": 3044121,
+    "resources": [
+      {
+        "id": "/content/cau-lac-bo-bong-bong-khong-xa-phong.eb1f27446859799a.json",
+        "src": "/content/cau-lac-bo-bong-bong-khong-xa-phong.eb1f27446859799a.json",
+        "bytes": 9669,
+        "sha256": "eb1f27446859799a71006668e5edb91338f88f692ee9af2385ed9c7c59fcb8fd"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.coc-rong.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.coc-rong.reading.ffe3f4c81551b100.v2.mp3",
+        "bytes": 550412,
+        "sha256": "5e658073b870842fc630f7d7a1b517df04f278528f26443946d33f513e764682"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.du-doan.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.du-doan.reading.407c9a47f31b8fbb.v2.mp3",
+        "bytes": 330668,
+        "sha256": "b812f9c595d07d397464c48f3dfb9f30d81d43da68f39546d2adea2e47bb7e8f"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.nghe-thu.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.nghe-thu.reading.3f2f1a067e7b3a1b.v2.mp3",
+        "bytes": 284876,
+        "sha256": "ffc4da0e40e6145859d9f7ae1ef5fe2c52bb3026a3706e50ffb41e1c6da2535d"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.reading.571b244f20438c52.v2.mp3",
+        "bytes": 490796,
+        "sha256": "26cacb0600eb3f66b46e55d637a8b697054f39545e2a59985130e2895c67176d"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.question.question-1.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.question.question-1.reading.122247744f8d6f50.v2.mp3",
+        "bytes": 109196,
+        "sha256": "18244cb32c7d5c308ecfefb0078c71a890a60d2969c133f51cc88969be756930"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.question.question-1.feedback.option-1",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.question.question-1.feedback.option-1.7b59f4b398b911fc.v2.mp3",
+        "bytes": 35756,
+        "sha256": "85ac97b77cf6affd3e7b11392af32ae672dba29eb778f1bdcc14a6be8c630960"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.question.question-1.feedback.option-2",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.nghieng-coc.question.question-1.feedback.option-2.472cd9a3d7d32304.v2.mp3",
+        "bytes": 41516,
+        "sha256": "72ea033488dbbfc53c4a2f9c4d7e0090b70139a9f176fab29de2a382b38a681c"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.reading.dcbb37b1b210f285.v2.mp3",
+        "bytes": 428300,
+        "sha256": "75148cba8b83f2a5b6923b11e5ee1ce6781819683b95f506f33c622bba8df907"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.question.question-1.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.question.question-1.reading.4654c754f0e68eda.v2.mp3",
+        "bytes": 112076,
+        "sha256": "9bdf05491230999c941885d0d2c414f217e819962a68a359ebfa192e1b125715"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.question.question-1.feedback.option-1",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.question.question-1.feedback.option-1.5a233cacc4afa648.v2.mp3",
+        "bytes": 26252,
+        "sha256": "79010c01c00fd5ccc772c54a54aa6deb61f25a145fd8b1c4bbad9a5d20d0640a"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.question.question-1.feedback.option-2",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-thu.question.question-1.feedback.option-2.e8e4fb0e0644ba68.v2.mp3",
+        "bytes": 25100,
+        "sha256": "d251100b663acb7e96a66630853f0941746be691347558e40cc8ee28d77fb5f1"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.reading.134d515910045d83.v2.mp3",
+        "bytes": 431756,
+        "sha256": "d7d4443ee86ab2012327a5c6c58233bffc00a6b844f41a968c5530d7f5f53d98"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.question.question-1.reading",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.question.question-1.reading.feb6631d4160235b.v2.mp3",
+        "bytes": 101996,
+        "sha256": "4feab2b51bd372e0d9f665515177468ea37c35526ad6e7d5931069661dcf9ab5"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.question.question-1.feedback.option-1",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.question.question-1.feedback.option-1.6d88d8f272ca8977.v2.mp3",
+        "bytes": 32876,
+        "sha256": "12abace5b9b5a00f83108c42997aa8a3bdc309dc772e063f2cec55d4ecd33f76"
+      },
+      {
+        "id": "cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.question.question-1.feedback.option-2",
+        "src": "/audio/stories/cau-lac-bo-bong-bong-khong-xa-phong/cau-lac-bo-bong-bong-khong-xa-phong.scene.ket-ke.question.question-1.feedback.option-2.b2636a92df4adafe.v2.mp3",
+        "bytes": 32876,
+        "sha256": "4bceb4a12d7fa7420bbe888c2b69b0e3c1bffa1e28b50e9f330f839528643e94"
+      }
+    ]
+  },
+  {
+    "id": "story-nhom-ban-sua-tieng-lach-cach",
+    "title": "Nhóm bạn sửa tiếng lạch cạch",
+    "version": "2c12cf21a601aec4",
+    "bytes": 2980109,
+    "resources": [
+      {
+        "id": "/content/nhom-ban-sua-tieng-lach-cach.9162445f64f400d6.json",
+        "src": "/content/nhom-ban-sua-tieng-lach-cach.9162445f64f400d6.json",
+        "bytes": 9593,
+        "sha256": "9162445f64f400d6a728c7323726d2f5567e0e9240c6c50f71367a5c8c1474b8"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.tieng-dong.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.tieng-dong.reading.3106abc0ffa7256b.v2.mp3",
+        "bytes": 546956,
+        "sha256": "7c2f1fa53118cbb75c5f1e737788827829055c8f8b0485508b9f56bd71aecc16"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ghi-luc.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ghi-luc.reading.d03f85931f8d2f1e.v2.mp3",
+        "bytes": 270476,
+        "sha256": "610220d20ef71b1e1ec727ee0d46b2c27aea7660a142080ae629aaa3ada4300d"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.hoi-chu.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.hoi-chu.reading.fbc0303ad68028de.v2.mp3",
+        "bytes": 270476,
+        "sha256": "7d1aeec56ca1952f891dfe5fb13a3d7d61e94db984488da017415a5b43053d01"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.reading.407afb1e97c5d1ac.v2.mp3",
+        "bytes": 500588,
+        "sha256": "06b85682bf7ada3ea35e00c1302434ce114ff1c4956f90d5d60cb7337ba2d964"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.question.question-1.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.question.question-1.reading.80164933cdbfce7c.v2.mp3",
+        "bytes": 123884,
+        "sha256": "b57ed5862b1ef072d8da6da724f570074830cb7a16dc863aaf94c133508c535f"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.question.question-1.feedback.option-1",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.question.question-1.feedback.option-1.41e15c38c6fb3e88.v2.mp3",
+        "bytes": 40652,
+        "sha256": "348dee18c666e999ca9dcdec345fd3013e8a4bd3750c462cac777a15d34af1ba"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.question.question-1.feedback.option-2",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.kiem-tra.question.question-1.feedback.option-2.e05bf852d3a104d9.v2.mp3",
+        "bytes": 38636,
+        "sha256": "01da8acccb60e0a386007c19c6e9c5b65200ab4bd90147b86f79afd6022d5ab3"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-ban.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-ban.reading.4d72b46d7ef5237c.v2.mp3",
+        "bytes": 413900,
+        "sha256": "5dca844bd5faeff12940d4c537a29f9b7b63474967de28a7462489d92f625a13"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-ban.question.question-1.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-ban.question.question-1.reading.c2ab7b16824f9aba.v2.mp3",
+        "bytes": 109772,
+        "sha256": "f13aa01eafb67a847ca535637ce71ff2254a6dcfb90c78dc8938fda731e21b89"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-ban.question.question-1.feedback.option-1",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-ban.question.question-1.feedback.option-1.563792d17fa513ca.v2.mp3",
+        "bytes": 29132,
+        "sha256": "441cff6d9c764835ded2d0c1e15688bfc9fef16135cbfb8fe78e42ff4d9f4e77"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-ban.question.question-1.feedback.option-2",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-ban.question.question-1.feedback.option-2.156dfd3917004a90.v2.mp3",
+        "bytes": 37772,
+        "sha256": "965da2399e24644bd97acf4849cf71bc151cd2da1ab899bf0030c08530815c80"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-noi.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-noi.reading.94cb0d66fc55537a.v2.mp3",
+        "bytes": 417068,
+        "sha256": "3d27d3c3743f9899fb570844a5dd43d726fb792bf974eb6f2c6289fd4ce64bc5"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-noi.question.question-1.reading",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-noi.question.question-1.reading.baffb221eabb1eeb.v2.mp3",
+        "bytes": 98540,
+        "sha256": "bc84b70ff34e0251b7d365668a6e124f475417bba053f48705686002c79b243e"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-noi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-noi.question.question-1.feedback.option-1.f4629659f63ca8ea.v2.mp3",
+        "bytes": 32876,
+        "sha256": "297d9d29588163d9dc73a5fee1b191afca62c8e94283401b95de90c1abee1af5"
+      },
+      {
+        "id": "nhom-ban-sua-tieng-lach-cach.scene.ket-noi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/nhom-ban-sua-tieng-lach-cach/nhom-ban-sua-tieng-lach-cach.scene.ket-noi.question.question-1.feedback.option-2.05511889ff60b9bd.v2.mp3",
+        "bytes": 39788,
+        "sha256": "823805f32931c56362c2e6644c2a82e98586c010152f2a4452618fe13b3cd9d4"
+      }
+    ]
+  },
+  {
+    "id": "story-xuong-may-am-thanh",
+    "title": "Xưởng may âm thanh",
+    "version": "3da1492de18afa5a",
+    "bytes": 3043611,
+    "resources": [
+      {
+        "id": "/content/xuong-may-am-thanh.9275267fb7467ff0.json",
+        "src": "/content/xuong-may-am-thanh.9275267fb7467ff0.json",
+        "bytes": 9735,
+        "sha256": "9275267fb7467ff0d9793799ec8455fea6227557ae4a0047dc7c30642bcf89ce"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.mo-xuong.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.mo-xuong.reading.e2959e0dfabb158f.v2.mp3",
+        "bytes": 529676,
+        "sha256": "d7b8f6a61f1b36a2f923d6798b74244a817666fceb28037ae7f4d5d6a0e68bb3"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.hoi-bat-dau.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.hoi-bat-dau.reading.5d109b21e2728296.v2.mp3",
+        "bytes": 275660,
+        "sha256": "58e7abf638262d9dbf136473599849601b51aa5f816f24ee9dfe220851369df5"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.hoi-dung.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.hoi-dung.reading.585e98aa0988fef4.v2.mp3",
+        "bytes": 281420,
+        "sha256": "9afbcef62af391815569e6bbd65a1462876647b9b6179b87b7ba1ffd71a85763"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ban-thiet-ke.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ban-thiet-ke.reading.f168e41f0b3d8018.v2.mp3",
+        "bytes": 531116,
+        "sha256": "dd5d4ff7316a11db84a8741fb8a5be0f34f9dfa19495dcb47a119a65619bf5b2"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ban-thiet-ke.question.question-1.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ban-thiet-ke.question.question-1.reading.08d4d630059141c0.v2.mp3",
+        "bytes": 110924,
+        "sha256": "4848331928cbfd930d6c2d72fbe0a9f189bf8828006c65f105d204e71b5c7041"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ban-thiet-ke.question.question-1.feedback.option-1",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ban-thiet-ke.question.question-1.feedback.option-1.63e7d3a76c40b536.v2.mp3",
+        "bytes": 29132,
+        "sha256": "d94cbafa52b830941f99d02c3592dd9c2601423e18d0971e2fff3f6e2d291066"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ban-thiet-ke.question.question-1.feedback.option-2",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ban-thiet-ke.question.question-1.feedback.option-2.8c6e057b806155a6.v2.mp3",
+        "bytes": 52172,
+        "sha256": "41478e037db125e79be164e624272ac571a54650b6bf7c2c2826683e079673b4"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-bien.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-bien.reading.26019843c4898d23.v2.mp3",
+        "bytes": 423116,
+        "sha256": "4b93752e88db07327b1be8cbbc928bba25c759fa52da53f1a4adcdcc997f4985"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-bien.question.question-1.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-bien.question.question-1.reading.805a9b9a2be3f367.v2.mp3",
+        "bytes": 116108,
+        "sha256": "eba3bd6b4be8128f37cebed3537cbaa82a1d77071a934e1fb9bc32e53120e903"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-bien.question.question-1.feedback.option-1",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-bien.question.question-1.feedback.option-1.40fad6c85abe807a.v2.mp3",
+        "bytes": 36620,
+        "sha256": "403c2dae9ad3f8c725ddf47dfa2563abd1624547137bb183a309525585918f33"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-bien.question.question-1.feedback.option-2",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-bien.question.question-1.feedback.option-2.48f9bf5388cb743e.v2.mp3",
+        "bytes": 37772,
+        "sha256": "952e39796460049a6a28391d28217f655f7442ceb8f75b26bfd6f03cc995b572"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-thu.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-thu.reading.97180d63679127b5.v2.mp3",
+        "bytes": 426572,
+        "sha256": "9870ff222c5c2044d67c7d407e06da6bd8d4bc2bffdb78ff8e64d5798958e75f"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-thu.question.question-1.reading",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-thu.question.question-1.reading.437e41204bfb5c39.v2.mp3",
+        "bytes": 106316,
+        "sha256": "75565b6a3642f85246289d5e529fb8d9635b874e683cab990c6dc1fc8885983e"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-thu.question.question-1.feedback.option-1",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-thu.question.question-1.feedback.option-1.8408a9faf7764a84.v2.mp3",
+        "bytes": 38636,
+        "sha256": "46b80e36c3871a97bbee5062b5d65dad5667b697f8988b27e436aa9e8773f31a"
+      },
+      {
+        "id": "xuong-may-am-thanh.scene.ket-thu.question.question-1.feedback.option-2",
+        "src": "/audio/stories/xuong-may-am-thanh/xuong-may-am-thanh.scene.ket-thu.question.question-1.feedback.option-2.1caabf2e64f8c132.v2.mp3",
+        "bytes": 38636,
+        "sha256": "7110a9cc62e385eea5273c19575a17dd213ed8516495aa46aea2a26fc0f184af"
+      }
+    ]
+  },
+  {
+    "id": "story-bao-tang-nhung-dieu-chua-xong",
+    "title": "Bảo tàng những điều chưa xong",
+    "version": "9b56541673dbe1fd",
+    "bytes": 4337740,
+    "resources": [
+      {
+        "id": "/content/bao-tang-nhung-dieu-chua-xong.17bdb4f4434f194f.json",
+        "src": "/content/bao-tang-nhung-dieu-chua-xong.17bdb4f4434f194f.json",
+        "bytes": 13536,
+        "sha256": "17bdb4f4434f194f962ccb0f7ddc7ddbc7965aaacedb8bd18f1f0c8bb7cb3a3d"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.loi-moi.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.loi-moi.reading.23e9aec18ade12d5.v2.mp3",
+        "bytes": 652652,
+        "sha256": "934e4a19c0ad58b0fd48afc3158d43f36a44694ad67e8138d425bbe78d80ace9"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.quyen-chon.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.quyen-chon.reading.66c19127919b6966.v2.mp3",
+        "bytes": 326348,
+        "sha256": "897227943f2875dcfba2f4b07af780720c827e761b3a1630b93f21e666bcd67a"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.loi-moi-moi.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.loi-moi-moi.reading.9f0586f4fb36033f.v2.mp3",
+        "bytes": 366380,
+        "sha256": "423e2770c71d8b55235ab3ffc1aba404d57a5031f7958f8813eefefea65a1e76"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.reading.7c09b7df8b07192b.v2.mp3",
+        "bytes": 605996,
+        "sha256": "1772ed2f52eef4bcfc8af41b8c42df50d60e854099a61f1324a49d9eea4179d7"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.question.question-1.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.question.question-1.reading.4518316973b33550.v2.mp3",
+        "bytes": 120428,
+        "sha256": "934a1e57112c0f403e5f53ff2560b6d87226c9987ffa7bef9595402935f00107"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.question.question-1.feedback.option-1",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.question.question-1.feedback.option-1.b694a5cf6009a4e1.v2.mp3",
+        "bytes": 44396,
+        "sha256": "14cb858446da1b281a7100f8391383b697f0ce20014e90696547ef641d5687d7"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.question.question-1.feedback.option-2",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.thiet-ke.question.question-1.feedback.option-2.909cd787353121e4.v2.mp3",
+        "bytes": 55052,
+        "sha256": "cc9ae791850e863538bc01caad5d91dd333c804fb709c5c2233285166c127ee3"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.buoi-nho.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.buoi-nho.reading.b1d392e33e25ba60.v2.mp3",
+        "bytes": 345356,
+        "sha256": "0d89d9e376d76c661ebfdb9e0b8eee7df64d9c0614845a5dbd02ddc5d8a490bd"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.thu-them.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.thu-them.reading.9b899e8b67ce8f2e.v2.mp3",
+        "bytes": 356012,
+        "sha256": "78a150aa2d471cdc3aefc5173f3f5be301c7db5b95ec38d244a69219a06f407f"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-nho.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-nho.reading.f88e8608840a9dd3.v2.mp3",
+        "bytes": 505196,
+        "sha256": "9361386c3cab8fd44f411eff4581db885a2704adcb6d9f7df41ab7cc201fea0d"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-nho.question.question-1.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-nho.question.question-1.reading.fc40a0f1842d360c.v2.mp3",
+        "bytes": 131084,
+        "sha256": "2a8e5a5d9dc778824b932594ef562dc648f6700bcb4eefd829bdce50f6ec480f"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-nho.question.question-1.feedback.option-1",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-nho.question.question-1.feedback.option-1.a81e1c873335bc4b.v2.mp3",
+        "bytes": 44396,
+        "sha256": "4831f7b377383e41f8cd688024a6436fbf484703d449aab82faefbac6012562e"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-nho.question.question-1.feedback.option-2",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-nho.question.question-1.feedback.option-2.a08739056f69f75f.v2.mp3",
+        "bytes": 50156,
+        "sha256": "77a711be26610d613b3567dbae280e5a9c4e1c92e6f061737c179f701013c54e"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-thu.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-thu.reading.865e9c385c75a22f.v2.mp3",
+        "bytes": 513548,
+        "sha256": "02f3275f5a49889b3757f1bb3a716d42e120f315275b9d028c1de5cfc3b2b8ce"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-thu.question.question-1.reading",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-thu.question.question-1.reading.3a745d5f2d837996.v2.mp3",
+        "bytes": 122156,
+        "sha256": "a6b06a2f0d5d017b36ff1ce5939d041df8fe21b1fc29a3669e8107826877a39e"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-thu.question.question-1.feedback.option-1",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-thu.question.question-1.feedback.option-1.246c635330a09a50.v2.mp3",
+        "bytes": 38636,
+        "sha256": "693ed631bad5c9ac977365530e48080663f503a7e15c6c63761cada8b163dc36"
+      },
+      {
+        "id": "bao-tang-nhung-dieu-chua-xong.scene.ket-thu.question.question-1.feedback.option-2",
+        "src": "/audio/stories/bao-tang-nhung-dieu-chua-xong/bao-tang-nhung-dieu-chua-xong.scene.ket-thu.question.question-1.feedback.option-2.deb642c1724c7b96.v2.mp3",
+        "bytes": 46412,
+        "sha256": "12f8389c261ec82e275c95f2d2d41a1a20aba9014c4e4b17b926e546ce9c44dc"
+      }
+    ]
+  },
+  {
+    "id": "story-buu-cuc-hanh-tinh-nghi",
+    "title": "Bưu cục hành tinh Nghỉ",
+    "version": "36f9cb4d17717e5a",
+    "bytes": 4134079,
+    "resources": [
+      {
+        "id": "/content/buu-cuc-hanh-tinh-nghi.8e5a810dc3c1b2f4.json",
+        "src": "/content/buu-cuc-hanh-tinh-nghi.8e5a810dc3c1b2f4.json",
+        "bytes": 13203,
+        "sha256": "8e5a810dc3c1b2f4eae4161cbd6321ef02cb3fd33eac77ec6f005bee7633c401"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.lich-giao.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.lich-giao.reading.6699de96e55b1942.v2.mp3",
+        "bytes": 643436,
+        "sha256": "72a75f193324d4ac975df79efac92497eb4f9ba1bf9bfa4e30a4805dc1551099"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.nguon-luc.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.nguon-luc.reading.e552efbf721d8990.v2.mp3",
+        "bytes": 343628,
+        "sha256": "7572114664e7f80a3af9e15092aee25cdd1672799d5025be55e0523b7d77f5ff"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.nguoi-nhan.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.nguoi-nhan.reading.9c29b01cdd129de1.v2.mp3",
+        "bytes": 342764,
+        "sha256": "29c5fc163c1a7c84bf16107dd6ac15c642ca2d028a7f794a32184d23eaf59196"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.reading.c71957f45f281df0.v2.mp3",
+        "bytes": 591596,
+        "sha256": "8b75abe06bb91f274184597e01f553c00001ef31e202fb22ea6666bb93bf6ae1"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.question.question-1.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.question.question-1.reading.62876ac6c9052060.v2.mp3",
+        "bytes": 123308,
+        "sha256": "94c03f920345618f512f0d9b0eedc9131ac3e7d14976fde894bc8c607938fc68"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.question.question-1.feedback.option-1.0ee54da186d5fa97.v2.mp3",
+        "bytes": 35756,
+        "sha256": "928086e86b562b8c0b4a2528189da16fcb1bc0ea4058dc244a80fe87e2806b16"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.dieu-phoi.question.question-1.feedback.option-2.bc9f970225c1d1cc.v2.mp3",
+        "bytes": 45260,
+        "sha256": "d9846e9d51a36efc1ad7d5b5694cd94d8dccd85508637520b08eb79439ed8fce"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.giao-gap.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.giao-gap.reading.5d3561347db1ad0a.v2.mp3",
+        "bytes": 307052,
+        "sha256": "e9b6679004412270ed5ecec4bbe5a9d06003898a0ca93a1a89ddab6db9540888"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.cho-nap.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.cho-nap.reading.c88306d1728cdc17.v2.mp3",
+        "bytes": 328652,
+        "sha256": "7f52fe657e3a6090d9a463b0577995c20f03504e5a0d0baa137031c5a5f7f2cb"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-giao.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-giao.reading.cac207c633177e2c.v2.mp3",
+        "bytes": 470348,
+        "sha256": "e80ff344e63ddb1cb7dcaa6d694c10b01122c289534b5a9ea16efb8fe8187256"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-giao.question.question-1.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-giao.question.question-1.reading.39b6872d5ea434b9.v2.mp3",
+        "bytes": 106892,
+        "sha256": "974bb65d011379846ebdf249bbc6693fba4442339242a82514c772a5af9b9e37"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-giao.question.question-1.feedback.option-1",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-giao.question.question-1.feedback.option-1.41d354aab28a3e9f.v2.mp3",
+        "bytes": 42380,
+        "sha256": "a62f268502093885d6e0fa8b5c61b3ab7b2c6c2cd914ddcea2945e43708c089b"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-giao.question.question-1.feedback.option-2",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-giao.question.question-1.feedback.option-2.64b2cb308363d232.v2.mp3",
+        "bytes": 37772,
+        "sha256": "febe0861b151cc860a6b0fbca5da430ed0cd94b42f3f0dd5484aa5912d6d7ea3"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-nghi.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-nghi.reading.98efe70b7f201331.v2.mp3",
+        "bytes": 478412,
+        "sha256": "54fbf81f1badd21dbc3e8092e9d84cc88d262d1c0f9d195388831bb4fc7bc14d"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-nghi.question.question-1.reading",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-nghi.question.question-1.reading.86d190748e6e78e9.v2.mp3",
+        "bytes": 125324,
+        "sha256": "50a39e1a252b685257fd558bf4e3d6cfb217d388367a67b24b2d337407f64bc4"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-nghi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-nghi.question.question-1.feedback.option-1.8c21a3f09d2b7fd6.v2.mp3",
+        "bytes": 41516,
+        "sha256": "ac6f223f1cd05b85826b4a02aa458d281cad70af6847e9abfc5c68d3391c5ef0"
+      },
+      {
+        "id": "buu-cuc-hanh-tinh-nghi.scene.ket-nghi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/buu-cuc-hanh-tinh-nghi/buu-cuc-hanh-tinh-nghi.scene.ket-nghi.question.question-1.feedback.option-2.e1087baeabbb7eed.v2.mp3",
+        "bytes": 56780,
+        "sha256": "6ddaba97ad5b8cefa0f62fd96a9cc4283fe041ba1dfc2108e4e09fc02f9a5860"
+      }
+    ]
+  },
+  {
+    "id": "story-hoi-dong-ben-dong-suoi",
+    "title": "Hội đồng bên dòng suối",
+    "version": "8ae90767672757bd",
+    "bytes": 4122948,
+    "resources": [
+      {
+        "id": "/content/hoi-dong-ben-dong-suoi.1f61332a8ff6a1b5.json",
+        "src": "/content/hoi-dong-ben-dong-suoi.1f61332a8ff6a1b5.json",
+        "bytes": 13016,
+        "sha256": "1f61332a8ff6a1b5afbd608dbeb7ce888fb259bd6106f06f8a702e6648dc6af6"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.de-xuat.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.de-xuat.reading.fa9d49eec5cf2518.v2.mp3",
+        "bytes": 601388,
+        "sha256": "7e1a5399eec0faa2f0e993847bf18d4e130c2a74d5530af5d93a590afdccfc51"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.muc-dich.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.muc-dich.reading.11fed4edacb1225d.v2.mp3",
+        "bytes": 343916,
+        "sha256": "3556608bfe4b6512a9202fb2f6cb858a0551d5dd08a4f7a6a68f419d0c2b808f"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.loi-chung.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.loi-chung.reading.bfa60c1ed9f9e792.v2.mp3",
+        "bytes": 320876,
+        "sha256": "39ee3c0ba7fc1e4a39731a809dd3b16324426fc35f1c7f6dfc2d3e03b15fe715"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.reading.2fa308fb5ff64a9c.v2.mp3",
+        "bytes": 570284,
+        "sha256": "5c87107aa4919a7a42d7cf34e18e3c9e57f090e42f749630fc90b78afbdab191"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.question.question-1.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.question.question-1.reading.71b7bccb8edf0986.v2.mp3",
+        "bytes": 126188,
+        "sha256": "459431e015de0e0a3700d47b5442733ef2878f71bc88455f82973382c03993f7"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.question.question-1.feedback.option-1",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.question.question-1.feedback.option-1.ac983de4a93b6f30.v2.mp3",
+        "bytes": 43532,
+        "sha256": "920a6b76132b4db18209325e85ea897bd3925a1752482f14273118674244b751"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.question.question-1.feedback.option-2",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ban-nhu-cau.question.question-1.feedback.option-2.68372f05a0687391.v2.mp3",
+        "bytes": 44396,
+        "sha256": "9d088c0f3fc086796524d442e6bf74d83846a7e7e5fc758a677be938c5aefaf2"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.thu-san.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.thu-san.reading.d85ee2fb65f34c15.v2.mp3",
+        "bytes": 347084,
+        "sha256": "8502d748f2fc1875395b471cc22ff3c720aec03fe6257383a423ac77320ac691"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.hoi-them.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.hoi-them.reading.bd45a1f5548ed42e.v2.mp3",
+        "bytes": 333836,
+        "sha256": "a1b733f71aa6631e09b8b48ac76c15bb02187c49cd228e0aabcc5f7c7c8cf39c"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-thu.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-thu.reading.4a198b1cc91f02d4.v2.mp3",
+        "bytes": 487052,
+        "sha256": "c44aa3b3983c5663643b9e80d87f0de3a039c5cc524aeb775093ee8c372dbf39"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-thu.question.question-1.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-thu.question.question-1.reading.08d3db18f997a950.v2.mp3",
+        "bytes": 110348,
+        "sha256": "316a367341571c45fe86f6844f4e93c9cdc08ad290d7a7468dcde8a60e58985d"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-thu.question.question-1.feedback.option-1",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-thu.question.question-1.feedback.option-1.860d34f680086c3b.v2.mp3",
+        "bytes": 36620,
+        "sha256": "f737c4197a8f996ddce653ff951867a221575367aae1b81f313313a527791bd2"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-thu.question.question-1.feedback.option-2",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-thu.question.question-1.feedback.option-2.965e78c3dc74f2a5.v2.mp3",
+        "bytes": 46412,
+        "sha256": "a18ae47c559aa71d191ba3dbd024219a31d19441323f41592e9f4f426b0ba55c"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-hoi.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-hoi.reading.e1bb51f413c41286.v2.mp3",
+        "bytes": 490796,
+        "sha256": "9c27ecd3e5765ebcc2952d52ba2959fda6b826b5cdca9747a3caa42fee58c879"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-hoi.question.question-1.reading",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-hoi.question.question-1.reading.4b82bc0f66ad9401.v2.mp3",
+        "bytes": 124172,
+        "sha256": "59f2bf1e4e5b02daed0c09fe591f76025cca66f09fcbe003b13bbb7fc5f9683a"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-hoi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-hoi.question.question-1.feedback.option-1.e0f11bdf743e7049.v2.mp3",
+        "bytes": 32012,
+        "sha256": "bb9b83d7f56c0e3a0c481460e43e1d78b7854312f8bc4777f1894aa06e24f6a0"
+      },
+      {
+        "id": "hoi-dong-ben-dong-suoi.scene.ket-hoi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/hoi-dong-ben-dong-suoi/hoi-dong-ben-dong-suoi.scene.ket-hoi.question.question-1.feedback.option-2.55e005f85bcf568e.v2.mp3",
+        "bytes": 51020,
+        "sha256": "289f332e95900a40fef60f065d8dc7e590df20f0e42d8aa202ac031ff3ea9e29"
+      }
+    ]
+  },
+  {
+    "id": "story-thu-vien-tieng-dong-khong-ten",
+    "title": "Thư viện tiếng động không tên",
+    "version": "e6c5a678c4b1659e",
+    "bytes": 4225437,
+    "resources": [
+      {
+        "id": "/content/thu-vien-tieng-dong-khong-ten.05f2affc573eef1c.json",
+        "src": "/content/thu-vien-tieng-dong-khong-ten.05f2affc573eef1c.json",
+        "bytes": 13265,
+        "sha256": "05f2affc573eef1ccfb788a307437dc45dead2aa5c471a666c703022e2488e31"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ban-ghi.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ban-ghi.reading.29caee0dfa9e6bf0.v2.mp3",
+        "bytes": 628460,
+        "sha256": "56dcb4766b85314e7282c2cb7d1bce6e5d6042c08d3944fef54e2ae694fa70d2"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.muc-tieu.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.muc-tieu.reading.fa13aab0c07961e0.v2.mp3",
+        "bytes": 340172,
+        "sha256": "4e6e5c13b2cd8ed4ee348987217c22d8437b0df78dc5f4a8564a63f26ee2f30e"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.tao-am.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.tao-am.reading.6ab0d7c4d24291da.v2.mp3",
+        "bytes": 331532,
+        "sha256": "da7ebede4449ecaf8d13e00fa9e6e43941f058b20e764a59e49ac5d93529d0e6"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.reading.a58e98a3a993415a.v2.mp3",
+        "bytes": 629612,
+        "sha256": "8fdf2ca7cd7f7191957f1a61da9ac5fa5a48a4c79735e483d7ddedeee62e88e6"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.question.question-1.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.question.question-1.reading.eb49a0261b434138.v2.mp3",
+        "bytes": 134252,
+        "sha256": "7c8534c066ffd51664d430dbb56387296b2799cdea153f256b9621d14bf40f28"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.question.question-1.feedback.option-1",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.question.question-1.feedback.option-1.3b18cd9ae88d5f54.v2.mp3",
+        "bytes": 52172,
+        "sha256": "c2f547d17236440872e5cfdd8f74cf783b6a64334d07605de734ece5bbc45c78"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.question.question-1.feedback.option-2",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.quyet-dinh.question.question-1.feedback.option-2.1b0ac8d14cbbca7a.v2.mp3",
+        "bytes": 34892,
+        "sha256": "5ad9caaf74d77af5a338aec797973adc250347976ef2ca08349c68690d2d4ff2"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.thu-moi.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.thu-moi.reading.c9edce543fd2204e.v2.mp3",
+        "bytes": 344492,
+        "sha256": "d26fe21a6a763deeb953cd047656c402def522b21e26f038934b8277ed7471d2"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.chu-truoc.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.chu-truoc.reading.79ec94db275b1f93.v2.mp3",
+        "bytes": 344492,
+        "sha256": "53a919bc4aebeb4d0065168c4f0c49ca0c774a8a358303dcaacbaaf7070646da"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-am.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-am.reading.9a94d81435dfbd77.v2.mp3",
+        "bytes": 485900,
+        "sha256": "22f1e33538e6b4f8e58ab62f65449384501f263161c94a322b4ca5c8b156e897"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-am.question.question-1.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-am.question.question-1.reading.4dd9fe541d94b218.v2.mp3",
+        "bytes": 110924,
+        "sha256": "fdaf685f8c2be22e8c2735126d53d74742d54b810d459f802acc25ea12249ff6"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-am.question.question-1.feedback.option-1",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-am.question.question-1.feedback.option-1.65364033e8aa67f9.v2.mp3",
+        "bytes": 33740,
+        "sha256": "bdd396125e690051db1a08c23b138cc1ed1895699d91c0adafcb2a5084773f04"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-am.question.question-1.feedback.option-2",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-am.question.question-1.feedback.option-2.5f83df1e971b7d7f.v2.mp3",
+        "bytes": 40652,
+        "sha256": "3234f3ae9f1b3fc63005b889630bb49a8283fea7a7974e157e8fe08ce40f3488"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-chu.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-chu.reading.e79055cea3d9d3aa.v2.mp3",
+        "bytes": 491084,
+        "sha256": "161d8147b480a47334a4463e8ba540d7ecfc01797bbf9a91d16376ce07e542b4"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-chu.question.question-1.reading",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-chu.question.question-1.reading.d1ee7a8823e7efcc.v2.mp3",
+        "bytes": 124748,
+        "sha256": "ced53659042ae6223d4282761ab49e0e0e223cae0b44a0a6aec1d86c10d6e865"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-chu.question.question-1.feedback.option-1",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-chu.question.question-1.feedback.option-1.722b4a51d25412d7.v2.mp3",
+        "bytes": 42380,
+        "sha256": "45c2e31788c976b3fda746862aff8378535b6a33ee9a4d405339c24a8aaab461"
+      },
+      {
+        "id": "thu-vien-tieng-dong-khong-ten.scene.ket-chu.question.question-1.feedback.option-2",
+        "src": "/audio/stories/thu-vien-tieng-dong-khong-ten/thu-vien-tieng-dong-khong-ten.scene.ket-chu.question.question-1.feedback.option-2.34cf3ddf1732c3a2.v2.mp3",
+        "bytes": 42668,
+        "sha256": "cb12d82c9c4f5c3604f4e5ecaf0017a7356729793ef695d65c3bc3ffd5a5ab86"
+      }
+    ]
+  },
+  {
+    "id": "story-tram-du-bao-san-truong",
+    "title": "Trạm dự báo sân trường",
+    "version": "fea4e65d6ed9a734",
+    "bytes": 4232868,
+    "resources": [
+      {
+        "id": "/content/tram-du-bao-san-truong.2b73797e03d8461c.json",
+        "src": "/content/tram-du-bao-san-truong.2b73797e03d8461c.json",
+        "bytes": 13208,
+        "sha256": "2b73797e03d8461ca1f62af28fb2d13b4988e9b1e723e153a191b5c5bd5ce974"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ban-tin.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ban-tin.reading.e0a54c9a7ad03c1b.v2.mp3",
+        "bytes": 610028,
+        "sha256": "c37bcab382733bf3499a7386aa54fa3ad583ad968a63684e2428d036c8795aeb"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.so-ghi.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.so-ghi.reading.809ff6d45a5f4cd4.v2.mp3",
+        "bytes": 355724,
+        "sha256": "bc1cccc6728000cec3d4ae01e04db89e84eec77334c5d2f616f23adf33a3240e"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.du-bao.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.du-bao.reading.ce01832ac096d049.v2.mp3",
+        "bytes": 336140,
+        "sha256": "9521c51b3c6959198265300593e513aefacda1bb76d0fd74ae5959b1f43aeac0"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.hop-nhom.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.hop-nhom.reading.16ae2fea9729c224.v2.mp3",
+        "bytes": 578060,
+        "sha256": "1dbb9a416850a2cebfd806104989d9aa2a294db352dbd1b5051ce6d89cd90548"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.hop-nhom.question.question-1.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.hop-nhom.question.question-1.reading.36a316e6cfc5bd81.v2.mp3",
+        "bytes": 132812,
+        "sha256": "72f08b9faa060bf3bce03f6d53f00a6506fcc9703a6b87507cdba02cb01198c7"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.hop-nhom.question.question-1.feedback.option-1",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.hop-nhom.question.question-1.feedback.option-1.9a5271b8da4465da.v2.mp3",
+        "bytes": 48140,
+        "sha256": "36e047baca5199bf3e77b67da12bc12a6ee3db2d20268e9c42a9a428efd75feb"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.hop-nhom.question.question-1.feedback.option-2",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.hop-nhom.question.question-1.feedback.option-2.bd4253e500a8ee20.v2.mp3",
+        "bytes": 38636,
+        "sha256": "d01ee947f4ff4d6eefd3c21f1a2a7e30dd739702f6c00ef38f345e0c1fb1edc1"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.chuan-bi-phong.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.chuan-bi-phong.reading.65065a65e48860d9.v2.mp3",
+        "bytes": 358028,
+        "sha256": "6194c40df0a9903b91b59efcbdabd827d35543a59d6724f740fcdf246be06254"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.chuan-bi-doi.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.chuan-bi-doi.reading.ffdb7452fc3fe0d0.v2.mp3",
+        "bytes": 341324,
+        "sha256": "c93ca57e22b38ee8f4ebd835edab64d6721eefc71b9026f3f8bd999f6bd56fe7"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-phong.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-phong.reading.0338def6b4f404c3.v2.mp3",
+        "bytes": 496556,
+        "sha256": "50d492cb5e15ce0c80efe5f3ef96c8e1cd57b968a63cd3764fb6f7f0d04008d7"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-phong.question.question-1.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-phong.question.question-1.reading.ae1df8d1094fe871.v2.mp3",
+        "bytes": 135692,
+        "sha256": "f24514eb85a7550d8bef869068e38a2f476f0da846f83dc736538d0af4cb1a0c"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-phong.question.question-1.feedback.option-1",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-phong.question.question-1.feedback.option-1.5b90af65bb5bfe5c.v2.mp3",
+        "bytes": 39500,
+        "sha256": "19213b25226555b15bb1a2372c2bdfd530cc2309888abf1a399d522803974ee0"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-phong.question.question-1.feedback.option-2",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-phong.question.question-1.feedback.option-2.be32770944e66530.v2.mp3",
+        "bytes": 46412,
+        "sha256": "91392eafe717b5c5df0cff6106b607573ceedc828005bc1b82f695717089698b"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-doi.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-doi.reading.c70ea6ddae399bb4.v2.mp3",
+        "bytes": 502604,
+        "sha256": "be0596a73c044e1755017696007770c7b3bd966d3379e82f8ad4f5df8c60e46e"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-doi.question.question-1.reading",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-doi.question.question-1.reading.cd3c52d4488ca569.v2.mp3",
+        "bytes": 117836,
+        "sha256": "73913ef541ac58e0951ac1708c20cfaf5934e01ebf252253827e8f0bf3ae2341"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-doi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-doi.question.question-1.feedback.option-1.e22c3a38e06efd50.v2.mp3",
+        "bytes": 40652,
+        "sha256": "8a32517deebc42dfaed8b60f9bf0e730b34cd4a9959d68feedb3844391b4d7bb"
+      },
+      {
+        "id": "tram-du-bao-san-truong.scene.ket-doi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/tram-du-bao-san-truong/tram-du-bao-san-truong.scene.ket-doi.question.question-1.feedback.option-2.6c919e8f2a4c0063.v2.mp3",
+        "bytes": 41516,
+        "sha256": "dfa28b4393148d79d1456ae5ac2345032b75e00870b51cfd4749cdffece445f7"
+      }
+    ]
+  },
+  {
+    "id": "story-ba-chu-heo-con",
+    "title": "Ba chú heo con",
+    "version": "b34307946d730fa0",
+    "bytes": 2556530,
+    "resources": [
+      {
+        "id": "/content/ba-chu-heo-con.608e5131db8c37f8.json",
+        "src": "/content/ba-chu-heo-con.608e5131db8c37f8.json",
+        "bytes": 8974,
+        "sha256": "608e5131db8c37f83f1069644d4014ee7f084c323ba81e628a3af2fb3e76e481"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ba-ngoi-nha.reading",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ba-ngoi-nha.reading.f0d2da9ec1ef7ec1.v2.mp3",
+        "bytes": 815660,
+        "sha256": "6c42d2fb2db0f9edd7bff276b07b1a20e5456a13646bdd90a00a2a34e7eb4fd8"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.noi-qua-cua.reading",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.noi-qua-cua.reading.781187792ed939b2.v2.mp3",
+        "bytes": 254060,
+        "sha256": "f494915bc4dadb104f1fb7c449742ede65acf8c3015bd189a3c00aa5597d194d"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.cho-yen.reading",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.cho-yen.reading.f1099eb0782b5315.v2.mp3",
+        "bytes": 275660,
+        "sha256": "d5279b92a8cc66f2b1fdcf9d8fc42b9a20b313f5b4e48ee7d9f3cb3c1c935d62"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-sua.reading",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-sua.reading.8f6e3d997f571ed6.v2.mp3",
+        "bytes": 419660,
+        "sha256": "2c540f5b2e1e6a7ba5b750d8ea7ffbacb10cab1d841f2f98206477e0a3438096"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-sua.question.question-1.reading",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-sua.question.question-1.reading.acc88760c8dcaad3.v2.mp3",
+        "bytes": 118412,
+        "sha256": "254a6e9ea1a3ab6c529c4a557e22cbec535dd7460d62e7e8f7a3aa97984fb29f"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-sua.question.question-1.feedback.option-1",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-sua.question.question-1.feedback.option-1.fefe64a777300ed8.v2.mp3",
+        "bytes": 35756,
+        "sha256": "21119441b25a3b21783885e226e5d4aa04e2dfd6722e603a4d343d0571a7da3d"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-sua.question.question-1.feedback.option-2",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-sua.question.question-1.feedback.option-2.3a66fddb6e8b1e1f.v2.mp3",
+        "bytes": 39788,
+        "sha256": "15f2206970f41b58203deff472e3dbba14704e84aa2150616ca2c010eb7b310c"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-chung.reading",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-chung.reading.f3c9aa408989da53.v2.mp3",
+        "bytes": 392876,
+        "sha256": "91694b7187770a9fa41a7f20c36459f2dbfa6ced7e3ee95719513a7e90d60d67"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-chung.question.question-1.reading",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-chung.question.question-1.reading.f680ea889c6dd431.v2.mp3",
+        "bytes": 108908,
+        "sha256": "a8a6eb32354bd31fccbe80ee567d4556cc6c7a1cc19005d9a3fcb9f8a518a136"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-chung.question.question-1.feedback.option-1",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-chung.question.question-1.feedback.option-1.5695dac5f991f0e0.v2.mp3",
+        "bytes": 50156,
+        "sha256": "386bfd0d257481bf7fbd908149f57ad79ae27239ad47aee629326af3e37f7c8e"
+      },
+      {
+        "id": "ba-chu-heo-con.scene.ket-chung.question.question-1.feedback.option-2",
+        "src": "/audio/stories/ba-chu-heo-con/ba-chu-heo-con.scene.ket-chung.question.question-1.feedback.option-2.f8a94daa8d3eee3a.v2.mp3",
+        "bytes": 36620,
+        "sha256": "75da569d33d5bcf804319e7fe2ef3fca74c7a16795086ba996be156902b99b96"
+      }
+    ]
+  },
+  {
+    "id": "story-rua-va-tho",
+    "title": "Rùa và Thỏ",
+    "version": "72a2a6e80adae7be",
+    "bytes": 2387856,
+    "resources": [
+      {
+        "id": "/content/rua-va-tho.ca6dce28d86ddea3.json",
+        "src": "/content/rua-va-tho.ca6dce28d86ddea3.json",
+        "bytes": 8780,
+        "sha256": "ca6dce28d86ddea3283798ebb67253fcdd5196a874d2fe4d0862f2276aca94f9"
+      },
+      {
+        "id": "rua-va-tho.scene.cuoc-hen.reading",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.cuoc-hen.reading.2a1d426b44cb2be8.v2.mp3",
+        "bytes": 714572,
+        "sha256": "e797a82034037870ac6aa2f7cb21858396d251f75889990ba1edbc1723748e86"
+      },
+      {
+        "id": "rua-va-tho.scene.xin-loi.reading",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.xin-loi.reading.083ce99cc8e82b5d.v2.mp3",
+        "bytes": 268748,
+        "sha256": "154d365c7bf396451eea079205d4c87306a0c0905944b6cf56e6083aa78f3405"
+      },
+      {
+        "id": "rua-va-tho.scene.ke-cach.reading",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ke-cach.reading.4b6bd12a06736f30.v2.mp3",
+        "bytes": 296108,
+        "sha256": "12b7bb9bbd03ea00a057b4a23897f2f4f0704352513f4af1d4db2af76e2cae38"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-ban.reading",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-ban.reading.fcb886fba5c451a8.v2.mp3",
+        "bytes": 381068,
+        "sha256": "c198f3500c010aa3ad2272e811bb49f66dcc5a0dbfd1f4c0fea9b3ab4177b96b"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-ban.question.question-1.reading",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-ban.question.question-1.reading.59ecefccba5f3a52.v2.mp3",
+        "bytes": 119276,
+        "sha256": "33b95d5b0e605df1651d155afbb18bb901d8299318024cd3654d809641a16514"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-ban.question.question-1.feedback.option-1",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-ban.question.question-1.feedback.option-1.ab93a4daaae7b3e3.v2.mp3",
+        "bytes": 38636,
+        "sha256": "d73b7d99235010ecb5a744d2c706a9b6372b7cf93d384c5b1d27704bbcb98828"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-ban.question.question-1.feedback.option-2",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-ban.question.question-1.feedback.option-2.b265eef7fc0b7c93.v2.mp3",
+        "bytes": 38636,
+        "sha256": "1d2774c6ab362342f69dc10002dd5d772fd8a822750fee4d72ece4da5f68a0f3"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-choi.reading",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-choi.reading.0c9961ec0b0ed6bc.v2.mp3",
+        "bytes": 373868,
+        "sha256": "efee9c0ab8f547c9e2cafc6d6c418d79c1e80d13096966af36b0bfbd4411300a"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-choi.question.question-1.reading",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-choi.question.question-1.reading.383671998c5702a7.v2.mp3",
+        "bytes": 102284,
+        "sha256": "afc9d2f3f428e6b9f65eb27ae317dd5731a83d50766c8c82a8e40a1e524ed1b0"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-choi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-choi.question.question-1.feedback.option-1.cdd4cef03275a189.v2.mp3",
+        "bytes": 22508,
+        "sha256": "b2576db4b4e37c0ac54d92710c9e0931a248b891487aed8cb447e6d42c52c6ce"
+      },
+      {
+        "id": "rua-va-tho.scene.ket-choi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/rua-va-tho/rua-va-tho.scene.ket-choi.question.question-1.feedback.option-2.f932f615a35d1c22.v2.mp3",
+        "bytes": 23372,
+        "sha256": "a86e68764f0ee1fd981f7f0532c9d51c3d94b5a5c13f49770b9067cf3591a4d2"
+      }
+    ]
+  },
+  {
+    "id": "story-co-be-quang-khan-do",
+    "title": "Cô bé quàng khăn đỏ",
+    "version": "fbed7385c55c5b96",
+    "bytes": 3468448,
+    "resources": [
+      {
+        "id": "/content/co-be-quang-khan-do.80a89a54d0c60837.json",
+        "src": "/content/co-be-quang-khan-do.80a89a54d0c60837.json",
+        "bytes": 11500,
+        "sha256": "80a89a54d0c6083748f539e34629971173447f46b04b20fbb345d5a51731e1f4"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.gio-qua.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.gio-qua.reading.fa7b15b3bccf4597.v2.mp3",
+        "bytes": 743084,
+        "sha256": "3b05c853d01ec98df70e15ffd9da335606db1bc7cd8360cfe5615a0456fc3d93"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.giu-kin.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.giu-kin.reading.bda033b0da1e9aa8.v2.mp3",
+        "bytes": 320588,
+        "sha256": "ce47de314483815a38302c3cbac9cbf3b9ec5a7b3ef720a543fd4921d2dbe4f4"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.nho-me.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.nho-me.reading.a22b7aee1756dbcd.v2.mp3",
+        "bytes": 295820,
+        "sha256": "856ae0b96107b1570f47e5af7d87cfc9b92c3582af2ccaff4beaa33d769cbace"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.truoc-cua.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.truoc-cua.reading.6ed03563895c6082.v2.mp3",
+        "bytes": 564236,
+        "sha256": "431391efdf39f188a49d1aded21199fc9b4677d15b7524f13ba3e99b170a7d1d"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.truoc-cua.question.question-1.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.truoc-cua.question.question-1.reading.e41cb0f06b1c052f.v2.mp3",
+        "bytes": 113228,
+        "sha256": "eb79b0fd3ddcfc98759a7b1ae5969d3f6a411f78e03d899e3729f4feac28b117"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.truoc-cua.question.question-1.feedback.option-1",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.truoc-cua.question.question-1.feedback.option-1.4d66e789a7761115.v2.mp3",
+        "bytes": 39500,
+        "sha256": "deb00b4075ceb4c8a6d7969bb591637bf42dcffddac6e58df1ebdc223cb87707"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.truoc-cua.question.question-1.feedback.option-2",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.truoc-cua.question.question-1.feedback.option-2.530d0aeba9cad00a.v2.mp3",
+        "bytes": 66572,
+        "sha256": "03cc981af71601ea6cd906b6c898a673c2069543959f5248bde1bf04849ae6e6"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-hang-xom.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-hang-xom.reading.9746830195ab9685.v2.mp3",
+        "bytes": 478988,
+        "sha256": "124a8baed8e1b21ef449dbf32a28214f6b4282842a326a4a15c1f34243412ddf"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-hang-xom.question.question-1.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-hang-xom.question.question-1.reading.6c4740c36463093c.v2.mp3",
+        "bytes": 98252,
+        "sha256": "5a357fc082fd7a490c0340dab2a9bfc2a3fd0520cdaad45964e67de1ed9663ee"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-hang-xom.question.question-1.feedback.option-1",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-hang-xom.question.question-1.feedback.option-1.259e317a970c84f4.v2.mp3",
+        "bytes": 32012,
+        "sha256": "b6cfe354266b4476bc4b58abe098ce8e3292f4ca0e63c6bd4092b6675c2513e6"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-hang-xom.question.question-1.feedback.option-2",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-hang-xom.question.question-1.feedback.option-2.bf909614e18a7b6a.v2.mp3",
+        "bytes": 44396,
+        "sha256": "fe2822a62313c8530f236dcbc2314a923adcacf36008c06b910470b974d7075b"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-diem-hen.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-diem-hen.reading.9ca3a5afec9c6b65.v2.mp3",
+        "bytes": 484172,
+        "sha256": "39934ed3f5aa19e7b1e41ec4caffcee063c79f7feaab95da757a54aed7c6877e"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-diem-hen.question.question-1.reading",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-diem-hen.question.question-1.reading.9ef3943387899132.v2.mp3",
+        "bytes": 116108,
+        "sha256": "14e8daf36dedcab2936d71509a6d9041c145baa39ffee4b8af613a70518253de"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-diem-hen.question.question-1.feedback.option-1",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-diem-hen.question.question-1.feedback.option-1.587e8dc4652647ae.v2.mp3",
+        "bytes": 30860,
+        "sha256": "c604402aa3b410164edd827154348fb69b197bfb0797d9a9c806a6c2019c6e5b"
+      },
+      {
+        "id": "co-be-quang-khan-do.scene.ket-diem-hen.question.question-1.feedback.option-2",
+        "src": "/audio/stories/co-be-quang-khan-do/co-be-quang-khan-do.scene.ket-diem-hen.question.question-1.feedback.option-2.38d164d0e64fe679.v2.mp3",
+        "bytes": 29132,
+        "sha256": "85b1432d20588bb67ccbef745a84736001a386bdc32b75cda8f52d06e8390b2a"
+      }
+    ]
+  },
+  {
+    "id": "story-su-tu-va-chuot",
+    "title": "Sư tử và Chuột",
+    "version": "1ce7c5f57e746642",
+    "bytes": 3321315,
+    "resources": [
+      {
+        "id": "/content/su-tu-va-chuot.737633b94725a756.json",
+        "src": "/content/su-tu-va-chuot.737633b94725a756.json",
+        "bytes": 11247,
+        "sha256": "737633b94725a756ea189d8a0ba84a9d1dd6d882a47beca1d67ab46f88c23663"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.gap-nhau.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.gap-nhau.reading.ed0533674344e772.v2.mp3",
+        "bytes": 622124,
+        "sha256": "8f017227f78d5105ea34552a526d40abc6b95b777cf5e8baaedea3cab918b1e7"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.chuot-nghi.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.chuot-nghi.reading.c744b5cb0b799f84.v2.mp3",
+        "bytes": 324908,
+        "sha256": "a64211361efe1036c0fe7bc4d85f65813beec352040902c16a1cfe03523976d8"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.su-tu-nghi.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.su-tu-nghi.reading.492f22b68cf5a2c6.v2.mp3",
+        "bytes": 315404,
+        "sha256": "bc3f26e3b91002c0a5940542d4998ebff163416fd9d47656595d8f375579f02f"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.go-luoi.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.go-luoi.reading.5dd1601db8b36ba5.v2.mp3",
+        "bytes": 579788,
+        "sha256": "4e328957a028b30cbbcde62e24a97cf5ddbd286abab33d746fea1c3c7227dec1"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.go-luoi.question.question-1.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.go-luoi.question.question-1.reading.3c9f1a3fe2b2f4c2.v2.mp3",
+        "bytes": 122156,
+        "sha256": "ff8c2757743d4ee9b95199fdabaf2b4155979def3a27bc4cbf0b4cd214f6ba9c"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.go-luoi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.go-luoi.question.question-1.feedback.option-1.6f047e3db4a334f2.v2.mp3",
+        "bytes": 34892,
+        "sha256": "20c328483f47e5691021f32dd2da59864c319682d0c2905f76bd9d1f92ab6533"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.go-luoi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.go-luoi.question.question-1.feedback.option-2.30d12a6db5673a96.v2.mp3",
+        "bytes": 44396,
+        "sha256": "6a97b84fd1905444ecc35583f299275385cebdf270c003c75047ebabdc58b305"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-cam-on.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-cam-on.reading.1dd23a316c019775.v2.mp3",
+        "bytes": 455372,
+        "sha256": "9deaf99ef152164ff153f08cd673af8bf53bf37ecc68f70c3912e0f9f392e764"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-cam-on.question.question-1.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-cam-on.question.question-1.reading.ca947cac11ae7051.v2.mp3",
+        "bytes": 101996,
+        "sha256": "6fb8f2137e2d1b2ebf3f7940952b9bce20f593a4c65d05779336df17b2b34c96"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-cam-on.question.question-1.feedback.option-1",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-cam-on.question.question-1.feedback.option-1.3411afa990fd11e6.v2.mp3",
+        "bytes": 32012,
+        "sha256": "1867c58e093080a7eece7d9723642dfa0a75749efdf8aafb2bd8dfdeab6300b3"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-cam-on.question.question-1.feedback.option-2",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-cam-on.question.question-1.feedback.option-2.2f9cda3214a60a77.v2.mp3",
+        "bytes": 37772,
+        "sha256": "0dc014845baf7b68c63ecada27fe3c2e6ad40f4cb46aa9ef0893a48bb1fc8f22"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-hen.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-hen.reading.ed7e8b222f8b2b55.v2.mp3",
+        "bytes": 450764,
+        "sha256": "c2db48c1a2e41193f3569c0b24e412766986d8f294b391806dfded7f4d77a279"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-hen.question.question-1.reading",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-hen.question.question-1.reading.e63cdf059f5ea4dd.v2.mp3",
+        "bytes": 116972,
+        "sha256": "722bbc4ae8d9d7805b9b5adecd1c9f323539bd18d51a78832d91f3c0452e597a"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-hen.question.question-1.feedback.option-1",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-hen.question.question-1.feedback.option-1.f48789707de2bd17.v2.mp3",
+        "bytes": 41516,
+        "sha256": "6ab97c4ca993e807161ec9c8d07c10dfc9364d7a1540f426dd7d29172d94e0f9"
+      },
+      {
+        "id": "su-tu-va-chuot.scene.ket-hen.question.question-1.feedback.option-2",
+        "src": "/audio/stories/su-tu-va-chuot/su-tu-va-chuot.scene.ket-hen.question.question-1.feedback.option-2.f7baae38d0482bab.v2.mp3",
+        "bytes": 29996,
+        "sha256": "6f89b195cc8c4fdb1b61d297c1ba049fddb0f1cd8dc02f97ce519968241406aa"
+      }
+    ]
+  },
+  {
+    "id": "story-trang-quynh-mam-da",
+    "title": "Trạng Quỳnh – Mầm đá",
+    "version": "fb4dae7d5eb060a9",
+    "bytes": 4574813,
+    "resources": [
+      {
+        "id": "/content/trang-quynh-mam-da.b1d70a4fec452e5c.json",
+        "src": "/content/trang-quynh-mam-da.b1d70a4fec452e5c.json",
+        "bytes": 15601,
+        "sha256": "b1d70a4fec452e5ca8dc8b169087c8a230309cbf69d6e0ceb3ceaa852c0ee916"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.mon-la.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.mon-la.reading.3e514bccad47f677.v2.mp3",
+        "bytes": 850796,
+        "sha256": "f5ffca61de8a8d7f150662cb1dfe072beaaad3e05c195832b951ba9ccff01c02"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ten-goi.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ten-goi.reading.d9c3a97cc9290ab8.v2.mp3",
+        "bytes": 362636,
+        "sha256": "f0be3bcabb39f4bccdaa5fa0ca5159ae6109544ab72802989bc3c372090e4b62"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.cong-suc.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.cong-suc.reading.5296104519439caf.v2.mp3",
+        "bytes": 346220,
+        "sha256": "0be7f7cd8b4b8fc3f50b8c9aa83d4541c3c810c2d522d6589a3898e236c753ec"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.bua-com.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.bua-com.reading.4b36c6032e2da74f.v2.mp3",
+        "bytes": 662156,
+        "sha256": "25a49efbd019e6bf07097642740693bcf69e6618bbd29e057c49c5269dfe81bd"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.bua-com.question.question-1.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.bua-com.question.question-1.reading.f0490e5226cec6ec.v2.mp3",
+        "bytes": 118124,
+        "sha256": "2a82a69d3635ed4cedc25d83972a8979af6680cc48606d7092ff549e79f21a28"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.bua-com.question.question-1.feedback.option-1",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.bua-com.question.question-1.feedback.option-1.75fb62c7641d153b.v2.mp3",
+        "bytes": 43532,
+        "sha256": "0fae8b82ef6da5d292dc5efe868ad36f70340ec52a24116eae7847e2980dd4b7"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.bua-com.question.question-1.feedback.option-2",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.bua-com.question.question-1.feedback.option-2.23521c40118c5faf.v2.mp3",
+        "bytes": 63692,
+        "sha256": "3394ce481e2256f5c2d577f58266e0f35fb642d2ad1e110ae45ebb84df0db484"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.loi-cam-on.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.loi-cam-on.reading.da7eb5d2146d4327.v2.mp3",
+        "bytes": 348812,
+        "sha256": "d05da4dd65d805588daa165d20da52ecfa2555e05cbed6923b0bf57a29d15fc7"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.doi-yeu-cau.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.doi-yeu-cau.reading.de3cae322e401252.v2.mp3",
+        "bytes": 370988,
+        "sha256": "245a9639981ff7cdd897889b316306071a6750cfec01900c8682eb8458de6b9e"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-cam-on.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-cam-on.reading.65fd41f7153b3c5d.v2.mp3",
+        "bytes": 491660,
+        "sha256": "b04c21ce1b369feb15d208f8ecf567c0674b5df9e7ed57f951ffe33afb503324"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-cam-on.question.question-1.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-cam-on.question.question-1.reading.3ec5b4a0519ffc8a.v2.mp3",
+        "bytes": 115820,
+        "sha256": "260df7edc1291b6b1fbdee7f67db01a678016866ded36da2b64bc368f9642fd5"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-cam-on.question.question-1.feedback.option-1",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-cam-on.question.question-1.feedback.option-1.42f4a9287d647582.v2.mp3",
+        "bytes": 34892,
+        "sha256": "41386a0020d5ac0aea8c028b92f83a27502dbd77dbf8b275e40697aa891c4b2c"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-cam-on.question.question-1.feedback.option-2",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-cam-on.question.question-1.feedback.option-2.002b947bef183914.v2.mp3",
+        "bytes": 42380,
+        "sha256": "12d47e0f984d739a9a447da4ce67c1a679f2ada436fb6a726a007f9f84b10af5"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-thay-doi.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-thay-doi.reading.15e78b519c0860c8.v2.mp3",
+        "bytes": 492524,
+        "sha256": "fa5d8860a06d57d521a394ce4099aea3c16d788d2ce9769d8650f18880a657f1"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-thay-doi.question.question-1.reading",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-thay-doi.question.question-1.reading.325811cb34686619.v2.mp3",
+        "bytes": 127052,
+        "sha256": "c945ed253bbb613ba360b5ca049cab3e762f40ce3b30f8767beadfcd6e68b038"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-thay-doi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-thay-doi.question.question-1.feedback.option-1.5b262bfe382431d8.v2.mp3",
+        "bytes": 37772,
+        "sha256": "3239e74c96a8f57542d1224d7d22876b07fff1dd65e5ce7aa3044c60c89fcd13"
+      },
+      {
+        "id": "trang-quynh-mam-da.scene.ket-thay-doi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/trang-quynh-mam-da/trang-quynh-mam-da.scene.ket-thay-doi.question.question-1.feedback.option-2.f56327132d1e60d8.v2.mp3",
+        "bytes": 50156,
+        "sha256": "547964a76f26af3cfde325d5acf20bc0339866f7fc783dfa18b485e0064120a6"
+      }
+    ]
+  },
+  {
+    "id": "story-cau-be-chan-cuu",
+    "title": "Cậu bé chăn cừu",
+    "version": "5ba6e24ed960c089",
+    "bytes": 4728612,
+    "resources": [
+      {
+        "id": "/content/cau-be-chan-cuu.2ad9deb7aed024dd.json",
+        "src": "/content/cau-be-chan-cuu.2ad9deb7aed024dd.json",
+        "bytes": 15608,
+        "sha256": "2ad9deb7aed024dd4893b3af74502bdba9124c8343b346f918037d83533b2a48"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.loi-bao-sai.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.loi-bao-sai.reading.b59bf5658cb3970e.v2.mp3",
+        "bytes": 841004,
+        "sha256": "165c330b49ff6b34c39577bf4e300d032576e18a8a544d6232f27398432e75a9"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.nghe-cau-be.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.nghe-cau-be.reading.065e57478b63d0c0.v2.mp3",
+        "bytes": 392588,
+        "sha256": "68d6609e2442d691878079f2c404df42010778272a9d82ebcf596cc80a6ad8a8"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.nghe-lang.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.nghe-lang.reading.00b9c1c2a9711e58.v2.mp3",
+        "bytes": 397484,
+        "sha256": "dbbccd9c933a8addb1c96a8a227ec2bf81542937d190da6558999370da839187"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.thong-nhat.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.thong-nhat.reading.2fc473d26886b695.v2.mp3",
+        "bytes": 655532,
+        "sha256": "f1b5b5dc7a3af2e5f6658a35f4f09774cbf1db97ecc364c0b3e0aa8d580e8474"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.thong-nhat.question.question-1.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.thong-nhat.question.question-1.reading.ed8b598d6bd04198.v2.mp3",
+        "bytes": 132812,
+        "sha256": "5ccb8f525d5a3426be9f5e36cb40cd1a09d36390f91764f998d54d0767204e7b"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.thong-nhat.question.question-1.feedback.option-1",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.thong-nhat.question.question-1.feedback.option-1.f493dfa67cf4035b.v2.mp3",
+        "bytes": 44396,
+        "sha256": "d8d838af664f95dee010b04cafcb76c07039b0dc9e5ea8baf63e9ce92b023a3b"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.thong-nhat.question.question-1.feedback.option-2",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.thong-nhat.question.question-1.feedback.option-2.cb7ef290982845df.v2.mp3",
+        "bytes": 59948,
+        "sha256": "6401f9e1c3bfb7ddca1008831aca1710d132614ee29ecf58aa17420935ac9e5d"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.bao-ro.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.bao-ro.reading.ea15f153d7a8514a.v2.mp3",
+        "bytes": 363212,
+        "sha256": "7ec2fa84bed2edf20e518754b2d0c96239210d15fbd595aadd2b5040db01f5cb"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.goi-giup.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.goi-giup.reading.d6f2b2d99fb31c04.v2.mp3",
+        "bytes": 356588,
+        "sha256": "460c70bd9b73aa5072dfad311ba59568e30836349658010191cbc60b0d72924f"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-thong-tin.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-thong-tin.reading.9faefeac93c7f73d.v2.mp3",
+        "bytes": 531980,
+        "sha256": "c618020d8eca28cd7d5ca3a436ef1dece47f99e508fff0ff0c758c6327eb38d4"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-thong-tin.question.question-1.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-thong-tin.question.question-1.reading.f2a8458cc165198f.v2.mp3",
+        "bytes": 116684,
+        "sha256": "8fb778af51faedb2d56cccfc771410457acdab55196da53f8db955a034aa974c"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-thong-tin.question.question-1.feedback.option-1",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-thong-tin.question.question-1.feedback.option-1.7b8996ad17969d92.v2.mp3",
+        "bytes": 39500,
+        "sha256": "ba6c9309f4e0c2071a8ff882b459ad3b12652cae622b6eb06a842b30abaaf7fa"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-thong-tin.question.question-1.feedback.option-2",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-thong-tin.question.question-1.feedback.option-2.d4f0b663c74c94cb.v2.mp3",
+        "bytes": 38636,
+        "sha256": "e5a7fe3a952d39b0aaba6b4410b0ba9e95d8c7a8c99fdecc5a94cd59af4675ba"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-sua-loi.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-sua-loi.reading.206b9e703b088b46.v2.mp3",
+        "bytes": 557612,
+        "sha256": "0220ef9caa2db894b8d9900f1d33f06018416dbd9dc5cfb50bfee5dc0b3c1870"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-sua-loi.question.question-1.reading",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-sua-loi.question.question-1.reading.22ab3af8b9c4b2c7.v2.mp3",
+        "bytes": 110636,
+        "sha256": "1ce3d5d7384680f2432cacde8d8c343a92382f02aca58eaa1b887c0330c3bd9b"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-sua-loi.question.question-1.feedback.option-1",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-sua-loi.question.question-1.feedback.option-1.1a6e0b7c17df43ef.v2.mp3",
+        "bytes": 34892,
+        "sha256": "bb3ac225c343c9ae9cc0d625a4e913128a1f660de21b0e20fbbef2876d65e06a"
+      },
+      {
+        "id": "cau-be-chan-cuu.scene.ket-sua-loi.question.question-1.feedback.option-2",
+        "src": "/audio/stories/cau-be-chan-cuu/cau-be-chan-cuu.scene.ket-sua-loi.question.question-1.feedback.option-2.2a26173f2475ea71.v2.mp3",
+        "bytes": 39500,
+        "sha256": "89894f52b15cd727ead3ecdb8e610b382fa68070dbd6f7d84ca06f291df487bc"
+      }
+    ]
+  },
+  {
+    "id": "learning",
+    "title": "Bài học và âm thanh",
+    "version": "859e79897f1c633b",
+    "bytes": 3784407,
+    "resources": [
+      {
+        "id": "/content/learning.546164872de4915c.json",
+        "src": "/content/learning.546164872de4915c.json",
+        "bytes": 19991,
+        "sha256": "546164872de4915c78f4fe42828d371a2422b99f645f4f7f2c0397cc161736db"
+      },
+      {
+        "id": "/audio/learning/learning-0058c9c983901e771bb3.425d38a32b5700b6.v1.mp3",
+        "src": "/audio/learning/learning-0058c9c983901e771bb3.425d38a32b5700b6.v1.mp3",
+        "bytes": 9548,
+        "sha256": "0a74e4fefe49d865ca5a0c57281ba310c9f37f500139ba0be6319ad38d740a9e"
+      },
+      {
+        "id": "/audio/learning/learning-0489e6a23faf93c43ecf.cb4cb479b6f10576.v1.mp3",
+        "src": "/audio/learning/learning-0489e6a23faf93c43ecf.cb4cb479b6f10576.v1.mp3",
+        "bytes": 11564,
+        "sha256": "884fae3902b8541d7007038dedb203dd6eaacafdd5a21b67a1ade78b43ff36e8"
+      },
+      {
+        "id": "/audio/learning/learning-06a3a5bad70fac0faf65.625bcf5058151cff.v1.mp3",
+        "src": "/audio/learning/learning-06a3a5bad70fac0faf65.625bcf5058151cff.v1.mp3",
+        "bytes": 53036,
+        "sha256": "877cb62b006455f9e60086310ec0aab026829dfd6bbc1b2f9f404796a286776c"
+      },
+      {
+        "id": "/audio/learning/learning-09304512d60a30e2fdc6.0a9a384c53dfcdef.v1.mp3",
+        "src": "/audio/learning/learning-09304512d60a30e2fdc6.0a9a384c53dfcdef.v1.mp3",
+        "bytes": 35468,
+        "sha256": "5c09ad06944c3dbb27aa7841f649d556b9b99b7dda2574cf5bb034404bbedb55"
+      },
+      {
+        "id": "/audio/learning/learning-1626e75f1699c355a69a.e218f7ad4b7854f7.v1.mp3",
+        "src": "/audio/learning/learning-1626e75f1699c355a69a.e218f7ad4b7854f7.v1.mp3",
+        "bytes": 37772,
+        "sha256": "0b3b04d38470098770cd1f39cf99dbac8158c53eaf8d6ef149842e02b955708e"
+      },
+      {
+        "id": "/audio/learning/learning-1783f3aec78762d32950.5ad7856d09b57a4e.v1.mp3",
+        "src": "/audio/learning/learning-1783f3aec78762d32950.5ad7856d09b57a4e.v1.mp3",
+        "bytes": 9548,
+        "sha256": "c6d4e7a3c832d5b7cc153757b089297b4c3a285172f2a4f7f6dbb59fbe5f669c"
+      },
+      {
+        "id": "/audio/learning/learning-1a2fd36062cab591a066.b3e97f471c60c194.v1.mp3",
+        "src": "/audio/learning/learning-1a2fd36062cab591a066.b3e97f471c60c194.v1.mp3",
+        "bytes": 39500,
+        "sha256": "1085937f16a8a18efc606d93286f6c91b6794af23dc02bed8d1daf2302cde660"
+      },
+      {
+        "id": "/audio/learning/learning-1a3bb11da80bad4c7595.2f7775177797e1be.v1.mp3",
+        "src": "/audio/learning/learning-1a3bb11da80bad4c7595.2f7775177797e1be.v1.mp3",
+        "bytes": 36620,
+        "sha256": "950032fb3a64c55dbfc82e8d27def4eb111b3a7383538da9031c7bf9f8442412"
+      },
+      {
+        "id": "/audio/learning/learning-1a4bda2249fcef68ad0e.fe4de1f61014ccd1.v1.mp3",
+        "src": "/audio/learning/learning-1a4bda2249fcef68ad0e.fe4de1f61014ccd1.v1.mp3",
+        "bytes": 58796,
+        "sha256": "b15186ccf64a07c519b6c1edc98b344e57d8f24a16ce86e741176bc08c3f4c8e"
+      },
+      {
+        "id": "/audio/learning/learning-1d05bfbe09707b43e497.00a6453c34906826.v1.mp3",
+        "src": "/audio/learning/learning-1d05bfbe09707b43e497.00a6453c34906826.v1.mp3",
+        "bytes": 18188,
+        "sha256": "8ae168da1fa6a1ba92ede5b3b4749b97475b803d341760d37157713da84bca56"
+      },
+      {
+        "id": "/audio/learning/learning-21252d9d3710c26eead2.969adb7d3996fc02.v1.mp3",
+        "src": "/audio/learning/learning-21252d9d3710c26eead2.969adb7d3996fc02.v1.mp3",
+        "bytes": 25964,
+        "sha256": "33f23cc23da531d5e9a9a87b9270c5d9a85124b8d1931a1111154e536c396cce"
+      },
+      {
+        "id": "/audio/learning/learning-21f0e7938e617014fb4b.ffa3a2e79b2b8d99.v1.mp3",
+        "src": "/audio/learning/learning-21f0e7938e617014fb4b.ffa3a2e79b2b8d99.v1.mp3",
+        "bytes": 21068,
+        "sha256": "daadc6d03118f62ed0e91a6925780acf5d6633d689994194f0e6d614461c7f7a"
+      },
+      {
+        "id": "/audio/learning/learning-247cbfd51bf4c8d61293.6386870399a3202b.v1.mp3",
+        "src": "/audio/learning/learning-247cbfd51bf4c8d61293.6386870399a3202b.v1.mp3",
+        "bytes": 44108,
+        "sha256": "4c40b8904b495a34fd3641b24b77a9551259a5278654da2c9574d55bbcb6c24e"
+      },
+      {
+        "id": "/audio/learning/learning-270563f23ed96831e09e.7722aea4e875c917.v1.mp3",
+        "src": "/audio/learning/learning-270563f23ed96831e09e.7722aea4e875c917.v1.mp3",
+        "bytes": 61676,
+        "sha256": "d9f82a3200c866dda7cc69de701ee4e22acd245f0753d84900b2bd3f4e2a2c96"
+      },
+      {
+        "id": "/audio/learning/learning-27fdb1102d20849138b4.a646bb43e31e51ae.v1.mp3",
+        "src": "/audio/learning/learning-27fdb1102d20849138b4.a646bb43e31e51ae.v1.mp3",
+        "bytes": 53900,
+        "sha256": "58bc97ba1f0001c96749a714c1f1e8a049ed9ef2588927ce346e4d5c0401ab69"
+      },
+      {
+        "id": "/audio/learning/learning-289e2b598ae35dc1aeab.d951d24f2636d14b.v1.mp3",
+        "src": "/audio/learning/learning-289e2b598ae35dc1aeab.d951d24f2636d14b.v1.mp3",
+        "bytes": 32588,
+        "sha256": "989739da3e7f692faaa5aed4dc978aa92eea162bc7fefcc9685ad86b46554111"
+      },
+      {
+        "id": "/audio/learning/learning-2c4ccea1997a525f1442.678929419846be19.v1.mp3",
+        "src": "/audio/learning/learning-2c4ccea1997a525f1442.678929419846be19.v1.mp3",
+        "bytes": 55916,
+        "sha256": "c32e36f8a78ec2b22a05de1027964601dc345c648881c8aa02aede6ce2282b06"
+      },
+      {
+        "id": "/audio/learning/learning-2dedf18cf98bb277c0ac.a2ad5d0f5d0a7a7d.v1.mp3",
+        "src": "/audio/learning/learning-2dedf18cf98bb277c0ac.a2ad5d0f5d0a7a7d.v1.mp3",
+        "bytes": 15308,
+        "sha256": "b9e7a8ee1c6064331ac044e3e7d38e4d8a1042694efe5d0e2475b32add1c18f7"
+      },
+      {
+        "id": "/audio/learning/learning-3cb6a7b90c5ca8c68911.a6d2b82845c60f6a.v1.mp3",
+        "src": "/audio/learning/learning-3cb6a7b90c5ca8c68911.a6d2b82845c60f6a.v1.mp3",
+        "bytes": 20204,
+        "sha256": "a8609887f28549844c5cf4131a463e28291cecc22a8a6504d15723d4425678a3"
+      },
+      {
+        "id": "/audio/learning/learning-3e6cf2789f6f763dc946.9b1a57869de34d9d.v1.mp3",
+        "src": "/audio/learning/learning-3e6cf2789f6f763dc946.9b1a57869de34d9d.v1.mp3",
+        "bytes": 16172,
+        "sha256": "0a9705b6f4b499da641f2a1eb9997c107e94a0e7908a1fe524a0d85afc44e834"
+      },
+      {
+        "id": "/audio/learning/learning-3e772a4d94738d9f305d.14367e5a7e0e9f1b.v1.mp3",
+        "src": "/audio/learning/learning-3e772a4d94738d9f305d.14367e5a7e0e9f1b.v1.mp3",
+        "bytes": 8684,
+        "sha256": "7d00d7e2f62aa8e337dfa35d867d3dbf4ad6fdbc1342a3bee536fd1e299419e6"
+      },
+      {
+        "id": "/audio/learning/learning-40248ebc38c636f358fb.1861a597b99834f6.v1.mp3",
+        "src": "/audio/learning/learning-40248ebc38c636f358fb.1861a597b99834f6.v1.mp3",
+        "bytes": 35468,
+        "sha256": "8896005a7dae3474d5c98cefeb6d88f6741783524cf9beefdc3d9ecddf62466f"
+      },
+      {
+        "id": "/audio/learning/learning-41647c7dc3ee265242f3.ba6ea101250981a1.v1.mp3",
+        "src": "/audio/learning/learning-41647c7dc3ee265242f3.ba6ea101250981a1.v1.mp3",
+        "bytes": 59660,
+        "sha256": "873269406321849ef026ea30d081e80ead091071b6927ac5592e045907984026"
+      },
+      {
+        "id": "/audio/learning/learning-4179e75930332520b0c4.9f49844f305e287a.v1.mp3",
+        "src": "/audio/learning/learning-4179e75930332520b0c4.9f49844f305e287a.v1.mp3",
+        "bytes": 91628,
+        "sha256": "174057ba30b635043802a7a1b631bc9ad729015425275140a26e4996df71957d"
+      },
+      {
+        "id": "/audio/learning/learning-41f079804ba0fecab3b7.5adce86e2a1b3f95.v1.mp3",
+        "src": "/audio/learning/learning-41f079804ba0fecab3b7.5adce86e2a1b3f95.v1.mp3",
+        "bytes": 32588,
+        "sha256": "f3515dfab3551c2c385abd6fa18afc931c5a029a6c419c472fa451b9b3d8b76a"
+      },
+      {
+        "id": "/audio/learning/learning-43f0f2644e727e6a10e9.989dc40eec480b64.v1.mp3",
+        "src": "/audio/learning/learning-43f0f2644e727e6a10e9.989dc40eec480b64.v1.mp3",
+        "bytes": 16460,
+        "sha256": "36099b927fd0d6d0f29e04b46aa0a8ffcd2a26975fbdbde68f07ab95bd2e5dd8"
+      },
+      {
+        "id": "/audio/learning/learning-4481e8adf41d048b3abc.cc4c9b167533934b.v1.mp3",
+        "src": "/audio/learning/learning-4481e8adf41d048b3abc.cc4c9b167533934b.v1.mp3",
+        "bytes": 25964,
+        "sha256": "c56072daffe7e42b979598ca7b578a2470e678ec4b83cc057c5e07fab72a9776"
+      },
+      {
+        "id": "/audio/learning/learning-4589284d93eb0d8feabe.6e6660779286e5cb.v1.mp3",
+        "src": "/audio/learning/learning-4589284d93eb0d8feabe.6e6660779286e5cb.v1.mp3",
+        "bytes": 28844,
+        "sha256": "701c7e928f72036fb55c9da7d17d0332d773869445fdbde6a7465dd10b5b2127"
+      },
+      {
+        "id": "/audio/learning/learning-4ac73d06a67730d06d87.1321fa6990b58335.v1.mp3",
+        "src": "/audio/learning/learning-4ac73d06a67730d06d87.1321fa6990b58335.v1.mp3",
+        "bytes": 72044,
+        "sha256": "509c946a2af30f48e80c197a5bfeac7de24b2c0a0ce9decd1639c15402bdaa1b"
+      },
+      {
+        "id": "/audio/learning/learning-5163b28c8ed8452c696a.584774698bfb44bb.v1.mp3",
+        "src": "/audio/learning/learning-5163b28c8ed8452c696a.584774698bfb44bb.v1.mp3",
+        "bytes": 52172,
+        "sha256": "b4f42b94bd960f04105b43b2d44b1eb8eb1bcf943dca9fc9f1a9ff0d8d0e731f"
+      },
+      {
+        "id": "/audio/learning/learning-52f0b87536abece9ef4d.76e73c1a0a086838.v1.mp3",
+        "src": "/audio/learning/learning-52f0b87536abece9ef4d.76e73c1a0a086838.v1.mp3",
+        "bytes": 31724,
+        "sha256": "c14ccecba7910a34836e0c1daaa8ad1bca26fc85a4b0ffa29d45c59ea0d57581"
+      },
+      {
+        "id": "/audio/learning/learning-55b6e324b804916fcc30.0a536b7656410580.v1.mp3",
+        "src": "/audio/learning/learning-55b6e324b804916fcc30.0a536b7656410580.v1.mp3",
+        "bytes": 10412,
+        "sha256": "97c7f0950b9952c0e3a059c87a3d34a4adbc1538f5b56420fa8caa48d8a3c062"
+      },
+      {
+        "id": "/audio/learning/learning-56b65151ede567767c1d.d6cdad4feba33621.v1.mp3",
+        "src": "/audio/learning/learning-56b65151ede567767c1d.d6cdad4feba33621.v1.mp3",
+        "bytes": 22220,
+        "sha256": "755c57caad74e8baf79680cf123b683340d94dbca52abcad7f5d60258bb4926f"
+      },
+      {
+        "id": "/audio/learning/learning-59e814944b0e270b0962.c93b6395a3c16b12.v1.mp3",
+        "src": "/audio/learning/learning-59e814944b0e270b0962.c93b6395a3c16b12.v1.mp3",
+        "bytes": 21068,
+        "sha256": "6f2a79412f50dee30aea47f1781bcc29752d9adf0871aa43f05ab7c60226393d"
+      },
+      {
+        "id": "/audio/learning/learning-5b1e4ee04d16efb68a68.8e61662488be90d4.v1.mp3",
+        "src": "/audio/learning/learning-5b1e4ee04d16efb68a68.8e61662488be90d4.v1.mp3",
+        "bytes": 34604,
+        "sha256": "916f8c539b770c1d3abcafd8defea561ab8f5f52c857c4f598470477338d8ffc"
+      },
+      {
+        "id": "/audio/learning/learning-5b3c9ba441e5afddc3ff.0f79c63026360a9d.v1.mp3",
+        "src": "/audio/learning/learning-5b3c9ba441e5afddc3ff.0f79c63026360a9d.v1.mp3",
+        "bytes": 11564,
+        "sha256": "c28fc22a13a407b024ca00ba6a446042852d454c3bfb5b9242781b55a72020a4"
+      },
+      {
+        "id": "/audio/learning/learning-5c5fe012e5e3f80c73e5.c5f4ab053203eba4.v1.mp3",
+        "src": "/audio/learning/learning-5c5fe012e5e3f80c73e5.c5f4ab053203eba4.v1.mp3",
+        "bytes": 10700,
+        "sha256": "d5b2d8d4cfec6034d449d6986638bbe7e2031b8524fb926040e3baf8ec1639c3"
+      },
+      {
+        "id": "/audio/learning/learning-5e351c2966a5a4512173.31e5606e1b7dd074.v1.mp3",
+        "src": "/audio/learning/learning-5e351c2966a5a4512173.31e5606e1b7dd074.v1.mp3",
+        "bytes": 82988,
+        "sha256": "76818c6cb2744c2bc7b263234f89db88a6735f6a13086925fcbb9853c34c66da"
+      },
+      {
+        "id": "/audio/learning/learning-6c259fe479346c759b7b.4d9a9d47d9348308.v1.mp3",
+        "src": "/audio/learning/learning-6c259fe479346c759b7b.4d9a9d47d9348308.v1.mp3",
+        "bytes": 64556,
+        "sha256": "23df5a9d5fc2fee54338f1a4a62e71c4801936a8ef8841d72b610e552b9ecd40"
+      },
+      {
+        "id": "/audio/learning/learning-6d49a3193b5fec12546d.f8f6f31a7762f0d0.v1.mp3",
+        "src": "/audio/learning/learning-6d49a3193b5fec12546d.f8f6f31a7762f0d0.v1.mp3",
+        "bytes": 38348,
+        "sha256": "b335a2cecb44a1f3cd89b4eef451a478d8fbb6ea0c053262483b7bc5481c0071"
+      },
+      {
+        "id": "/audio/learning/learning-6f709ee0830f10ee4396.1c8d4ac2287edc72.v1.mp3",
+        "src": "/audio/learning/learning-6f709ee0830f10ee4396.1c8d4ac2287edc72.v1.mp3",
+        "bytes": 26828,
+        "sha256": "0129fd7a0ed0319c41fc4b64a7a3ae8906e1585f9c351177113f1f0bd96b2107"
+      },
+      {
+        "id": "/audio/learning/learning-7250e569ea3bed9ae7af.ba8daa4441de5350.v1.mp3",
+        "src": "/audio/learning/learning-7250e569ea3bed9ae7af.ba8daa4441de5350.v1.mp3",
+        "bytes": 50156,
+        "sha256": "88db7a385072f9b75962d9e28c826d73f9a640a855df2ab3f8fa26915ed52218"
+      },
+      {
+        "id": "/audio/learning/learning-7298692b725044972e80.aa829497bc8e550b.v1.mp3",
+        "src": "/audio/learning/learning-7298692b725044972e80.aa829497bc8e550b.v1.mp3",
+        "bytes": 26828,
+        "sha256": "a6a8837d329b9b1bf88f4a6fde2568364f07662252509ffed45a0807064af66f"
+      },
+      {
+        "id": "/audio/learning/learning-733a19a7c999c419ac33.cb4b73a8fd8f33c1.v1.mp3",
+        "src": "/audio/learning/learning-733a19a7c999c419ac33.cb4b73a8fd8f33c1.v1.mp3",
+        "bytes": 40652,
+        "sha256": "ba45287171ff6245ccbe4bf5dfee238bac51dc8efead76918a3f19ee103be02f"
+      },
+      {
+        "id": "/audio/learning/learning-74f65ffcab8a1a7d903d.372f26dfc9b814e0.v1.mp3",
+        "src": "/audio/learning/learning-74f65ffcab8a1a7d903d.372f26dfc9b814e0.v1.mp3",
+        "bytes": 11564,
+        "sha256": "8c001439e760fa303695d7dd95a6060229bec029043a1d998765cc200ab7cdd6"
+      },
+      {
+        "id": "/audio/learning/learning-786a3336f8b57b84079e.32b3ba55849424cc.v1.mp3",
+        "src": "/audio/learning/learning-786a3336f8b57b84079e.32b3ba55849424cc.v1.mp3",
+        "bytes": 54764,
+        "sha256": "241b7b6397ade0e6db38e422c3bd2ed0f75097d5358683dd4fd67d5d3e3d28c2"
+      },
+      {
+        "id": "/audio/learning/learning-79ef6b44b5527a5a286c.0c09482ed71686c2.v1.mp3",
+        "src": "/audio/learning/learning-79ef6b44b5527a5a286c.0c09482ed71686c2.v1.mp3",
+        "bytes": 15308,
+        "sha256": "cc64fd2de556628d2fd96f7b99d2bff1d0e0a0e06c33d13ac03e5de2756cc85f"
+      },
+      {
+        "id": "/audio/learning/learning-7ce400559b09d3c14ce5.3d347dd567d4cdf2.v1.mp3",
+        "src": "/audio/learning/learning-7ce400559b09d3c14ce5.3d347dd567d4cdf2.v1.mp3",
+        "bytes": 50156,
+        "sha256": "d3a8021204cfaadd0aec17daa51e35c54c6ead5501ddfac336bf0179b46becc8"
+      },
+      {
+        "id": "/audio/learning/learning-7cef78eb7224c76715b9.110eba66ba36d51c.v1.mp3",
+        "src": "/audio/learning/learning-7cef78eb7224c76715b9.110eba66ba36d51c.v1.mp3",
+        "bytes": 75212,
+        "sha256": "28e80efc8464469c695460420aa204f171a3cacf4425a7138b6164fbade1613c"
+      },
+      {
+        "id": "/audio/learning/learning-7e8a6705431eefbd53ff.f0be693296a23631.v1.mp3",
+        "src": "/audio/learning/learning-7e8a6705431eefbd53ff.f0be693296a23631.v1.mp3",
+        "bytes": 38348,
+        "sha256": "bbf78dd596be43bd6f4cc656d8859b6b9f3c241125454224ce2b6f3257c977cf"
+      },
+      {
+        "id": "/audio/learning/learning-8145ce7ffc79ddfeeeb9.b1cd4b9c29fc244d.v1.mp3",
+        "src": "/audio/learning/learning-8145ce7ffc79ddfeeeb9.b1cd4b9c29fc244d.v1.mp3",
+        "bytes": 22220,
+        "sha256": "c3d50340f6f4635bf3fbbcd448e4f8fad0e3d0498404d06d9a8e7b4211c887fe"
+      },
+      {
+        "id": "/audio/learning/learning-81a1daaab1491e952c6b.f15b5a5e783a1956.v1.mp3",
+        "src": "/audio/learning/learning-81a1daaab1491e952c6b.f15b5a5e783a1956.v1.mp3",
+        "bytes": 10700,
+        "sha256": "e9772ddd19c053f0c29c024b56a6aea65ada5b6f62f0174c997195e681b8bfec"
+      },
+      {
+        "id": "/audio/learning/learning-88152a5e632f3c157163.c59fc5b6f7389a9b.v1.mp3",
+        "src": "/audio/learning/learning-88152a5e632f3c157163.c59fc5b6f7389a9b.v1.mp3",
+        "bytes": 13580,
+        "sha256": "c6e1609c6bc6342a125f7681f02dddf5ed65385483786f7fe345960444044e5c"
+      },
+      {
+        "id": "/audio/learning/learning-8926f809d29b07826914.80b3924d808d034d.v1.mp3",
+        "src": "/audio/learning/learning-8926f809d29b07826914.80b3924d808d034d.v1.mp3",
+        "bytes": 18188,
+        "sha256": "1ad0daa729c1311d71b5dfa8d4a1e95db0c55597e362d4183438f541a0cc411c"
+      },
+      {
+        "id": "/audio/learning/learning-906ec22a655b1ac71fdf.1a593ec8cb95aa96.v1.mp3",
+        "src": "/audio/learning/learning-906ec22a655b1ac71fdf.1a593ec8cb95aa96.v1.mp3",
+        "bytes": 12428,
+        "sha256": "09002bbef7ad1b0e4cd3dd5417781702b0b6977e6e1c94b9df80c712bae23121"
+      },
+      {
+        "id": "/audio/learning/learning-9143e97e43b2e2e93dc6.75ef25dc4b389096.v1.mp3",
+        "src": "/audio/learning/learning-9143e97e43b2e2e93dc6.75ef25dc4b389096.v1.mp3",
+        "bytes": 30572,
+        "sha256": "96cc933edf8c1db87bb7577de09793adf59ecb1b529cb3d37852969d125c3557"
+      },
+      {
+        "id": "/audio/learning/learning-93e9682f7189a94267a9.5717d816b4a4aef9.v1.mp3",
+        "src": "/audio/learning/learning-93e9682f7189a94267a9.5717d816b4a4aef9.v1.mp3",
+        "bytes": 29708,
+        "sha256": "d5ce1e5e2ae79880d9af329e380b5c0136964407750f923eed48d47896f98e99"
+      },
+      {
+        "id": "/audio/learning/learning-9776b3cf41cde114237c.9072adf075605fc8.v1.mp3",
+        "src": "/audio/learning/learning-9776b3cf41cde114237c.9072adf075605fc8.v1.mp3",
+        "bytes": 14444,
+        "sha256": "e149742c363d362ab07fddbf234e35631ba358d927847faea93b72b1e1c7c8ad"
+      },
+      {
+        "id": "/audio/learning/learning-9a97488f20ae7724eb32.980709145052aa13.v1.mp3",
+        "src": "/audio/learning/learning-9a97488f20ae7724eb32.980709145052aa13.v1.mp3",
+        "bytes": 16460,
+        "sha256": "51d08228e5a82cf518115e1d99ef62e7c0e5ef988e5e57cdba8bc94015fe39ac"
+      },
+      {
+        "id": "/audio/learning/learning-9ce83f2561f009572074.b73214aaa820359a.v1.mp3",
+        "src": "/audio/learning/learning-9ce83f2561f009572074.b73214aaa820359a.v1.mp3",
+        "bytes": 84716,
+        "sha256": "e74125d202c8d76faed2996191dafd3e255a32d2b590cc461b0e9b7a5ff594f9"
+      },
+      {
+        "id": "/audio/learning/learning-a3929fc82e7bd987043c.bb2f2cb703a3d54c.v1.mp3",
+        "src": "/audio/learning/learning-a3929fc82e7bd987043c.bb2f2cb703a3d54c.v1.mp3",
+        "bytes": 33740,
+        "sha256": "5231a92e3eb8bf3974ea3d0370bd477d9a80cb02edc69f5475ad01149f4656cd"
+      },
+      {
+        "id": "/audio/learning/learning-a446f581f80b1689f799.5b16a2e4234e2e23.v1.mp3",
+        "src": "/audio/learning/learning-a446f581f80b1689f799.5b16a2e4234e2e23.v1.mp3",
+        "bytes": 28844,
+        "sha256": "140a04ea8ea8105b7e0d21ed685f1b1877b25f853483589fb91a3c32d7d26c76"
+      },
+      {
+        "id": "/audio/learning/learning-a6d22b4ae2663a310e04.cb1da229acf7e122.v1.mp3",
+        "src": "/audio/learning/learning-a6d22b4ae2663a310e04.cb1da229acf7e122.v1.mp3",
+        "bytes": 32588,
+        "sha256": "3f7270fb464b2511b077145d6bdde72f3bebb9d1e251bc8a7730dbf71e3f0589"
+      },
+      {
+        "id": "/audio/learning/learning-aa54e6d337a94f08c208.af11323884b2e212.v1.mp3",
+        "src": "/audio/learning/learning-aa54e6d337a94f08c208.af11323884b2e212.v1.mp3",
+        "bytes": 32588,
+        "sha256": "7c30fdc17c8a8c459aeb683d0f330df5e3d6e356cc1739661a406ce79bd6b9ec"
+      },
+      {
+        "id": "/audio/learning/learning-ad1fb1d1e78a0ba86467.fd8621f872377ce1.v1.mp3",
+        "src": "/audio/learning/learning-ad1fb1d1e78a0ba86467.fd8621f872377ce1.v1.mp3",
+        "bytes": 7820,
+        "sha256": "1acfc9227807ef9f74d7b53abf4c132053ea4ef657515430e2e169025beef6c2"
+      },
+      {
+        "id": "/audio/learning/learning-b00c66b1acbfecc99f15.b35a8444637dd400.v1.mp3",
+        "src": "/audio/learning/learning-b00c66b1acbfecc99f15.b35a8444637dd400.v1.mp3",
+        "bytes": 37484,
+        "sha256": "f244585e5b1886f1696a4db89df0bae04938ac2ac766bd982eda02d1223c7b1a"
+      },
+      {
+        "id": "/audio/learning/learning-b1da9ffbd5b3a522a1f0.8676a076b6eafde9.v1.mp3",
+        "src": "/audio/learning/learning-b1da9ffbd5b3a522a1f0.8676a076b6eafde9.v1.mp3",
+        "bytes": 56780,
+        "sha256": "1bb74839d09b371a232f8fc9d9e44d30a7b92970c2c48f14e4030db9c652eb53"
+      },
+      {
+        "id": "/audio/learning/learning-b1f19a82d031bca85fa9.5eb79f67877e8623.v1.mp3",
+        "src": "/audio/learning/learning-b1f19a82d031bca85fa9.5eb79f67877e8623.v1.mp3",
+        "bytes": 16460,
+        "sha256": "af268857f2e5688a1e4f016a57992f11ddaadb500ed555d6dd92c798261e8f1d"
+      },
+      {
+        "id": "/audio/learning/learning-ba290bfa61312e5272ec.faa9cac178695fde.v1.mp3",
+        "src": "/audio/learning/learning-ba290bfa61312e5272ec.faa9cac178695fde.v1.mp3",
+        "bytes": 59948,
+        "sha256": "327700d19301ac77ebeb58027217d136cc26457457a591455f867f311fc747dc"
+      },
+      {
+        "id": "/audio/learning/learning-bbfe4c964d4ab7444443.385c46b9b9d152a6.v1.mp3",
+        "src": "/audio/learning/learning-bbfe4c964d4ab7444443.385c46b9b9d152a6.v1.mp3",
+        "bytes": 39212,
+        "sha256": "66c695e231be66e81236414ad119a33d37cf0b9c0c9263de54a8bbf717113b91"
+      },
+      {
+        "id": "/audio/learning/learning-be663953831b3e269fcf.3715f2c7241c5c26.v1.mp3",
+        "src": "/audio/learning/learning-be663953831b3e269fcf.3715f2c7241c5c26.v1.mp3",
+        "bytes": 10700,
+        "sha256": "d925bada1d22248d300b5347bdb2df434cbc11c5c61426f4f92a461a0568344e"
+      },
+      {
+        "id": "/audio/learning/learning-c009dd0512362578d0b1.d5885c753af78eb9.v1.mp3",
+        "src": "/audio/learning/learning-c009dd0512362578d0b1.d5885c753af78eb9.v1.mp3",
+        "bytes": 12428,
+        "sha256": "4db5856555a0d862eca721d780cf0c884914d5a1f9a6aea17219257c3ba88589"
+      },
+      {
+        "id": "/audio/learning/learning-c2ad3999a762ee3a8a3b.21bc148caeacc7e6.v1.mp3",
+        "src": "/audio/learning/learning-c2ad3999a762ee3a8a3b.21bc148caeacc7e6.v1.mp3",
+        "bytes": 29708,
+        "sha256": "4e02f4bd2c0dabadfada661bb383d1409fd29705af6651fa54adc753e0742086"
+      },
+      {
+        "id": "/audio/learning/learning-c4cb455c76d34eb1f687.028038232131057b.v1.mp3",
+        "src": "/audio/learning/learning-c4cb455c76d34eb1f687.028038232131057b.v1.mp3",
+        "bytes": 52172,
+        "sha256": "b223c70d7c98eb51a4978b0bec679bbb3e6fe5e840e37b3999f23cdc056cac1e"
+      },
+      {
+        "id": "/audio/learning/learning-c509b27d5efe45befee2.505e1aee11e6c9ae.v1.mp3",
+        "src": "/audio/learning/learning-c509b27d5efe45befee2.505e1aee11e6c9ae.v1.mp3",
+        "bytes": 13580,
+        "sha256": "6d6a347755518a4b86cdfd61298212352cbb2991ddf92e53cec5f227b2432ff5"
+      },
+      {
+        "id": "/audio/learning/learning-c5804d7a2ba71f5f9d8e.76a7e764145bb36d.v1.mp3",
+        "src": "/audio/learning/learning-c5804d7a2ba71f5f9d8e.76a7e764145bb36d.v1.mp3",
+        "bytes": 45260,
+        "sha256": "ccc0aa71914eea2b9cd6ccd9b373d86423766e96ebca24b461b82e61f17b3a35"
+      },
+      {
+        "id": "/audio/learning/learning-c6b61cc5fbdbf588e3ca.bcaaae0a5c3ff303.v1.mp3",
+        "src": "/audio/learning/learning-c6b61cc5fbdbf588e3ca.bcaaae0a5c3ff303.v1.mp3",
+        "bytes": 28844,
+        "sha256": "ca88916541fbd873d1ce18260d1543369ae33f5b9eac91938839ef047312b459"
+      },
+      {
+        "id": "/audio/learning/learning-c85cc380b1b8ac03adce.930f187951c1c512.v1.mp3",
+        "src": "/audio/learning/learning-c85cc380b1b8ac03adce.930f187951c1c512.v1.mp3",
+        "bytes": 34604,
+        "sha256": "506dbf391cf14266d26d35c9980be7801860909c5cdb1f028f4c88ee20bf3fb6"
+      },
+      {
+        "id": "/audio/learning/learning-c9b943d21e2cd95caf79.6e994707ee1f9c56.v1.mp3",
+        "src": "/audio/learning/learning-c9b943d21e2cd95caf79.6e994707ee1f9c56.v1.mp3",
+        "bytes": 91628,
+        "sha256": "aa1045ff887f7b05e04824fd6ada8dc9a4f0351c0aa0c26772269724a780e837"
+      },
+      {
+        "id": "/audio/learning/learning-c9e4a5ac5a1eff2c4eb3.29d0549aec900dcc.v1.mp3",
+        "src": "/audio/learning/learning-c9e4a5ac5a1eff2c4eb3.29d0549aec900dcc.v1.mp3",
+        "bytes": 14444,
+        "sha256": "e14e0a0d98438e9a06f307ca818dfc300f34028f5a4b3b03f9436dd270fd40fe"
+      },
+      {
+        "id": "/audio/learning/learning-cb9a15144e45e8a33edd.178037a501cb2bae.v1.mp3",
+        "src": "/audio/learning/learning-cb9a15144e45e8a33edd.178037a501cb2bae.v1.mp3",
+        "bytes": 55052,
+        "sha256": "db36ab0e43c8b1ee76818483c95c5185be0a007f87ba083c81f17b9cc5bb1bdd"
+      },
+      {
+        "id": "/audio/learning/learning-d55ed5b803b59be55f0f.6cb34e414d26daf8.v1.mp3",
+        "src": "/audio/learning/learning-d55ed5b803b59be55f0f.6cb34e414d26daf8.v1.mp3",
+        "bytes": 57932,
+        "sha256": "b633b3455c8edb88a64ff35c997f8ef5e894393f8b9c93e8855175185643c1b9"
+      },
+      {
+        "id": "/audio/learning/learning-d8438403b9a108f1a423.0e0eca090c0ed779.v1.mp3",
+        "src": "/audio/learning/learning-d8438403b9a108f1a423.0e0eca090c0ed779.v1.mp3",
+        "bytes": 28844,
+        "sha256": "ea0f81529a95f6c90329285f75e40ea4ee2c71ad9f07fe5a5775546685ee8f94"
+      },
+      {
+        "id": "/audio/learning/learning-d8a74b64676286b64739.0f287c403ff1895c.v1.mp3",
+        "src": "/audio/learning/learning-d8a74b64676286b64739.0f287c403ff1895c.v1.mp3",
+        "bytes": 92492,
+        "sha256": "4bcb4cc5c3c44abbd61fd599623b4e59e3b0b878cede6fcc35948e7c246aadb6"
+      },
+      {
+        "id": "/audio/learning/learning-da9544c3784887046b85.87014fe64d54b5b8.v1.mp3",
+        "src": "/audio/learning/learning-da9544c3784887046b85.87014fe64d54b5b8.v1.mp3",
+        "bytes": 65420,
+        "sha256": "cb470c949fdac08b2e0fa4198c99bfeed9c699f322a62e634ef74d00770fd987"
+      },
+      {
+        "id": "/audio/learning/learning-dd151d852635bf104ce6.ecb7153b5a66a8c1.v1.mp3",
+        "src": "/audio/learning/learning-dd151d852635bf104ce6.ecb7153b5a66a8c1.v1.mp3",
+        "bytes": 17324,
+        "sha256": "dcdca4325733d2794a740199a8198f7d7491b991ebfc1ee2834d1204228c04a2"
+      },
+      {
+        "id": "/audio/learning/learning-e1804fb01a47cc4a3f29.992e692e68b376bd.v1.mp3",
+        "src": "/audio/learning/learning-e1804fb01a47cc4a3f29.992e692e68b376bd.v1.mp3",
+        "bytes": 18188,
+        "sha256": "06cfe96ad30802b3dd36c5395be8ec8702b338867da1c31e042a0c6132f87aea"
+      },
+      {
+        "id": "/audio/learning/learning-e25427d0c2bf3ab86e35.f703a8869638ea7a.v1.mp3",
+        "src": "/audio/learning/learning-e25427d0c2bf3ab86e35.f703a8869638ea7a.v1.mp3",
+        "bytes": 8684,
+        "sha256": "cde7d6a5ea026c1224a1c92628dc204ce758081502c331980f630a5904f369c9"
+      },
+      {
+        "id": "/audio/learning/learning-e3a3abdbf901b5696ed6.39be7e9f4adbccb8.v1.mp3",
+        "src": "/audio/learning/learning-e3a3abdbf901b5696ed6.39be7e9f4adbccb8.v1.mp3",
+        "bytes": 35468,
+        "sha256": "3cb6101c6013681e83b89c2844611e0c5c5ec39df5292abd335bee98df24aaa7"
+      },
+      {
+        "id": "/audio/learning/learning-e4ee940794e49bb68810.19de54cba2f33047.v1.mp3",
+        "src": "/audio/learning/learning-e4ee940794e49bb68810.19de54cba2f33047.v1.mp3",
+        "bytes": 40364,
+        "sha256": "5112d72aa83b628e59a90a83e903f7fa10d00bf5483dd119ec212eea9cceebc9"
+      },
+      {
+        "id": "/audio/learning/learning-e78651059b50210fa961.2da4199647becc79.v1.mp3",
+        "src": "/audio/learning/learning-e78651059b50210fa961.2da4199647becc79.v1.mp3",
+        "bytes": 85580,
+        "sha256": "d0175cf786142c712bc9f9fce75c5a8fffaa98829d20a6cb20398cb28bef52e5"
+      },
+      {
+        "id": "/audio/learning/learning-e93cb6ded27614a12aec.91aaddd28a8895a0.v1.mp3",
+        "src": "/audio/learning/learning-e93cb6ded27614a12aec.91aaddd28a8895a0.v1.mp3",
+        "bytes": 43244,
+        "sha256": "bc1131c2ae16e3f88570a900051a06f51af5d3ddef931a689611fc1c6221288b"
+      },
+      {
+        "id": "/audio/learning/learning-ebde75921497b93da269.51a5f93f73b68424.v1.mp3",
+        "src": "/audio/learning/learning-ebde75921497b93da269.51a5f93f73b68424.v1.mp3",
+        "bytes": 16460,
+        "sha256": "5caf5961685433611a61fd470b9f30097e7b547b51650a6e41745e4d690c4a35"
+      },
+      {
+        "id": "/audio/learning/learning-ee86c24c8a8adf6c1c37.a358ecca9fca573d.v1.mp3",
+        "src": "/audio/learning/learning-ee86c24c8a8adf6c1c37.a358ecca9fca573d.v1.mp3",
+        "bytes": 30860,
+        "sha256": "d81b39f5c2ae996dad83f1318d611c9717615094e0c8527b5bc06085e6cca49f"
+      },
+      {
+        "id": "/audio/learning/learning-eeb8ed6883f7c3ab5e00.02ac326ac9a85b8b.v1.mp3",
+        "src": "/audio/learning/learning-eeb8ed6883f7c3ab5e00.02ac326ac9a85b8b.v1.mp3",
+        "bytes": 53900,
+        "sha256": "f241d1ee81bfc3e83cac9a10b63557074da54a2e057f73266afa232a465b168e"
+      },
+      {
+        "id": "/audio/learning/learning-efbb836b852dfc320f10.7850f2a06448eec0.v1.mp3",
+        "src": "/audio/learning/learning-efbb836b852dfc320f10.7850f2a06448eec0.v1.mp3",
+        "bytes": 58796,
+        "sha256": "9e7498b6814394f58dc00b169c660508fd6a40c1766a05437f3a21956e11c713"
+      },
+      {
+        "id": "/audio/learning/learning-f0494442bd9fb903b733.139b2a28d0e84256.v1.mp3",
+        "src": "/audio/learning/learning-f0494442bd9fb903b733.139b2a28d0e84256.v1.mp3",
+        "bytes": 66284,
+        "sha256": "de6d19ef9c2f14648b5f9ad3a75ffb10d893e56f6f1cc44b8052a45b4a21c04c"
+      },
+      {
+        "id": "/audio/learning/learning-f48935c028fc6eac7664.a91a1dd09099435d.v1.mp3",
+        "src": "/audio/learning/learning-f48935c028fc6eac7664.a91a1dd09099435d.v1.mp3",
+        "bytes": 31724,
+        "sha256": "e999bc6abe345e88b659c5e2b98496cfac8a348ab02abc8536d45e1b97333254"
+      },
+      {
+        "id": "/audio/learning/learning-f7e3b4665f1aebc30626.0534f805ee1ea15a.v1.mp3",
+        "src": "/audio/learning/learning-f7e3b4665f1aebc30626.0534f805ee1ea15a.v1.mp3",
+        "bytes": 55916,
+        "sha256": "1f62f271d8b5cb97360dc738f2be37a96ba5a37c766900741c51e151491b7411"
+      },
+      {
+        "id": "/audio/learning/learning-f8411668b67ea009b62a.d5cd8825b12101b0.v1.mp3",
+        "src": "/audio/learning/learning-f8411668b67ea009b62a.d5cd8825b12101b0.v1.mp3",
+        "bytes": 52172,
+        "sha256": "bed14859e8a6f1ce9ea3ba2b1eadfe3a878c29b4bea86efe933cd215dc1729b7"
+      },
+      {
+        "id": "/audio/learning/learning-f90b1b7f33706e2f97f3.7128ecac27aad4d5.v1.mp3",
+        "src": "/audio/learning/learning-f90b1b7f33706e2f97f3.7128ecac27aad4d5.v1.mp3",
+        "bytes": 35756,
+        "sha256": "9675e7fb02ff47d304a8306dc8e2e6ab72d876ba9d057420ade22b9a85707c63"
+      },
+      {
+        "id": "/audio/learning/learning-fdeabe88e9dc38552c10.61e7f05e9cb69c2b.v1.mp3",
+        "src": "/audio/learning/learning-fdeabe88e9dc38552c10.61e7f05e9cb69c2b.v1.mp3",
+        "bytes": 29708,
+        "sha256": "fa905733b475c5d752bebb25d3d2127a99c00e76241c5b53aa61a116e66b0a52"
+      },
+      {
+        "id": "/audio/learning/learning-fe2112378c68aaba30a9.733241b6ca113c1b.v1.mp3",
+        "src": "/audio/learning/learning-fe2112378c68aaba30a9.733241b6ca113c1b.v1.mp3",
+        "bytes": 42380,
+        "sha256": "056696abe021ee10dc4e5b2928def9c43264a91fa8846f91416ca09ac14e8af8"
+      },
+      {
+        "id": "/audio/learning/learning-ffe55a45958aba7acd2e.bc787775c4e51748.v1.mp3",
+        "src": "/audio/learning/learning-ffe55a45958aba7acd2e.bc787775c4e51748.v1.mp3",
+        "bytes": 11564,
+        "sha256": "499459d547ea949f6fd23b5cf7baa24dd606bcc19c273dcd277c64c1c688f75e"
+      }
+    ]
+  }
+]

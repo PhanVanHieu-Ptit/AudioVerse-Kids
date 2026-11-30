@@ -1,4 +1,6 @@
 import { fileURLToPath, URL } from 'node:url';
+import { createHash } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
@@ -8,6 +10,9 @@ export default defineConfig({
   plugins: [
     react(),
     VitePWA({
+      strategies: 'injectManifest',
+      srcDir: 'src/pwa',
+      filename: 'sw.js',
       registerType: 'prompt',
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
@@ -37,13 +42,29 @@ export default defineConfig({
           },
         ],
       },
-      workbox: {
-        clientsClaim: true,
-        globPatterns: ['**/*.{js,css,html,svg,png,woff2,mp3,ogg,wav,m4a}'],
+      injectManifest: {
+        manifestTransforms: [
+          async (entries) => ({
+            manifest: await Promise.all(
+              entries.map(async (entry) => ({
+                ...entry,
+                integrity: `sha256-${createHash('sha256')
+                  .update(
+                    await readFile(
+                      new URL(`./dist/${entry.url}`, import.meta.url),
+                    ),
+                  )
+                  .digest('base64')}`,
+              })),
+            ),
+            warnings: [],
+          }),
+        ],
+        globPatterns: [
+          '**/*.{js,css,html,svg,png,woff2,mp3,ogg,wav,m4a,webmanifest}',
+        ],
         // Stories are explicitly saved to IndexedDB per story, not during app install.
-        globIgnores: ['audio/stories/**'],
-        navigateFallback: '/index.html',
-        cleanupOutdatedCaches: true,
+        globIgnores: ['audio/stories/**', 'content/**'],
       },
       devOptions: { enabled: false },
     }),

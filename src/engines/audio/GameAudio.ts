@@ -1,5 +1,6 @@
 import type { GameSound, SoundNote } from '@/types/game';
 import { rhythmBeat } from '@/content/gameSounds';
+import { offlineAudioSource } from '@/lib/storage/audioRepository';
 
 export function sequenceSound(sounds: readonly GameSound[]): GameSound {
   let offset = 0;
@@ -88,11 +89,23 @@ export class GameAudio {
         if (!buffer) {
           const request = new AbortController();
           this.request = request;
-          const response = await fetch(sound.audioSrc, {
-            signal: request.signal,
-          });
-          if (!response.ok) throw new Error('Recording unavailable');
-          buffer = await context.decodeAudioData(await response.arrayBuffer());
+          const asset = await offlineAudioSource.resolve(
+            {
+              id: sound.id,
+              src: sound.audioSrc,
+              title: sound.label,
+              transcript: sound.description,
+            },
+            request.signal,
+          );
+          let data: ArrayBuffer;
+          if (asset instanceof Blob) data = await asset.arrayBuffer();
+          else {
+            const response = await fetch(asset, { signal: request.signal });
+            if (!response.ok) throw new Error('Recording unavailable');
+            data = await response.arrayBuffer();
+          }
+          buffer = await context.decodeAudioData(data);
           if (revision !== this.revision) return;
           this.request = undefined;
           this.buffers.set(sound.audioSrc, buffer);

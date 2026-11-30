@@ -37,8 +37,8 @@ export default function StoryPage() {
               ))}
             </ul>
           </details>
-          <StoryReader key={story.id} story={story} />
-          <StoryDownload key={story.id} storyId={story.id} />
+          <StoryReader key={`reader-${story.id}`} story={story} />
+          <StoryDownload key={`download-${story.id}`} storyId={story.id} />
           <Link className="text-link" to="/stories">
             Về thư viện truyện
           </Link>
