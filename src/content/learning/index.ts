@@ -1,10 +1,18 @@
 import data from './lessons.json';
-import { isPublished, parseLessons } from '@/lib/learning/validateLesson';
-import type { LessonLevel, LessonTopic, ReviewCheck } from '@/types/lesson';
+import type {
+  Lesson,
+  LessonLevel,
+  LessonTopic,
+  ReviewCheck,
+} from '@/types/lesson';
 
 /** Drafts are available only in the explicitly labelled teacher preview. */
-export const lessons = parseLessons(data);
-export const publishedLessons = lessons.filter(isPublished);
+// learning:validate checks schema, review hashes and recordings before build.
+// External/editor input still goes through validateLesson.
+export const lessons = data as Lesson[];
+export const publishedLessons = lessons.filter(
+  (lesson) => lesson.review.status === 'approved',
+);
 export const lessonTopics: { id: LessonTopic; label: string }[] = [
   { id: 'nature', label: 'Động vật và thiên nhiên' },
   { id: 'math', label: 'Toán học cơ bản' },

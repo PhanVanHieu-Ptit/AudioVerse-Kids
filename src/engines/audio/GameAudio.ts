@@ -30,6 +30,14 @@ export function rhythmSound(intervals: readonly number[]): GameSound {
   return { ...rhythmBeat, id: 'rhythm', notes };
 }
 
+export const MAX_DECODED_AUDIO_BYTES = 8 * 1024 * 1024;
+export const MAX_DECODED_AUDIO_ENTRIES = 8;
+
+interface GameAudioOptions {
+  maxDecodedBytes?: number;
+  maxDecodedEntries?: number;
+}
+
 /** Schedules whole cues on the Web Audio clock, so timing does not drift with timers. */
 export class GameAudio {
   private context: AudioContext | undefined;
@@ -37,6 +45,8 @@ export class GameAudio {
   private recording: AudioBufferSourceNode | undefined;
   private request: AbortController | undefined;
   private buffers = new Map<string, AudioBuffer>();
+  private decodedBytes = 0;
+  private disposed = false;
   private revision = 0;
   private volume: number | undefined;
   private master: GainNode | undefined;
@@ -47,9 +57,36 @@ export class GameAudio {
     if (this.master) this.master.gain.value = this.volume;
   }
 
-  constructor(private readonly ended: () => void) {}
+  constructor(
+    private readonly ended: () => void,
+    private readonly options: GameAudioOptions = {},
+  ) {}
+
+  private remember(src: string, buffer: AudioBuffer) {
+    // Web Audio holds Float32 PCM, whose size is unrelated to the MP3 size.
+    const bytes =
+      buffer.length * buffer.numberOfChannels * Float32Array.BYTES_PER_ELEMENT;
+    const maxBytes = this.options.maxDecodedBytes ?? MAX_DECODED_AUDIO_BYTES;
+    const maxEntries =
+      this.options.maxDecodedEntries ?? MAX_DECODED_AUDIO_ENTRIES;
+    if (!Number.isFinite(bytes) || bytes > maxBytes || maxEntries < 1) return;
+    while (
+      this.buffers.size &&
+      (this.decodedBytes + bytes > maxBytes || this.buffers.size >= maxEntries)
+    ) {
+      const oldest = this.buffers.entries().next().value!;
+      this.buffers.delete(oldest[0]);
+      this.decodedBytes -=
+        oldest[1].length *
+        oldest[1].numberOfChannels *
+        Float32Array.BYTES_PER_ELEMENT;
+    }
+    this.buffers.set(src, buffer);
+    this.decodedBytes += bytes;
+  }
 
   async play(sound: GameSound) {
+    if (this.disposed) return;
     this.stop();
     if (
       (!sound.audioSrc && !sound.notes.length) ||
@@ -86,6 +123,11 @@ export class GameAudio {
     if (sound.audioSrc) {
       try {
         let buffer = this.buffers.get(sound.audioSrc);
+        if (buffer) {
+          // Touch an entry so eviction follows least-recently-used order.
+          this.buffers.delete(sound.audioSrc);
+          this.buffers.set(sound.audioSrc, buffer);
+        }
         if (!buffer) {
           const request = new AbortController();
           this.request = request;
@@ -105,10 +147,11 @@ export class GameAudio {
             if (!response.ok) throw new Error('Recording unavailable');
             data = await response.arrayBuffer();
           }
+          if (revision !== this.revision) return;
           buffer = await context.decodeAudioData(data);
           if (revision !== this.revision) return;
           this.request = undefined;
-          this.buffers.set(sound.audioSrc, buffer);
+          this.remember(sound.audioSrc, buffer);
         }
         if (revision !== this.revision) return;
         const source = context.createBufferSource();
@@ -117,7 +160,9 @@ export class GameAudio {
         // Files are loudness-normalized offline; do not attenuate or transpose.
         source.connect(output);
         source.onended = () => {
+          source.onended = null;
           source.disconnect();
+          source.buffer = null;
           if (revision === this.revision) {
             this.recording = undefined;
             this.ended();
@@ -180,6 +225,7 @@ export class GameAudio {
         /* A context may already be closed. */
       }
       this.recording.disconnect();
+      this.recording.buffer = null;
       this.recording = undefined;
     }
     for (const { oscillator, envelope } of this.nodes) {
@@ -196,12 +242,14 @@ export class GameAudio {
   }
 
   async dispose() {
+    this.disposed = true;
     this.stop();
     const context = this.context;
     this.context = undefined;
     this.master?.disconnect();
     this.master = undefined;
     this.buffers.clear();
+    this.decodedBytes = 0;
     if (context && context.state !== 'closed') await context.close();
   }
 }

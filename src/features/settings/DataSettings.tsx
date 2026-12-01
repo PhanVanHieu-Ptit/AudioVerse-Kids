@@ -14,7 +14,7 @@ export function DataSettings() {
   const { mode, busy } = useStore(storageSession);
   const records = useStore(activityStore, (state) => state.records);
   const progressStatus = useStore(activityStore, (state) => state.status);
-  const { resetDefaults } = usePreferences();
+  const resetDefaults = usePreferences((state) => state.resetDefaults);
   const [confirmation, setConfirmation] = useState<'reset' | 'delete' | null>(
     null,
   );

@@ -1,0 +1,5 @@
+{
+  "scenario": "clip-button-10-playhead-updates",
+  "environment": "React Profiler in Vitest 4.1.12 and jsdom; ten separate act calls",
+  "profilerCommits": 1
+}

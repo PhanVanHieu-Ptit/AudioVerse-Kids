@@ -50,7 +50,10 @@ function platform() {
       return oscillator;
     }),
     createGain: vi.fn(() => nodes.at(-1)!.envelope),
-    decodeAudioData: vi.fn(async () => ({ duration: 3 }) as AudioBuffer),
+    decodeAudioData: vi.fn(
+      async () =>
+        ({ duration: 3, length: 144000, numberOfChannels: 1 }) as AudioBuffer,
+    ),
     createBufferSource: vi.fn(() => ({
       buffer: null as AudioBuffer | null,
       connect: vi.fn(),
@@ -69,6 +72,49 @@ function platform() {
 afterEach(() => vi.unstubAllGlobals());
 
 describe('game audio synthesis', () => {
+  it('evicts least recently used decoded recordings at the entry limit', async () => {
+    const p = platform();
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => ({
+        ok: true,
+        arrayBuffer: async () => new ArrayBuffer(8),
+      })),
+    );
+    const engine = new GameAudio(vi.fn(), { maxDecodedEntries: 2 });
+    await engine.play(animalSounds[0]!);
+    await engine.play(animalSounds[1]!);
+    await engine.play(animalSounds[0]!);
+    await engine.play(animalSounds[2]!);
+    await engine.play(animalSounds[1]!);
+    expect(p.context.decodeAudioData).toHaveBeenCalledTimes(4);
+    await engine.dispose();
+  });
+
+  it('bounds decoded PCM bytes and does not retain oversized recordings', async () => {
+    const p = platform();
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => ({
+        ok: true,
+        arrayBuffer: async () => new ArrayBuffer(8),
+      })),
+    );
+    const engine = new GameAudio(vi.fn(), { maxDecodedBytes: 600000 });
+    await engine.play(animalSounds[0]!);
+    await engine.play(animalSounds[1]!);
+    await engine.play(animalSounds[0]!);
+    expect(p.context.decodeAudioData).toHaveBeenCalledTimes(3);
+    await engine.dispose();
+    const oversized = new GameAudio(vi.fn(), { maxDecodedBytes: 4 });
+    await oversized.play(animalSounds[0]!);
+    await oversized.play(animalSounds[0]!);
+    expect(p.context.decodeAudioData).toHaveBeenCalledTimes(5);
+    await oversized.dispose();
+    await oversized.play(animalSounds[0]!);
+    expect(p.constructor).toHaveBeenCalledTimes(2);
+  });
+
   it('applies preferred volume through a shared output and can mute live cues', async () => {
     const p = platform();
     const master = {
@@ -171,7 +217,7 @@ describe('game audio synthesis', () => {
         signal: expect.any(AbortSignal),
       });
       const source = p.context.createBufferSource.mock.results.at(-1)!.value;
-      expect(source.buffer).toEqual({ duration: 3 });
+      expect(source.buffer).toMatchObject({ duration: 3 });
       expect(source.connect).toHaveBeenCalledWith(p.context.destination);
       expect(source.start).toHaveBeenCalledOnce();
       source.onended?.();

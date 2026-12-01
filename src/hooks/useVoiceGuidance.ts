@@ -28,10 +28,12 @@ export function useVoiceGuidance() {
     voiceGuidance.getState,
     voiceGuidance.getState,
   );
-  const { preferences, status } = usePreferences();
+  const enabled = usePreferences(
+    (state) => state.status !== 'loading' && state.preferences.voiceGuidance,
+  );
   return {
     ...state,
-    enabled: status !== 'loading' && preferences.voiceGuidance,
+    enabled,
     busy: state.status === 'loading' || state.status === 'speaking',
     speak,
     stop: voiceGuidance.stop,

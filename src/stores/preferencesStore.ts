@@ -12,7 +12,7 @@ export {
   parsePreferences,
 } from '@/lib/storage/settingsSchema';
 
-interface PreferencesState {
+export interface PreferencesState {
   preferences: Preferences;
   status: 'loading' | 'ready' | 'memory' | 'guest';
   saveStatus: 'idle' | 'saving' | 'saved' | 'error';

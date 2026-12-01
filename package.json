@@ -9,7 +9,8 @@
   },
   "scripts": {
     "dev": "vite --mode development",
-    "build": "npm run learning:validate && npm run offline:build && npm run typecheck && vite build --mode production",
+    "build": "npm run content:validate && npm run learning:validate && npm run offline:build && npm run typecheck && vite build --mode production",
+    "perf:audit": "node scripts/performance-audit.mjs",
     "offline:build": "node --experimental-strip-types scripts/offline-content.ts",
     "preview": "vite preview",
     "typecheck": "tsc -b",

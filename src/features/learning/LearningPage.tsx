@@ -14,7 +14,7 @@ import './learning.css';
 
 export default function LearningPage() {
   const [params, setParams] = useSearchParams();
-  const { preferences } = usePreferences();
+  const preferences = usePreferences((state) => state.preferences);
   const records = useStore(activityStore, (state) => state.records);
   useEffect(() => {
     void progressStore.initialize();

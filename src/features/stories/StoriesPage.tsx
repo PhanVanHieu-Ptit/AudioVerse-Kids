@@ -18,7 +18,7 @@ import './Stories.css';
 
 export default function StoriesPage() {
   const [params, setParams] = useSearchParams();
-  const { preferences } = usePreferences();
+  const preferences = usePreferences((state) => state.preferences);
   const searchInput = useRef<HTMLInputElement>(null);
   const query = params.get('q') ?? '';
   const level = storyLevels.find(

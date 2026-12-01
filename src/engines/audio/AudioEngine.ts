@@ -62,10 +62,12 @@ export class AudioEngine {
   }
 
   private changed(name: AudioChannelName, snapshot: ChannelSnapshot) {
+    const wasPlaying =
+      this.store.getState().channels.narration.status === 'playing';
     this.store.setState((state) => ({
       channels: { ...state.channels, [name]: snapshot },
     }));
-    if (name === 'narration')
+    if (name === 'narration' && wasPlaying !== (snapshot.status === 'playing'))
       this.channels.music.setDucking(
         snapshot.status === 'playing' ? this.duckingFactor : 1,
       );

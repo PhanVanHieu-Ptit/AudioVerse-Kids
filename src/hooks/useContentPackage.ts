@@ -23,10 +23,18 @@ export function useContentPackage(pack: ContentPackage) {
   const audit = useRef(0);
   useEffect(() => {
     let active = true;
+    let checking = false;
     const check = async () => {
-      if (controller.current) return;
+      if (controller.current || checking) return;
+      checking = true;
       const token = ++audit.current;
-      setState((s) => ({ ...s, status: 'checking' }));
+      // A background check must not disable the focused download/retry button.
+      // Revoke a previous ready claim while auditing; initial checks start busy.
+      setState((s) =>
+        s.status === 'ready' || s.status === 'shell-missing'
+          ? { ...s, status: 'checking' }
+          : s,
+      );
       try {
         const result = await inspectPackage(pack);
         const shell = result.ready && (await verifyShell());
@@ -47,6 +55,8 @@ export function useContentPackage(pack: ContentPackage) {
             status: 'error',
             error: downloadError(undefined),
           }));
+      } finally {
+        checking = false;
       }
     };
     void check();

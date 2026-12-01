@@ -1,0 +1,1075 @@
+{
+  "methodology": "Median of three samples per route/profile; complete raw reports contain all individual results. CPU/network/viewport settings match; local synthetic measurements do not establish real-device FPS or a memory-leak-free app.",
+  "bundle": {
+    "beforeBytes": 515286,
+    "afterBytes": 375448,
+    "beforeGzipBytes": 158172,
+    "afterGzipBytes": 121047
+  },
+  "precache": {
+    "before": {
+      "entries": 268,
+      "bytes": 12797987,
+      "audioEntries": 219,
+      "audioBytes": 11297595
+    },
+    "after": {
+      "entries": 70,
+      "bytes": 3061324,
+      "audioEntries": 17,
+      "audioBytes": 1566924
+    }
+  },
+  "samples": [
+    {
+      "profile": "desktop",
+      "route": "/",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 834.0999999940395,
+          "after": 827.9000000059605
+        },
+        "lcpMs": {
+          "before": 436,
+          "after": 368
+        },
+        "cls": {
+          "before": 0.02042991640276706,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 524087,
+          "after": 384249
+        },
+        "heapBytes": {
+          "before": 4422820,
+          "after": 4056432
+        },
+        "listeners": {
+          "before": 418,
+          "after": 435
+        },
+        "nodes": {
+          "before": 463,
+          "after": 770
+        },
+        "taskDurationSeconds": {
+          "before": 0.104907,
+          "after": 0.076231
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "route": "/stories",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 837.7999999970198,
+          "after": 842.9000000059605
+        },
+        "lcpMs": {
+          "before": 352,
+          "after": 356
+        },
+        "cls": {
+          "before": 0.17408699047784582,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 888684,
+          "after": 612111
+        },
+        "heapBytes": {
+          "before": 9485852,
+          "after": 5840780
+        },
+        "listeners": {
+          "before": 500,
+          "after": 523
+        },
+        "nodes": {
+          "before": 2529,
+          "after": 3121
+        },
+        "taskDurationSeconds": {
+          "before": 0.087525,
+          "after": 0.066542
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "route": "/games/am-cao-am-tram",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 830,
+          "after": 835
+        },
+        "lcpMs": {
+          "before": 360,
+          "after": 348
+        },
+        "cls": {
+          "before": 0.0042021913714206105,
+          "after": 0.018940007716049385
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 572868,
+          "after": 413987
+        },
+        "heapBytes": {
+          "before": 4570868,
+          "after": 4056772
+        },
+        "listeners": {
+          "before": 409,
+          "after": 408
+        },
+        "nodes": {
+          "before": 209,
+          "after": 250
+        },
+        "taskDurationSeconds": {
+          "before": 0.054565,
+          "after": 0.059782
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "route": "/learning",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 829.2999999970198,
+          "after": 836.2999999970198
+        },
+        "lcpMs": {
+          "before": 344,
+          "after": 348
+        },
+        "cls": {
+          "before": 0.01378270073617273,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 760216,
+          "after": 409252
+        },
+        "heapBytes": {
+          "before": 7275464,
+          "after": 3949704
+        },
+        "listeners": {
+          "before": 416,
+          "after": 423
+        },
+        "nodes": {
+          "before": 550,
+          "after": 808
+        },
+        "taskDurationSeconds": {
+          "before": 0.073222,
+          "after": 0.064515
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "route": "/music",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 836.1000000089407,
+          "after": 836.0999999940395
+        },
+        "lcpMs": {
+          "before": 356,
+          "after": 360
+        },
+        "cls": {
+          "before": 0.07588348765432099,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 550143,
+          "after": 410305
+        },
+        "heapBytes": {
+          "before": 4966388,
+          "after": 4678556
+        },
+        "listeners": {
+          "before": 576,
+          "after": 657
+        },
+        "nodes": {
+          "before": 1407,
+          "after": 2238
+        },
+        "taskDurationSeconds": {
+          "before": 0.070801,
+          "after": 0.074279
+        }
+      }
+    },
+    {
+      "profile": "laptop",
+      "route": "/",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 832.7000000029802,
+          "after": 832.7000000029802
+        },
+        "lcpMs": {
+          "before": 360,
+          "after": 364
+        },
+        "cls": {
+          "before": 0.04851601611351955,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 524087,
+          "after": 384249
+        },
+        "heapBytes": {
+          "before": 4441380,
+          "after": 4055112
+        },
+        "listeners": {
+          "before": 418,
+          "after": 435
+        },
+        "nodes": {
+          "before": 463,
+          "after": 770
+        },
+        "taskDurationSeconds": {
+          "before": 0.072661,
+          "after": 0.071873
+        }
+      }
+    },
+    {
+      "profile": "laptop",
+      "route": "/stories",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 364.5,
+          "after": 830.7999999970198
+        },
+        "lcpMs": {
+          "before": 364,
+          "after": 356
+        },
+        "cls": {
+          "before": 0.08746549383845778,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 888684,
+          "after": 612111
+        },
+        "heapBytes": {
+          "before": 9174540,
+          "after": 5854968
+        },
+        "listeners": {
+          "before": 476,
+          "after": 523
+        },
+        "nodes": {
+          "before": 1937,
+          "after": 3121
+        },
+        "taskDurationSeconds": {
+          "before": 0.096109,
+          "after": 0.068927
+        }
+      }
+    },
+    {
+      "profile": "laptop",
+      "route": "/games/am-cao-am-tram",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 835,
+          "after": 833.6000000089407
+        },
+        "lcpMs": {
+          "before": 348,
+          "after": 348
+        },
+        "cls": {
+          "before": 0.00874079834093059,
+          "after": 0.004990320645288528
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 572868,
+          "after": 413987
+        },
+        "heapBytes": {
+          "before": 4566904,
+          "after": 4052640
+        },
+        "listeners": {
+          "before": 409,
+          "after": 408
+        },
+        "nodes": {
+          "before": 209,
+          "after": 250
+        },
+        "taskDurationSeconds": {
+          "before": 0.05745,
+          "after": 0.060114
+        }
+      }
+    },
+    {
+      "profile": "laptop",
+      "route": "/learning",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 833.8999999910593,
+          "after": 834.5
+        },
+        "lcpMs": {
+          "before": 348,
+          "after": 352
+        },
+        "cls": {
+          "before": 0.025198954443965457,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 760216,
+          "after": 409252
+        },
+        "heapBytes": {
+          "before": 7270708,
+          "after": 3966400
+        },
+        "listeners": {
+          "before": 416,
+          "after": 423
+        },
+        "nodes": {
+          "before": 550,
+          "after": 808
+        },
+        "taskDurationSeconds": {
+          "before": 0.074125,
+          "after": 0.060828
+        }
+      }
+    },
+    {
+      "profile": "laptop",
+      "route": "/music",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 831.7999999970198,
+          "after": 832.4000000059605
+        },
+        "lcpMs": {
+          "before": 356,
+          "after": 360
+        },
+        "cls": {
+          "before": 0.08746549383845778,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 550143,
+          "after": 410305
+        },
+        "heapBytes": {
+          "before": 4980380,
+          "after": 4678272
+        },
+        "listeners": {
+          "before": 576,
+          "after": 657
+        },
+        "nodes": {
+          "before": 1407,
+          "after": 2238
+        },
+        "taskDurationSeconds": {
+          "before": 0.069345,
+          "after": 0.073249
+        }
+      }
+    },
+    {
+      "profile": "phone",
+      "route": "/",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 442.5,
+          "after": 434.6000000089407
+        },
+        "lcpMs": {
+          "before": 436,
+          "after": 420
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 524087,
+          "after": 384249
+        },
+        "heapBytes": {
+          "before": 4550528,
+          "after": 4082880
+        },
+        "listeners": {
+          "before": 424,
+          "after": 435
+        },
+        "nodes": {
+          "before": 565,
+          "after": 770
+        },
+        "taskDurationSeconds": {
+          "before": 0.221398,
+          "after": 0.211377
+        }
+      }
+    },
+    {
+      "profile": "phone",
+      "route": "/stories",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 441.20000000298023,
+          "after": 456.6000000089407
+        },
+        "lcpMs": {
+          "before": 432,
+          "after": 432
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 58,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 888684,
+          "after": 612111
+        },
+        "heapBytes": {
+          "before": 9198128,
+          "after": 5872300
+        },
+        "listeners": {
+          "before": 476,
+          "after": 523
+        },
+        "nodes": {
+          "before": 1937,
+          "after": 3121
+        },
+        "taskDurationSeconds": {
+          "before": 0.349487,
+          "after": 0.248216
+        }
+      }
+    },
+    {
+      "profile": "phone",
+      "route": "/games/am-cao-am-tram",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 443.29999999701977,
+          "after": 453.90000000596046
+        },
+        "lcpMs": {
+          "before": 416,
+          "after": 416
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 572868,
+          "after": 413987
+        },
+        "heapBytes": {
+          "before": 4564180,
+          "after": 4077460
+        },
+        "listeners": {
+          "before": 409,
+          "after": 410
+        },
+        "nodes": {
+          "before": 209,
+          "after": 249
+        },
+        "taskDurationSeconds": {
+          "before": 0.20352,
+          "after": 0.219496
+        }
+      }
+    },
+    {
+      "profile": "phone",
+      "route": "/learning",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 493,
+          "after": 451.40000000596046
+        },
+        "lcpMs": {
+          "before": 420,
+          "after": 420
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 19,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 760216,
+          "after": 409252
+        },
+        "heapBytes": {
+          "before": 7258160,
+          "after": 3997116
+        },
+        "listeners": {
+          "before": 416,
+          "after": 423
+        },
+        "nodes": {
+          "before": 550,
+          "after": 808
+        },
+        "taskDurationSeconds": {
+          "before": 0.270153,
+          "after": 0.219296
+        }
+      }
+    },
+    {
+      "profile": "phone",
+      "route": "/music",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 470.3999999910593,
+          "after": 470.09999999403954
+        },
+        "lcpMs": {
+          "before": 460,
+          "after": 460
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 550143,
+          "after": 410305
+        },
+        "heapBytes": {
+          "before": 4971676,
+          "after": 4701840
+        },
+        "listeners": {
+          "before": 576,
+          "after": 657
+        },
+        "nodes": {
+          "before": 1407,
+          "after": 2238
+        },
+        "taskDurationSeconds": {
+          "before": 0.269901,
+          "after": 0.286294
+        }
+      }
+    },
+    {
+      "profile": "tablet",
+      "route": "/",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 458.6000000089407,
+          "after": 444
+        },
+        "lcpMs": {
+          "before": 448,
+          "after": 428
+        },
+        "cls": {
+          "before": 0.07978439331054688,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 524087,
+          "after": 384249
+        },
+        "heapBytes": {
+          "before": 4527644,
+          "after": 4080928
+        },
+        "listeners": {
+          "before": 424,
+          "after": 435
+        },
+        "nodes": {
+          "before": 565,
+          "after": 770
+        },
+        "taskDurationSeconds": {
+          "before": 0.234576,
+          "after": 0.218883
+        }
+      }
+    },
+    {
+      "profile": "tablet",
+      "route": "/stories",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 465.5,
+          "after": 447.90000000596046
+        },
+        "lcpMs": {
+          "before": 452,
+          "after": 428
+        },
+        "cls": {
+          "before": 0.07978439331054688,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 65,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 888684,
+          "after": 612111
+        },
+        "heapBytes": {
+          "before": 9186204,
+          "after": 5864484
+        },
+        "listeners": {
+          "before": 476,
+          "after": 523
+        },
+        "nodes": {
+          "before": 1937,
+          "after": 3121
+        },
+        "taskDurationSeconds": {
+          "before": 0.366069,
+          "after": 0.235537
+        }
+      }
+    },
+    {
+      "profile": "tablet",
+      "route": "/games/am-cao-am-tram",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 441,
+          "after": 444.09999999403954
+        },
+        "lcpMs": {
+          "before": 420,
+          "after": 416
+        },
+        "cls": {
+          "before": 0.05933423119131476,
+          "after": 0.023190640999625128
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 572868,
+          "after": 413987
+        },
+        "heapBytes": {
+          "before": 4557608,
+          "after": 4084500
+        },
+        "listeners": {
+          "before": 409,
+          "after": 410
+        },
+        "nodes": {
+          "before": 209,
+          "after": 249
+        },
+        "taskDurationSeconds": {
+          "before": 0.19624,
+          "after": 0.205133
+        }
+      }
+    },
+    {
+      "profile": "tablet",
+      "route": "/learning",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 504,
+          "after": 442.79999999701977
+        },
+        "lcpMs": {
+          "before": 428,
+          "after": 420
+        },
+        "cls": {
+          "before": 0.05950715858489275,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 23,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 760216,
+          "after": 409252
+        },
+        "heapBytes": {
+          "before": 7250476,
+          "after": 3994072
+        },
+        "listeners": {
+          "before": 416,
+          "after": 423
+        },
+        "nodes": {
+          "before": 550,
+          "after": 808
+        },
+        "taskDurationSeconds": {
+          "before": 0.288594,
+          "after": 0.205452
+        }
+      }
+    },
+    {
+      "profile": "tablet",
+      "route": "/music",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 453.29999999701977,
+          "after": 449.09999999403954
+        },
+        "lcpMs": {
+          "before": 444,
+          "after": 444
+        },
+        "cls": {
+          "before": 0.07978439331054688,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 0,
+          "after": 0
+        },
+        "jsBytes": {
+          "before": 550143,
+          "after": 410305
+        },
+        "heapBytes": {
+          "before": 4956260,
+          "after": 4692984
+        },
+        "listeners": {
+          "before": 576,
+          "after": 657
+        },
+        "nodes": {
+          "before": 1407,
+          "after": 2238
+        },
+        "taskDurationSeconds": {
+          "before": 0.242572,
+          "after": 0.251877
+        }
+      }
+    },
+    {
+      "profile": "low-end-phone",
+      "route": "/",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 513.7000000029802,
+          "after": 529.6000000089407
+        },
+        "lcpMs": {
+          "before": 488,
+          "after": 480
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 13,
+          "after": 14
+        },
+        "jsBytes": {
+          "before": 524087,
+          "after": 384249
+        },
+        "heapBytes": {
+          "before": 4551536,
+          "after": 4100172
+        },
+        "listeners": {
+          "before": 424,
+          "after": 435
+        },
+        "nodes": {
+          "before": 565,
+          "after": 770
+        },
+        "taskDurationSeconds": {
+          "before": 0.321029,
+          "after": 0.333964
+        }
+      }
+    },
+    {
+      "profile": "low-end-phone",
+      "route": "/stories",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 504,
+          "after": 539.5
+        },
+        "lcpMs": {
+          "before": 488,
+          "after": 488
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 134,
+          "after": 15
+        },
+        "jsBytes": {
+          "before": 888684,
+          "after": 612111
+        },
+        "heapBytes": {
+          "before": 8917024,
+          "after": 5840484
+        },
+        "listeners": {
+          "before": 449,
+          "after": 522
+        },
+        "nodes": {
+          "before": 753,
+          "after": 3105
+        },
+        "taskDurationSeconds": {
+          "before": 0.511403,
+          "after": 0.364502
+        }
+      }
+    },
+    {
+      "profile": "low-end-phone",
+      "route": "/games/am-cao-am-tram",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 521.5,
+          "after": 526.7999999970198
+        },
+        "lcpMs": {
+          "before": 464,
+          "after": 460
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 15,
+          "after": 13
+        },
+        "jsBytes": {
+          "before": 572868,
+          "after": 413987
+        },
+        "heapBytes": {
+          "before": 4573084,
+          "after": 4122476
+        },
+        "listeners": {
+          "before": 409,
+          "after": 410
+        },
+        "nodes": {
+          "before": 209,
+          "after": 249
+        },
+        "taskDurationSeconds": {
+          "before": 0.299223,
+          "after": 0.316873
+        }
+      }
+    },
+    {
+      "profile": "low-end-phone",
+      "route": "/learning",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 547.1000000089407,
+          "after": 514.8999999910593
+        },
+        "lcpMs": {
+          "before": 492,
+          "after": 464
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 88,
+          "after": 11
+        },
+        "jsBytes": {
+          "before": 760216,
+          "after": 409252
+        },
+        "heapBytes": {
+          "before": 7236376,
+          "after": 3990912
+        },
+        "listeners": {
+          "before": 416,
+          "after": 423
+        },
+        "nodes": {
+          "before": 550,
+          "after": 808
+        },
+        "taskDurationSeconds": {
+          "before": 0.453129,
+          "after": 0.300037
+        }
+      }
+    },
+    {
+      "profile": "low-end-phone",
+      "route": "/music",
+      "metrics": {
+        "routeReadyMs": {
+          "before": 542.5999999940395,
+          "after": 519.5
+        },
+        "lcpMs": {
+          "before": 520,
+          "after": 496
+        },
+        "cls": {
+          "before": 0,
+          "after": 0
+        },
+        "blockingMs": {
+          "before": 20,
+          "after": 11
+        },
+        "jsBytes": {
+          "before": 550143,
+          "after": 410305
+        },
+        "heapBytes": {
+          "before": 4899248,
+          "after": 4694396
+        },
+        "listeners": {
+          "before": 576,
+          "after": 657
+        },
+        "nodes": {
+          "before": 1405,
+          "after": 2234
+        },
+        "taskDurationSeconds": {
+          "before": 0.373614,
+          "after": 0.363927
+        }
+      }
+    }
+  ]
+}
