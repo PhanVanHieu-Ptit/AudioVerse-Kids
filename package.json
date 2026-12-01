@@ -21,6 +21,8 @@
     "test:watch": "vitest",
     "voice:generate": "node --experimental-strip-types scripts/generate-voice-guidance.mjs",
     "test:coverage": "vitest run --coverage",
+    "test:qa:unit": "vitest run --config vitest.qa.config.ts --coverage",
+    "test:qa:e2e": "playwright test --config playwright.qa.config.ts",
     "test:e2e": "playwright test",
     "test:e2e:audio": "playwright test --config playwright.audio.config.ts",
     "test:e2e:ui": "playwright test --ui",

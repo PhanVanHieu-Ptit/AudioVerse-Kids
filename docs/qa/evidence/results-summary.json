@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "baseCommit": "59f7ef6661bdf331cd4288e74d4fd035b1c77860",
+  "workingTree": "QA tests, configurations and documentation added; production application code unchanged",
+  "initialVitest": {
+    "total": 543,
+    "passed": 541,
+    "failed": 2,
+    "skipped": 0,
+    "failures": [
+      {
+        "file": "src/app/routes.test.tsx",
+        "name": "application routing opens a feature using an accessible link and focuses its heading",
+        "durationMs": 2642.221708
+      },
+      {
+        "file": "src/app/routes.test.tsx",
+        "name": "application routing provides a way home for unknown URLs",
+        "durationMs": 1040.8604159999995
+      }
+    ]
+  },
+  "finalVitest": {
+    "total": 547,
+    "passed": 547,
+    "failed": 0,
+    "skipped": 0,
+    "files": 56,
+    "success": true
+  },
+  "playwright": {
+    "e2e-baseline.json": {
+      "startTime": "2026-12-01T15:02:20.436Z",
+      "duration": 246040.30800000002,
+      "expected": 279,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "audio-results.json": {
+      "startTime": "2026-12-01T15:02:37.887Z",
+      "duration": 20163.868,
+      "expected": 30,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "critical-results.json": {
+      "startTime": "2026-12-01T15:04:48.855Z",
+      "duration": 31611.265,
+      "expected": 21,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "finalNonDuplicatedExecutions": 877,
+  "coverage": {
+    "provider": "v8",
+    "scope": "src/**/*.{ts,tsx}, excluding tests, test helpers and declarations",
+    "executableFiles": 160,
+    "total": {
+      "lines": {
+        "total": 3223,
+        "covered": 2930,
+        "skipped": 0,
+        "pct": 90.9
+      },
+      "statements": {
+        "total": 3603,
+        "covered": 3195,
+        "skipped": 0,
+        "pct": 88.67
+      },
+      "functions": {
+        "total": 1045,
+        "covered": 893,
+        "skipped": 0,
+        "pct": 85.45
+      },
+      "branches": {
+        "total": 2594,
+        "covered": 2138,
+        "skipped": 0,
+        "pct": 82.42
+      },
+      "branchesTrue": {
+        "total": 0,
+        "covered": 0,
+        "skipped": 0,
+        "pct": 100
+      }
+    },
+    "groups": {
+      "src/engines/audio/": {
+        "lines": {
+          "total": 694,
+          "covered": 671,
+          "pct": 96.68
+        },
+        "statements": {
+          "total": 787,
+          "covered": 730,
+          "pct": 92.75
+        },
+        "branches": {
+          "total": 434,
+          "covered": 369,
+          "pct": 85.02
+        },
+        "functions": {
+          "total": 147,
+          "covered": 132,
+          "pct": 89.79
+        }
+      },
+      "src/engines/game/": {
+        "lines": {
+          "total": 96,
+          "covered": 86,
+          "pct": 89.58
+        },
+        "statements": {
+          "total": 121,
+          "covered": 104,
+          "pct": 85.95
+        },
+        "branches": {
+          "total": 163,
+          "covered": 141,
+          "pct": 86.5
+        },
+        "functions": {
+          "total": 36,
+          "covered": 29,
+          "pct": 80.55
+        }
+      },
+      "src/features/games/": {
+        "lines": {
+          "total": 178,
+          "covered": 164,
+          "pct": 92.13
+        },
+        "statements": {
+          "total": 197,
+          "covered": 178,
+          "pct": 90.35
+        },
+        "branches": {
+          "total": 235,
+          "covered": 218,
+          "pct": 92.76
+        },
+        "functions": {
+          "total": 77,
+          "covered": 69,
+          "pct": 89.61
+        }
+      },
+      "src/accessibility/": {
+        "lines": {
+          "total": 33,
+          "covered": 32,
+          "pct": 96.96
+        },
+        "statements": {
+          "total": 39,
+          "covered": 37,
+          "pct": 94.87
+        },
+        "branches": {
+          "total": 40,
+          "covered": 35,
+          "pct": 87.5
+        },
+        "functions": {
+          "total": 13,
+          "covered": 12,
+          "pct": 92.3
+        }
+      },
+      "src/lib/offline/": {
+        "lines": {
+          "total": 111,
+          "covered": 105,
+          "pct": 94.59
+        },
+        "statements": {
+          "total": 122,
+          "covered": 111,
+          "pct": 90.98
+        },
+        "branches": {
+          "total": 59,
+          "covered": 50,
+          "pct": 84.74
+        },
+        "functions": {
+          "total": 24,
+          "covered": 21,
+          "pct": 87.5
+        }
+      },
+      "src/lib/storage/": {
+        "lines": {
+          "total": 231,
+          "covered": 222,
+          "pct": 96.1
+        },
+        "statements": {
+          "total": 249,
+          "covered": 236,
+          "pct": 94.77
+        },
+        "branches": {
+          "total": 164,
+          "covered": 152,
+          "pct": 92.68
+        },
+        "functions": {
+          "total": 59,
+          "covered": 54,
+          "pct": 91.52
+        }
+      },
+      "src/stores/": {
+        "lines": {
+          "total": 116,
+          "covered": 116,
+          "pct": 100
+        },
+        "statements": {
+          "total": 132,
+          "covered": 125,
+          "pct": 94.69
+        },
+        "branches": {
+          "total": 73,
+          "covered": 58,
+          "pct": 79.45
+        },
+        "functions": {
+          "total": 28,
+          "covered": 28,
+          "pct": 100
+        }
+      }
+    }
+  },
+  "manual": {
+    "humanInteractiveExecuted": 0,
+    "screenReadersExecuted": 0,
+    "checklistCasesNotRun": 18,
+    "agentScreenshotReviews": 2
+  },
+  "releaseRecommendation": "NO-GO pending RB-01 and RB-02 manual sign-off",
+  "artifactSha256": {
+    "unit-results.json": "4d8c7929fa9ea50e14bf9319c5940aec6cb1ac2396557bde16b10c74bdd0f21c",
+    "unit-final.json": "61f29adf512a94facaf4777b28870dc17845b44c175acb073e75ecaee7f3fe03",
+    "e2e-baseline.json": "e42c5b9e2ea2d0394b63d82f9ec67171b261adb18a1ea713b0c8374574676e1f",
+    "audio-results.json": "5cbba26d4d75f9254e7aae9e5bce164b8b4b1439e46864bc1d8ce7da0fa13db9",
+    "critical-results.json": "38b0ae3343883244072e2bf31ece3d81ece6b895cddfa2901f723607ee0d25c9",
+    "coverage/coverage-summary.json": "e31b275d6a2a54a94c43675422881d92994c516af9238455c01c0cfadc0b03b0"
+  }
+}
