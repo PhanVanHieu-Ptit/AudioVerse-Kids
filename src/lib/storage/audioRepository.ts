@@ -1,14 +1,36 @@
 import { isGuest, localOperation, storageGeneration } from './storageSession';
 import { openDatabase } from './database';
 import type { AudioAssetSource, AudioResource } from '@/engines/audio/types';
-import catalog from '@/content/offline/packages.json';
 import { verifyBlob } from '../offline/integrity';
+import type { PackageResource } from '../offline/types';
+import { commitTransaction } from './transaction';
 
-const integrityByURL = new Map(
-  catalog.flatMap((pack) =>
-    pack.resources.map((item) => [item.src, item] as const),
-  ),
-);
+export const MAX_OFFLINE_AUDIO_BYTES = 64 * 1024 * 1024;
+export const MAX_OFFLINE_AUDIO_ENTRIES = 1024;
+
+let integrityIndex: Promise<Map<string, PackageResource>> | undefined;
+function isPackagedResource(src: string) {
+  const base = import.meta.env?.BASE_URL ?? '/';
+  return src.startsWith(`${base}audio/`) || src.startsWith(`${base}content/`);
+}
+
+function loadIntegrityIndex() {
+  // Keep the package catalog out of the application entry and first route load.
+  integrityIndex ??= import('@/content/offline/packages.json')
+    .then(
+      ({ default: catalog }) =>
+        new Map(
+          catalog.flatMap((pack) =>
+            pack.resources.map((item) => [item.src, item] as const),
+          ),
+        ),
+    )
+    .catch((error: unknown) => {
+      integrityIndex = undefined;
+      throw error;
+    });
+  return integrityIndex;
+}
 
 /** Explicit downloads only. A failed save rejects; never claim offline availability. */
 export const audioRepository = {
@@ -16,8 +38,15 @@ export const audioRepository = {
     if (isGuest()) return undefined;
     const db = await openDatabase();
     try {
+      // The first online play has no saved assets: avoid downloading a catalog
+      // simply to establish that the cache is empty.
+      if (!resource.sha256 && (await db.count('audioAssets')) === 0)
+        return undefined;
       const checksum =
-        resource.sha256 ?? integrityByURL.get(resource.src)?.sha256;
+        resource.sha256 ??
+        (isPackagedResource(resource.src)
+          ? (await loadIntegrityIndex()).get(resource.src)?.sha256
+          : undefined);
       const versioned = checksum
         ? await db.get('audioAssets', `asset:${resource.src}:${checksum}`)
         : undefined;
@@ -58,7 +87,29 @@ export const audioRepository = {
         signal?.throwIfAborted();
         const db = await openDatabase();
         try {
-          await db.put('audioAssets', { src: resource.src, blob }, resource.id);
+          const tx = db.transaction('audioAssets', 'readwrite');
+          await commitTransaction(tx, async () => {
+            let bytes = blob.size;
+            let entries = 1;
+            let cursor = await tx.store.openCursor();
+            while (cursor) {
+              if (cursor.primaryKey !== resource.id) {
+                bytes += cursor.value.blob.size;
+                entries++;
+              }
+              cursor = await cursor.continue();
+            }
+            if (
+              bytes > MAX_OFFLINE_AUDIO_BYTES ||
+              entries > MAX_OFFLINE_AUDIO_ENTRIES
+            )
+              throw new DOMException(
+                'Offline audio cache limit exceeded',
+                'QuotaExceededError',
+              );
+            signal?.throwIfAborted();
+            await tx.store.put({ src: resource.src, blob }, resource.id);
+          });
         } finally {
           db.close();
         }
@@ -87,9 +138,13 @@ export const offlineAudioSource: AudioAssetSource = {
     let cached: Blob | undefined;
     try {
       cached = await audioRepository.read(resource);
-      const expected = integrityByURL.get(resource.src);
+      const expected =
+        cached && isPackagedResource(resource.src)
+          ? (await loadIntegrityIndex()).get(resource.src)
+          : undefined;
       if (expected && !(await verifyBlob(cached, expected))) cached = undefined;
     } catch {
+      cached = undefined;
       /* Storage denial must not prevent online or bundled playback. */
     }
     signal.throwIfAborted();

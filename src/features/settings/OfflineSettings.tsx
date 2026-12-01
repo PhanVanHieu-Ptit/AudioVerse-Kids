@@ -2,6 +2,10 @@ import { useState } from 'react';
 import { contentPackages } from '@/lib/offline/packages';
 import { useContentPackage } from '@/hooks/useContentPackage';
 import type { ContentPackage } from '@/lib/offline/types';
+import {
+  MAX_OFFLINE_AUDIO_BYTES,
+  MAX_OFFLINE_AUDIO_ENTRIES,
+} from '@/lib/storage/audioRepository';
 
 const megabytes = (bytes: number) => `${(bytes / 1024 / 1024).toFixed(1)} MB`;
 function PackageDownload({ pack }: { pack: ContentPackage }) {
@@ -65,6 +69,11 @@ export function OfflineSettings() {
         Chọn từng gói để tải. Chỉ báo sẵn sàng sau khi kiểm tra đủ tệp và giao
         diện. Trình duyệt có thể thu hồi bản lưu; ứng dụng kiểm tra lại khi mở
         và quay về trang.
+      </p>
+      <p>
+        Bộ nhớ nội dung giới hạn {megabytes(MAX_OFFLINE_AUDIO_BYTES)} hoặc{' '}
+        {MAX_OFFLINE_AUDIO_ENTRIES} tệp. Khi đầy, em có thể giải phóng bản tải
+        trong phần Dữ liệu trên thiết bị.
       </p>
       <label htmlFor="offline-package">Gói nội dung</label>
       <select

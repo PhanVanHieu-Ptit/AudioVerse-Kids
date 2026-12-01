@@ -8,5 +8,9 @@ export function RouteLoadingState() {
     if (!document.querySelector('dialog[open]'))
       document.getElementById('main-content')?.focus({ preventScroll: true });
   }, []);
-  return <LoadingState />;
+  return (
+    <div className="route-loading">
+      <LoadingState />
+    </div>
+  );
 }

@@ -1,0 +1,62 @@
+{
+  "methodology": "Three enter/play/replay/leave cycles per Playwright Chromium profile, one worker; actual AudioContext subclass delegates to native decodeAudioData/close. Decode wall times are diagnostic samples, not a benchmark. Baseline already cleaned up these contexts.",
+  "results": [
+    {
+      "profile": "chromium",
+      "created": 3,
+      "closed": 3,
+      "decodes": [
+        {
+          "milliseconds": 6.200000002980232,
+          "pcmBytes": 614400
+        },
+        {
+          "milliseconds": 2.5,
+          "pcmBytes": 614400
+        },
+        {
+          "milliseconds": 2.5,
+          "pcmBytes": 614400
+        }
+      ]
+    },
+    {
+      "profile": "mobile-chromium",
+      "created": 3,
+      "closed": 3,
+      "decodes": [
+        {
+          "milliseconds": 6.399999991059303,
+          "pcmBytes": 614400
+        },
+        {
+          "milliseconds": 2.3999999910593033,
+          "pcmBytes": 614400
+        },
+        {
+          "milliseconds": 2.3999999910593033,
+          "pcmBytes": 614400
+        }
+      ]
+    },
+    {
+      "profile": "tablet-chromium",
+      "created": 3,
+      "closed": 3,
+      "decodes": [
+        {
+          "milliseconds": 5.100000008940697,
+          "pcmBytes": 614400
+        },
+        {
+          "milliseconds": 2.5,
+          "pcmBytes": 614400
+        },
+        {
+          "milliseconds": 2.2999999970197678,
+          "pcmBytes": 614400
+        }
+      ]
+    }
+  ]
+}

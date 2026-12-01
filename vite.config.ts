@@ -60,10 +60,13 @@ export default defineConfig({
             warnings: [],
           }),
         ],
+        // Keep essential offline accessibility guidance. Content recordings and
+        // game questions belong to explicit, verified packages.
         globPatterns: [
-          '**/*.{js,css,html,svg,png,woff2,mp3,ogg,wav,m4a,webmanifest}',
+          '**/*.{js,css,html,svg,png,woff2,webmanifest}',
+          'audio/guidance/{app-help.v1,audio-error.v1,settings.v1}.mp3',
+          'audio/guidance/music-*.v2.mp3',
         ],
-        // Stories are explicitly saved to IndexedDB per story, not during app install.
         globIgnores: ['audio/stories/**', 'content/**'],
       },
       devOptions: { enabled: false },

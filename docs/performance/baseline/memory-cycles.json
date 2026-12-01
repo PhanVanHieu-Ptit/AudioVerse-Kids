@@ -1,0 +1,32 @@
+{
+  "methodology": "One desktop Chromium context; normal service-worker installation completed and notice dismissed. Ten SPA tours: stories, games, music, learning, settings, home. Snapshot on the same home route after tours 1, 5 and 10, after explicitly collecting garbage. This diagnoses retained listeners/DOM/JS heap; it does not measure timing, native audio memory or prove absence of all leaks.",
+  "label": "baseline",
+  "samples": [
+    {
+      "tour": 1,
+      "heapBytes": 7533376,
+      "documents": 1,
+      "nodes": 274,
+      "jsEventListeners": 348,
+      "liveElements": 172
+    },
+    {
+      "tour": 5,
+      "heapBytes": 8165692,
+      "documents": 1,
+      "nodes": 274,
+      "jsEventListeners": 348,
+      "liveElements": 172
+    },
+    {
+      "tour": 10,
+      "heapBytes": 8441732,
+      "documents": 1,
+      "nodes": 274,
+      "jsEventListeners": 348,
+      "liveElements": 172
+    }
+  ],
+  "browser": "159.0.8154.6",
+  "errors": []
+}

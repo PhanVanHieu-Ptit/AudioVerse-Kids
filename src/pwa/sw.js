@@ -5,6 +5,7 @@ import {
   createHandlerBoundToURL,
   getCacheKeyForURL,
   addPlugins,
+  cleanupOutdatedCaches,
 } from 'workbox-precaching';
 import { NavigationRoute, registerRoute } from 'workbox-routing';
 import { RangeRequestsPlugin } from 'workbox-range-requests';
@@ -19,6 +20,7 @@ for (const entry of entries) {
 }
 addPlugins([new RangeRequestsPlugin()]);
 precacheAndRoute(entries);
+cleanupOutdatedCaches();
 registerRoute(
   new NavigationRoute(createHandlerBoundToURL('/index.html'), {
     denylist: [/^\/audio\//, /^\/content\//, /\.[^/]+$/],
@@ -90,11 +92,11 @@ self.addEventListener('message', (event) => {
       (async () => {
         let ready = entries.length > 0;
         try {
+          const cache = await self.caches.open(cacheNames.precache);
           for (const entry of required.values()) {
             const key = getCacheKeyForURL(
               typeof entry === 'string' ? entry : entry.url,
             );
-            const cache = await self.caches.open(cacheNames.precache);
             let response = key && (await cache.match(key));
             const valid = async (response) => {
               if (!response?.ok) return false;
@@ -108,15 +110,17 @@ self.addEventListener('message', (event) => {
               );
               return expected === `sha256-${actual}`;
             };
-            if (!(await valid(response)) && event.data.repair && key) {
+            let verified = await valid(response);
+            if (!verified && event.data.repair && key) {
               const url = typeof entry === 'string' ? entry : entry.url;
               response = await self.fetch(new URL(url, self.location.href), {
                 cache: 'reload',
                 integrity: entry.integrity,
               });
-              if (await valid(response)) await cache.put(key, response.clone());
+              verified = await valid(response);
+              if (verified) await cache.put(key, response.clone());
             }
-            if (!(await valid(response))) {
+            if (!verified) {
               ready = false;
               break;
             }

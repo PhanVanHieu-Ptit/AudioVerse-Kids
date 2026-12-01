@@ -12,6 +12,7 @@ import { playerLabels } from '@/content/audioPlayer';
 import { useAudioPlayer } from './useAudioPlayer';
 import { useVoiceGuidance } from './useVoiceGuidance';
 import { usePreferences } from './usePreferences';
+import { useShallow } from 'zustand/react/shallow';
 
 export interface AudioControlsOptions {
   resource?: AudioResource | undefined;
@@ -41,8 +42,12 @@ export function useAudioControls({
   const player = useAudioPlayer(channel, engine);
   const guidance = useVoiceGuidance();
   const [helpOpen, setHelpOpen] = useState(false);
-  const { preferences, updatePreference } = usePreferences();
-  const shortcutsEnabled = preferences.controlMode === 'keyboard';
+  const { shortcutsEnabled, updatePreference } = usePreferences(
+    useShallow((state) => ({
+      shortcutsEnabled: state.preferences.controlMode === 'keyboard',
+      updatePreference: state.updatePreference,
+    })),
+  );
   const setShortcutsEnabled = (enabled: boolean) => {
     void updatePreference('controlMode', enabled ? 'keyboard' : 'standard');
   };

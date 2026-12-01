@@ -1,6 +1,11 @@
 import { deleteDB, openDB } from 'idb';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { audioRepository, offlineAudioSource } from './audioRepository';
+import {
+  audioRepository,
+  offlineAudioSource,
+  MAX_OFFLINE_AUDIO_BYTES,
+  MAX_OFFLINE_AUDIO_ENTRIES,
+} from './audioRepository';
 import { openDatabase } from './database';
 import { audioResource } from '@/test/audioTestUtils';
 
@@ -10,6 +15,53 @@ beforeEach(async () => {
 });
 
 describe('offline audio repository', () => {
+  it('refuses writes beyond the byte budget and preserves the saved files', async () => {
+    const db = await openDatabase();
+    // Simulate stored Blob size metadata without allocating a 64 MiB fixture.
+    await db.put(
+      'audioAssets',
+      { src: '/saved.mp3', blob: { size: MAX_OFFLINE_AUDIO_BYTES } as Blob },
+      'saved',
+    );
+    db.close();
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue({
+      ok: true,
+      blob: async () => new Blob(['new']),
+    } as Response);
+    await expect(
+      audioRepository.download(audioResource('new')),
+    ).rejects.toMatchObject({ name: 'QuotaExceededError' });
+    const stored = await openDatabase();
+    expect(await stored.count('audioAssets')).toBe(1);
+    expect(await stored.get('audioAssets', 'saved')).toBeDefined();
+    stored.close();
+  });
+
+  it('bounds entry count but allows replacing an existing entry at capacity', async () => {
+    const db = await openDatabase();
+    const tx = db.transaction('audioAssets', 'readwrite');
+    for (let i = 0; i < MAX_OFFLINE_AUDIO_ENTRIES; i++)
+      await tx.store.put(
+        { src: `/saved-${i}.mp3`, blob: { size: 1 } as Blob },
+        String(i),
+      );
+    await tx.done;
+    db.close();
+    vi.spyOn(globalThis, 'fetch').mockResolvedValue({
+      ok: true,
+      blob: async () => new Blob(['new']),
+    } as Response);
+    await expect(
+      audioRepository.download(audioResource('new')),
+    ).rejects.toMatchObject({ name: 'QuotaExceededError' });
+    await expect(
+      audioRepository.download({ ...audioResource('0'), id: '0' }),
+    ).resolves.toBeUndefined();
+    const stored = await openDatabase();
+    expect(await stored.count('audioAssets')).toBe(MAX_OFFLINE_AUDIO_ENTRIES);
+    stored.close();
+  });
+
   it('migrates v2 without removing settings or activity progress', async () => {
     const old = await openDB('audioverse-kids', 2, {
       upgrade(db) {

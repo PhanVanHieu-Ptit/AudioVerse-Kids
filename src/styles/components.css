@@ -18,7 +18,7 @@
   min-width: var(--target-size);
   min-height: var(--target-size);
   /* Theme colors change atomically so intermediate colors retain contrast. */
-  transition: box-shadow var(--motion-fast);
+  /* Apply focus/hover shadows immediately; avoid animating paint on touch devices. */
 }
 .av-button--large {
   min-height: 3.5rem;

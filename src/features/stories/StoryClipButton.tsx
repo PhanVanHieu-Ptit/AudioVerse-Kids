@@ -1,6 +1,6 @@
 import { AccessibleButton } from '@/design-system';
-import { useAudioPlayer } from '@/hooks/useAudioPlayer';
-import { audioManager } from '@/engines/audio/AudioManager';
+import { useStore } from 'zustand';
+import { audioManager, audioStore } from '@/engines/audio/AudioManager';
 import type { StoryRecording } from '@/content/storyAudio';
 
 export function StoryClipButton({
@@ -10,13 +10,15 @@ export function StoryClipButton({
   recording: StoryRecording | undefined;
   label: string;
 }) {
-  const player = useAudioPlayer();
-  const active =
-    !!recording &&
-    recording.resource.id === player.resource?.id &&
-    recording.resource.src === player.resource.src;
-  const busy = active && player.status === 'playing';
-  const loading = active && player.status === 'loading';
+  const status = useStore(audioStore, ({ channels: { narration } }) =>
+    recording &&
+    recording.resource.id === narration.resource?.id &&
+    recording.resource.src === narration.resource.src
+      ? narration.status
+      : 'idle',
+  );
+  const busy = status === 'playing';
+  const loading = status === 'loading';
   return (
     <div className="story-clip">
       <AccessibleButton
@@ -33,7 +35,7 @@ export function StoryClipButton({
         {busy ? 'Dừng lời đọc' : label}
       </AccessibleButton>
       <p role="status" aria-label={`Trạng thái: ${label}`}>
-        {active && player.status === 'error'
+        {status === 'error'
           ? 'Chưa phát được lời đọc. Em có thể thử lại hoặc đọc bằng chữ.'
           : ''}
       </p>

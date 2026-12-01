@@ -32,6 +32,12 @@ export class AudioChannel {
   getPosition = () => this.element?.currentTime ?? this.state.currentTime;
 
   private update(patch: Partial<ChannelSnapshot>) {
+    if (
+      (Object.keys(patch) as (keyof ChannelSnapshot)[]).every((key) =>
+        Object.is(this.state[key], patch[key]),
+      )
+    )
+      return;
     this.state = { ...this.state, ...patch };
     this.options.onChange(this.state);
   }
@@ -168,7 +174,8 @@ export class AudioChannel {
       if (revision !== this.revision || this.disposed) return false;
       const element = this.options.createElement();
       this.element = element;
-      element.preload = 'auto';
+      // Only the selected resource is loaded; play() drives streaming afterwards.
+      element.preload = 'metadata';
       // Remote sources must opt into CORS to be usable by the Web Audio graph.
       element.crossOrigin = 'anonymous';
       element.loop = this.loop;
@@ -304,14 +311,17 @@ export class AudioChannel {
 
   setVolume(value: number) {
     if (!Number.isFinite(value)) return;
-    this.update({ volume: Math.max(0, Math.min(1, value)) });
-    this.setDucking(this.duck);
+    const volume = Math.max(0, Math.min(1, value));
+    const effectiveVolume = volume * this.duck;
+    if (this.element) this.options.mixer.volume(this.element, effectiveVolume);
+    this.update({ volume, effectiveVolume });
   }
 
   setDucking(factor: number) {
     if (!Number.isFinite(factor)) return;
     this.duck = Math.max(0, Math.min(1, factor));
     const effectiveVolume = this.state.volume * this.duck;
+    if (effectiveVolume === this.state.effectiveVolume) return;
     if (this.element) this.options.mixer.volume(this.element, effectiveVolume);
     this.update({ effectiveVolume });
   }

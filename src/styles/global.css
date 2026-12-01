@@ -209,6 +209,14 @@ p {
   outline: 3px solid var(--color-focus);
   outline-offset: -3px;
 }
+.route-loading {
+  /* Keep the footer below the viewport while a route chunk is loading. */
+  min-block-size: calc(100svh - 5rem);
+}
+.route-loading .av-state {
+  block-size: auto;
+  min-block-size: 20rem;
+}
 .page-heading {
   margin-bottom: 1.75rem;
 }

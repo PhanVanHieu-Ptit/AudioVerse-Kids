@@ -6,7 +6,7 @@ import type { GameSound } from '@/types/game';
 import { usePreferences } from './usePreferences';
 
 export function useGameAudio() {
-  const { preferences } = usePreferences();
+  const volume = usePreferences((state) => state.preferences.volume);
   const engine = useRef<GameAudio | null>(null);
   const revision = useRef(0);
   const stopRef = useRef<() => void>(() => undefined);
@@ -36,8 +36,8 @@ export function useGameAudio() {
     };
   }, []);
   useEffect(() => {
-    engine.current?.setVolume(preferences.volume);
-  }, [preferences.volume]);
+    engine.current?.setVolume(volume);
+  }, [volume]);
 
   async function play(sound: GameSound) {
     const player = engine.current;

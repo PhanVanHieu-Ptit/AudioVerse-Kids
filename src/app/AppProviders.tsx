@@ -2,9 +2,15 @@ import { useEffect, type PropsWithChildren } from 'react';
 import { ErrorBoundary } from '@/components/organisms/ErrorBoundary';
 import { usePreferences } from '@/hooks/usePreferences';
 import { audioManager } from '@/engines/audio/AudioManager';
+import { useShallow } from 'zustand/react/shallow';
 
 export function AppProviders({ children }: PropsWithChildren) {
-  const { preferences, initialize } = usePreferences();
+  const { preferences, initialize } = usePreferences(
+    useShallow((state) => ({
+      preferences: state.preferences,
+      initialize: state.initialize,
+    })),
+  );
 
   useEffect(() => audioManager.attach(), []);
 
@@ -32,7 +38,13 @@ export function AppProviders({ children }: PropsWithChildren) {
       preferences.reducedMotion,
     );
     document.documentElement.dataset.controlMode = preferences.controlMode;
-  }, [preferences]);
+  }, [
+    preferences.theme,
+    preferences.largeText,
+    preferences.highContrast,
+    preferences.reducedMotion,
+    preferences.controlMode,
+  ]);
 
   return <ErrorBoundary>{children}</ErrorBoundary>;
 }
