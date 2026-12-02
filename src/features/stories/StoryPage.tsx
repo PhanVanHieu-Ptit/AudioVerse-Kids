@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { EmptyState, PageHeader } from '@/design-system';
 import { getStory, storyLevels } from '@/content/stories';
 import { storyInterface } from '@/content/storyInterface';
+import { storySafetyNotes } from '@/content/storySafety';
 import { StoryReader } from './StoryReader';
 import { StoryDownload } from './StoryDownload';
 import './Stories.css';
@@ -26,6 +27,13 @@ export default function StoryPage() {
           </p>
           {story.source && (
             <p className="story-credit">{story.source.attribution}</p>
+          )}
+          {storySafetyNotes[story.id] && (
+            <aside aria-label="Lưu ý trước khi đọc">
+              <h2>Lưu ý trước khi đọc</h2>
+              <p>{storySafetyNotes[story.id]}</p>
+              <p>Em có thể dừng hoặc chọn truyện khác bất cứ lúc nào.</p>
+            </aside>
           )}
           <details className="story-characters">
             <summary>Nhân vật trong truyện</summary>

@@ -47,7 +47,7 @@ Khi bị chặn IndexedDB, hết quota hoặc dữ liệu thuộc phiên bản m
 ## Chế độ khách, đặt lại và xóa
 
 - **Lưu trên thiết bị** là mặc định, vẫn không cần tài khoản.
-- **Khách** bắt đầu bằng cấu hình mặc định và tiến độ/thư viện nhạc trống. Thay đổi chỉ ở RAM; không đọc hoặc ghi dữ liệu cá nhân đã lưu, không cho tải thêm audio ngoại tuyến. Dữ liệu cục bộ có trước được giữ nguyên. Rời khách bỏ phiên khách và nạp lại dữ liệu cục bộ. Lựa chọn chế độ không được lưu: tải lại trang trở về chế độ cục bộ, đúng như giải thích trong UI.
+- **Khách** bắt đầu bằng cấu hình mặc định và tiến độ/thư viện nhạc trống. Thay đổi chỉ ở RAM; không đọc hoặc ghi dữ liệu cá nhân đã lưu, không cho tải thêm audio ngoại tuyến. Dữ liệu cục bộ có trước được giữ nguyên. Rời khách bỏ phiên khách và nạp lại dữ liệu cục bộ. Chỉ lựa chọn mode được giữ trong `sessionStorage` của thẻ: tải lại vẫn ở khách nhưng bỏ cài đặt/tiến độ khách. Thẻ mới mặc định local khi không có lựa chọn; nếu sessionStorage bị chặn, khởi đầu guest. Shell PWA vẫn có cache để mở app ngoại tuyến. Kiểm tra chế độ trước mỗi lần bàn giao thiết bị dùng chung.
 - **Đặt lại cấu hình** có xác nhận và Hủy. Lưu cấu hình mặc định, giữ tiến độ, nhạc và audio. Trong khách chỉ đặt lại cấu hình phiên khách.
 - **Xóa toàn bộ dữ liệu** có xác nhận riêng, kể cả khi đang là khách. Dừng âm thanh, chuyển tạm sang khách, bỏ hàng đợi cũ, chờ thao tác đang ghi, rồi clear cả bốn object store trong một transaction. Xóa thêm key nhạc localStorage cũ. Xóa cả dữ liệu trong RAM; nếu thành công trở lại chế độ trước thao tác. Nếu thất bại, ở lại khách và báo có thể thử xóa lại. Không xóa các key của ứng dụng khác trên cùng origin.
 

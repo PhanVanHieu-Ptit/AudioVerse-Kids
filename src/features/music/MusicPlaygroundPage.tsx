@@ -410,10 +410,14 @@ export default function MusicPlaygroundPage() {
             Tên bản nhạc
             <input
               value={name}
+              aria-describedby="composition-privacy"
               maxLength={80}
               onChange={(event) => setName(event.target.value)}
             />
           </label>
+          <p id="composition-privacy">
+            Chọn tên tưởng tượng, không dùng tên thật hay thông tin riêng.
+          </p>
           <label>
             Tốc độ (phách mỗi phút)
             <select
