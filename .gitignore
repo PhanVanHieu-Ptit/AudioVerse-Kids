@@ -1,6 +1,7 @@
 node_modules/
 dist/
 coverage/
+artifacts/qa/
 playwright-report/
 test-results/
 test-results-audio/

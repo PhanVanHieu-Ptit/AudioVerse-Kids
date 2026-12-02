@@ -11,6 +11,7 @@ export default tseslint.config(
     ignores: [
       'dist/**',
       'coverage/**',
+      'artifacts/qa/**',
       'playwright-report/**',
       'test-results/**',
       'test-results-audio/**',

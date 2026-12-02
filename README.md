@@ -1,5 +1,7 @@
 # AudioVerse Kids – Thế Giới Âm Thanh
 
+Kiểm thử QA ngày 01/12/2026: xem [báo cáo, coverage và release blockers](docs/qa/test-report.md), [test matrix](docs/qa/test-matrix.md), [manual checklist](docs/qa/manual-checklist.md) và [regression results](docs/qa/regression-results.md). Kết quả cuối: 547 Vitest và 330 lượt E2E đạt; screen reader và thiết bị thật chưa được kiểm chứng trong lần này.
+
 Bộ nội dung truyện: [21 truyện tiếng Việt gồm 15 truyện gốc và 6 bản kể lại dân gian/kinh điển](docs/stories/README.md). `/stories` có tìm kiếm/lọc và [nghe/đọc từng cảnh](docs/stories/listening.md) bằng 301 MP3, người kể chính là giọng nam tổng hợp **Thanh Bình**, có phân giọng nhân vật. Có phát/tạm dừng, nghe lại, tua, tốc độ/âm lượng và tải riêng truyện vào IndexedDB để nghe offline. Bản chữ được precache; âm thanh được tải theo lựa chọn của người dùng. Hoàng tử bé vẫn chờ rà soát quyền, không thuộc kho truyện đang hiển thị.
 
 Kiểm tra nghe truyện ngày 24/11/2026: typecheck, lint, format, content validation và build đạt; **297 tests Vitest, 171 E2E giao diện và 30 E2E audio đạt**, gồm thay giọng trong bản tải ngoại tuyến. Chi tiết nguồn giọng, tái tạo và giới hạn kiểm chứng ở [hồ sơ bàn giao nghe truyện](docs/stories/listening.md).

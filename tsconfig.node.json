@@ -26,8 +26,10 @@
   "include": [
     "vite.config.ts",
     "vitest.config.ts",
+    "vitest.qa.config.ts",
     "playwright.config.ts",
     "playwright.audio.config.ts",
+    "playwright.qa.config.ts",
     "e2e",
     "tests",
     "scripts/story-content.ts",
