@@ -4,11 +4,26 @@ import { readFile } from 'node:fs/promises';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import {
+  securityHeaders,
+  securityHeadersPlugin,
+} from './scripts/security-headers';
 
 export default defineConfig({
+  preview: { headers: securityHeaders },
+  server: {
+    // Vite development needs its own script/HMR policy. Keep capture blocked.
+    headers: {
+      'Permissions-Policy': securityHeaders['Permissions-Policy'],
+      'Referrer-Policy': securityHeaders['Referrer-Policy'],
+      'X-Content-Type-Options': securityHeaders['X-Content-Type-Options'],
+      'X-Frame-Options': securityHeaders['X-Frame-Options'],
+    },
+  },
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
   plugins: [
     react(),
+    securityHeadersPlugin(),
     VitePWA({
       strategies: 'injectManifest',
       srcDir: 'src/pwa',

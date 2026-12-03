@@ -97,9 +97,16 @@ export default function SettingsPage() {
       <aside className="privacy-panel">
         <h2>Không gian riêng của em</h2>
         <p>
-          Không đăng nhập, không quảng cáo, không theo dõi. Cài đặt được lưu cục
-          bộ. Ứng dụng không yêu cầu tên thật, ngày sinh hay dữ liệu nhạy cảm.
-          Em có thể xóa toàn bộ dữ liệu ở bên trên.
+          Không cần tài khoản, không có quảng cáo hay mua hàng trong ứng dụng.
+          Ứng dụng không yêu cầu tên thật hoặc ngày sinh, không bật microphone
+          và không ghi âm giọng nói của em. Chọn lưu trên thiết bị hoặc chế độ
+          khách ở bên trên; em có thể xóa dữ liệu đã lưu bất cứ lúc nào.
+        </p>
+        <p>
+          Ứng dụng không gửi tiến độ và bản nhạc của em đến máy chủ. Khi tải
+          trang hoặc âm thanh, máy chủ cung cấp tệp vẫn nhận thông tin kết nối
+          như địa chỉ IP. Đừng ghi thông tin riêng vào tên bản nhạc hoặc ô tìm
+          kiếm.
         </p>
         <p>
           Ứng dụng tôn trọng cài đặt giảm chuyển động của thiết bị, ngay cả khi

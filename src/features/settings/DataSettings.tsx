@@ -82,8 +82,9 @@ export function DataSettings() {
         <p>
           Chế độ khách bắt đầu với cấu hình mặc định và tiến độ trống, chỉ giữ
           thay đổi trong bộ nhớ của phiên này. Rời chế độ khách sẽ bỏ thay đổi
-          của phiên khách và mở lại dữ liệu đã lưu. Tải lại trang sẽ trở về chế
-          độ lưu trên thiết bị.
+          của phiên khách và mở lại dữ liệu đã lưu. Tải lại trang vẫn giữ chế độ
+          khách trong thẻ này, nhưng bỏ cài đặt và tiến độ của phiên khách. Trên
+          thiết bị dùng chung, hãy chọn chế độ khách trước khi bàn giao.
         </p>
       </fieldset>
       <p>
@@ -93,7 +94,9 @@ export function DataSettings() {
       </p>
       <p>
         Tiến độ học, đọc truyện và chơi chỉ phục vụ việc tiếp tục hoạt động của
-        em. Không có bảng xếp hạng công khai.
+        em. Không có bảng xếp hạng so sánh các em với nhau. Dữ liệu đã lưu có
+        thể được người khác dùng cùng hồ sơ trình duyệt mở lại; đây không phải
+        kho dữ liệu có mật khẩu.
       </p>
       <div className="settings-actions">
         <AccessibleButton
@@ -128,7 +131,7 @@ export function DataSettings() {
           </legend>
           <p>
             {confirmation === 'delete'
-              ? 'Xóa cài đặt, mọi tiến độ, bản nhạc tự tạo và âm thanh đã tải trên thiết bị này, kể cả dữ liệu đã lưu trước khi vào chế độ khách. Không thể hoàn tác.'
+              ? 'Xóa cài đặt, mọi tiến độ, bản nhạc tự tạo và âm thanh đã tải trên thiết bị này, kể cả dữ liệu đã lưu trước khi vào chế độ khách. Không thể hoàn tác. Bộ nhớ đệm của ứng dụng để mở ngoại tuyến vẫn được giữ; có thể xóa trong cài đặt trang web của trình duyệt.'
               : 'Đưa các lựa chọn về mặc định. Tiến độ, bản nhạc và âm thanh đã tải được giữ nguyên.'}
           </p>
           <div className="settings-actions">

@@ -22,6 +22,8 @@ import {
   beginStorageSession,
   storageSession,
   storageOperation,
+  readStorageMode,
+  STORAGE_MODE_KEY,
 } from './storageSession';
 import {
   loadCompositions,
@@ -208,6 +210,17 @@ describe('settings schema and migrations', () => {
 });
 
 describe('local and guest sessions', () => {
+  it('retains only the guest mode across reload and fails closed when session storage is denied', () => {
+    beginStorageSession('guest');
+    expect(sessionStorage.getItem(STORAGE_MODE_KEY)).toBe('guest');
+    expect(readStorageMode()).toBe('guest');
+    beginStorageSession('local');
+    expect(readStorageMode()).toBe('local');
+    vi.spyOn(Storage.prototype, 'getItem').mockImplementation(() => {
+      throw new DOMException('Denied', 'SecurityError');
+    });
+    expect(readStorageMode()).toBe('guest');
+  });
   it('isolates guest settings, all progress and music without reading or writing local storage', async () => {
     await preferencesStore.getState().updatePreference('contentLevel', 2);
     await activityStore.getState().save(progress);

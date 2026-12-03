@@ -1,9 +1,22 @@
 import { createStore } from 'zustand/vanilla';
 
 export type StorageMode = 'local' | 'guest';
-// Guest choice is deliberately never persisted. Reload starts a fresh local session.
+export const STORAGE_MODE_KEY = 'audioverse.storage-mode.v1';
+
+/** Remember only the mode in this tab, never the guest's activity or settings. */
+export function readStorageMode(): StorageMode {
+  try {
+    return sessionStorage.getItem(STORAGE_MODE_KEY) === 'guest'
+      ? 'guest'
+      : 'local';
+  } catch {
+    // Restricted storage must not silently enable persistence.
+    return 'guest';
+  }
+}
+
 export const storageSession = createStore(() => ({
-  mode: 'local' as StorageMode,
+  mode: readStorageMode(),
   generation: 0,
   busy: false,
 }));
@@ -16,6 +29,11 @@ export function storageGeneration() {
 }
 
 export function beginStorageSession(mode: StorageMode) {
+  try {
+    sessionStorage.setItem(STORAGE_MODE_KEY, mode);
+  } catch {
+    // Mode still works in memory when the browser blocks sessionStorage.
+  }
   storageSession.setState((state) => ({
     mode,
     generation: state.generation + 1,

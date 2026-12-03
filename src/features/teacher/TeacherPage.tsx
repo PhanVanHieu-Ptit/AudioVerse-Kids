@@ -1,6 +1,7 @@
 import { PageHeader } from '@/design-system';
 import { sections } from '@/content/sections';
 import { TeacherContentSelector } from './TeacherContentSelector';
+import { TeacherSafetyGuidance } from './TeacherSafetyGuidance';
 
 export default function TeacherPage() {
   return (
@@ -10,6 +11,7 @@ export default function TeacherPage() {
         description={sections.teacher.description}
       />
       <TeacherContentSelector />
+      <TeacherSafetyGuidance />
     </>
   );
 }

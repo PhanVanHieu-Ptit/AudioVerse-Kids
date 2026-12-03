@@ -264,3 +264,5 @@ Learning Hub, lesson schema, LearningPlayer, QuizEngine, ProgressStore và Teach
 ## Personalization không cần tài khoản
 
 Settings schema, IndexedDB v4, migration dữ liệu cũ, chế độ khách, đặt lại cấu hình, xóa dữ liệu và hướng dẫn kiểm thử: xem [tài liệu Personalization](docs/personalization.md).
+
+Rà soát privacy-by-design, child safety, content safety, CSP/quyền microphone, storage và dependency: xem [báo cáo kỹ thuật](docs/security/privacy-child-content-review.md). Bản build xuất `dist/_headers`; hosting phải áp dụng các response header tương ứng. Quy trình [AI tương lai](docs/security/future-ai-safety.md) là thiết kế chưa triển khai. Các tài liệu này không tuyên bố tuân thủ pháp luật.

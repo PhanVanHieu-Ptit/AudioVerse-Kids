@@ -32,7 +32,8 @@
     "stories:audio:generate": "node --experimental-strip-types scripts/generate-story-audio.ts",
     "stories:voice:preview": "node --experimental-strip-types scripts/local-tts/preview-plan.ts && .cache/local-tts/venv/bin/python scripts/local-tts/render-preview.py",
     "stories:voice:check": "node --experimental-strip-types scripts/local-tts/check-preview.ts",
-    "learning:validate": "node --experimental-strip-types scripts/learning-content.ts",
+    "learning:schema": "node scripts/compile-lesson-schema.mjs",
+    "learning:validate": "node scripts/compile-lesson-schema.mjs --check && node --experimental-strip-types scripts/learning-content.ts",
     "learning:review": "node --experimental-strip-types scripts/learning-review.ts",
     "learning:audio:generate": "node --experimental-strip-types scripts/generate-learning-audio.ts"
   },

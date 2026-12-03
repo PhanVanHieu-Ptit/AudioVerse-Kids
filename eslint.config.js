@@ -18,6 +18,7 @@ export default tseslint.config(
       'playwright-audio-report/**',
       'node_modules/**',
       '.cache/**',
+      'src/lib/learning/lessonShape.cjs',
     ],
   },
   js.configs.recommended,

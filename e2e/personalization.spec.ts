@@ -77,6 +77,11 @@ test('persists explicit settings across reload and isolates a guest session acro
     .getByRole('link', { name: 'Cài đặt', exact: true })
     .click();
   await expect(level).toHaveValue('3');
+  await page.reload();
+  await expect(
+    page.getByRole('radio', { name: 'Chế độ khách · Không lưu', exact: true }),
+  ).toBeChecked();
+  await expect(level).toHaveValue('');
   await page
     .getByRole('radio', { name: 'Lưu trên thiết bị', exact: true })
     .check();

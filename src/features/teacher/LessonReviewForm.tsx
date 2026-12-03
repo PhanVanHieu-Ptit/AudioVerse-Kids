@@ -65,7 +65,10 @@ export function LessonReviewForm({ lesson }: { lesson: Lesson }) {
         tương ứng chưa chọn.
       </p>
       <form className="teacher-review" onSubmit={(event) => void submit(event)}>
-        <FormField label="Người phụ trách rà soát">
+        <FormField
+          label="Người phụ trách rà soát"
+          hint="Dùng mã người phụ trách; không cần tên thật và không điền thông tin của trẻ. Phiếu chỉ được tạo trên thiết bị."
+        >
           {(control) => (
             <input
               {...control}
@@ -128,7 +131,7 @@ export function LessonReviewForm({ lesson }: { lesson: Lesson }) {
         </fieldset>
         <FormField
           label="Ghi chú rà soát"
-          hint="Ghi rõ vấn đề cần sửa; có thể ghi thiết bị, trình đọc màn hình và giọng đã thử."
+          hint="Ghi rõ vấn đề cần sửa; có thể ghi thiết bị, trình đọc màn hình và giọng đã thử. Không ghi tên, địa chỉ, thông tin sức khỏe hoặc lời kể riêng của trẻ."
         >
           {(control) => (
             <textarea

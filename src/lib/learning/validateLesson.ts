@@ -1,11 +1,6 @@
-import Ajv from 'ajv';
-import schema from '../../content/learning/lesson.schema.json' with { type: 'json' };
+import shape from './lessonShape.cjs';
 import { reviewChecks, type Lesson } from '../../types/lesson.ts';
 import { lessonNarrationFingerprint } from '../../content/learning/recordings.ts';
-
-const shape = new Ajv({ allErrors: true, strict: true }).compile<Lesson>(
-  schema,
-);
 
 export function validateLesson(value: unknown): {
   lesson: Lesson | null;
