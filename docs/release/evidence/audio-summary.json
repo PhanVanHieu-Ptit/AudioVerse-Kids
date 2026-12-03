@@ -1,0 +1,33 @@
+{
+  "auditedAt": "2026-12-02T23:50:15.696Z",
+  "version": "1.0.0-rc.1",
+  "status": "TECHNICAL_PASS_LISTENING_PENDING",
+  "catalogs": {
+    "guidance": {
+      "assets": 107,
+      "listeningReview": "not-recorded"
+    },
+    "stories": {
+      "assets": 301,
+      "listeningReview": "pending"
+    },
+    "learning": {
+      "assets": 104,
+      "listeningReview": "pending"
+    },
+    "animals": {
+      "assets": 8,
+      "listeningReview": "not-recorded"
+    }
+  },
+  "currentCatalogAssets": 520,
+  "shippedAudioFiles": 821,
+  "decodedAudioFiles": 821,
+  "filesOutsideCurrentCatalog": 301,
+  "totalAudioBytes": 138121107,
+  "offlinePackages": 23,
+  "verifiedPackageResourceEntries": 543,
+  "inventorySha256": "8dbf0b0dc390260f092b1bd2eccc21a6bd4fc2e235f093841d8dbc296011834f",
+  "humanListening": "NOT_RUN",
+  "failures": []
+}
