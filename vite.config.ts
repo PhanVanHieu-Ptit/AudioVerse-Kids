@@ -36,11 +36,18 @@ export default defineConfig({
         short_name: 'AudioVerse Kids',
         description: 'Không gian khám phá âm thanh dành cho trẻ em.',
         lang: 'vi',
+        dir: 'ltr',
+        categories: ['education', 'entertainment'],
         start_url: '/',
         scope: '/',
         display: 'standalone',
         theme_color: '#302658',
         background_color: '#f7f8fc',
+        shortcuts: [
+          { name: 'Thư viện truyện', url: '/stories' },
+          { name: 'Trò chơi', url: '/games' },
+          { name: 'Trợ giúp bàn phím', url: '/help' },
+        ],
         icons: [
           { src: '/icons/icon-192.png', sizes: '192x192', type: 'image/png' },
           {

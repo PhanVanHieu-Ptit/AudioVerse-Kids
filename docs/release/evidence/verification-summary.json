@@ -1,0 +1,141 @@
+{
+  "assessmentDate": "2026-12-03",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "version": "1.0.0-rc.1",
+  "decision": "NO_GO",
+  "baseCommit": "d10bbacfed58da00fa2eea2d46fc5d58de81acd1",
+  "workingTreeChangesIncluded": true,
+  "environment": {
+    "os": "15.7.4",
+    "platform": "Darwin",
+    "architecture": "arm64",
+    "node": "v22.22.3",
+    "npm": "10.9.8",
+    "playwright": "Version 1.65.1",
+    "ffmpeg": "ffmpeg version 9.0.1 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "checks": {
+    "build": "PASS",
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "format": "PASS",
+    "unit": {
+      "passed": 548,
+      "failed": 0,
+      "files": 56
+    },
+    "e2e": {
+      "production": {
+        "startTime": "2026-12-02T23:51:25.548Z",
+        "duration": 290423.881,
+        "expected": 315,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "audioHarness": {
+        "startTime": "2026-12-02T23:50:18.384Z",
+        "duration": 11772.436,
+        "expected": 30,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      }
+    },
+    "audioAudit": "TECHNICAL_PASS_LISTENING_PENDING",
+    "gitDiffWhitespace": "PASS",
+    "handoverDocumentLinks": {
+      "documents": 8,
+      "missingTargets": 0
+    },
+    "releaseSmokeFollowUp": {
+      "stats": {
+        "startTime": "2026-12-03T00:24:03.017Z",
+        "duration": 32558.917999999998,
+        "expected": 9,
+        "skipped": 0,
+        "unexpected": 0,
+        "flaky": 0
+      },
+      "reason": "Wait for H1 before capturing a cropped offline notice; test-only follow-up, excluded from final E2E totals."
+    },
+    "vietnameseEncoding": {
+      "files": 179,
+      "invalidUtf8OrReplacementCharacters": 0,
+      "pedagogicalApproval": "PENDING"
+    }
+  },
+  "coverage": {
+    "lines": {
+      "total": 3242,
+      "covered": 2948,
+      "skipped": 0,
+      "pct": 90.93
+    },
+    "statements": {
+      "total": 3622,
+      "covered": 3213,
+      "skipped": 0,
+      "pct": 88.7
+    },
+    "functions": {
+      "total": 1055,
+      "covered": 902,
+      "skipped": 0,
+      "pct": 85.49
+    },
+    "branches": {
+      "total": 2604,
+      "covered": 2145,
+      "skipped": 0,
+      "pct": 82.37
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "productionConsoleSmoke": {
+    "routesPerProfile": 38,
+    "profiles": 3,
+    "unexpectedConsoleErrors": 0,
+    "unhandledRuntimeErrors": 0
+  },
+  "build": {
+    "files": 905,
+    "bytes": 140513387,
+    "manifestSha256": "c473710413bd6d0b5a86499bcad16f8ade6fd9b19d6bf579622f9533c2727b06",
+    "manifestFile": "artifacts/release-1.0/build-manifest.json",
+    "artifactTreeSha256": "23cea173cdbd37c0e78434e619fa4fe7021301e84157142e41722006fa52ad4b"
+  },
+  "audioSummaryFile": "docs/release/evidence/audio-summary.json",
+  "scope": {
+    "stories": 21,
+    "storyScenes": 133,
+    "storyGraphPaths": 70,
+    "activityGames": 8,
+    "additionalToneGame": 1,
+    "lessons": 9,
+    "approvedLessons": 0,
+    "offlinePackages": 23,
+    "learningAndEffectsScopeDecision": "PENDING"
+  },
+  "releaseBlockers": {
+    "RB-01": "NOT_RUN_SCREEN_READER_AND_NONVISUAL_JOURNEYS",
+    "RB-02": "NOT_RUN_OFFLINE_ON_EACH_HANDOVER_DEVICE",
+    "RB-03": "PENDING_HUMAN_CONTENT_LISTENING_AND_REQUIRED_SCOPE",
+    "RB-04": "NOT_RUN_TEACHER_INDEPENDENT_OPERATION"
+  },
+  "humanDeviceTesting": "NOT_RUN",
+  "humanListening": "NOT_RUN",
+  "deployed": false,
+  "finalReleaseTagged": false,
+  "rawEvidenceDirectory": "artifacts/release-1.0",
+  "notes": [
+    "Chromium mobile/tablet profiles are emulation, not physical devices.",
+    "Prior failed/blocked runs and follow-up reruns are not added to final test totals.",
+    "A positive checksum/decode result is not a human listening approval."
+  ]
+}

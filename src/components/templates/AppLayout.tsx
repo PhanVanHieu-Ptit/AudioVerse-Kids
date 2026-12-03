@@ -3,6 +3,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Icon } from '@/components/atoms/Icon';
 import { RouteLoadingState } from '@/app/RouteLoadingState';
 import { PwaStatus } from '@/components/organisms/PwaStatus';
+import { NetworkStatus } from '@/components/organisms/NetworkStatus';
 import { ActivityNavigationGuard } from '@/components/organisms/ActivityNavigationGuard';
 import { activityStore } from '@/stores/activityStore';
 import { RouteContentBoundary } from '@/app/RouteContentBoundary';
@@ -83,6 +84,7 @@ export function AppLayout() {
           <RouteContent />
         </main>
         <GuidanceStatus />
+        <NetworkStatus />
         <PwaStatus />
         <footer className="footer">
           <span>AudioVerse Kids · Dành cho mọi cách khám phá</span>

@@ -12,6 +12,7 @@ export default tseslint.config(
       'dist/**',
       'coverage/**',
       'artifacts/qa/**',
+      'artifacts/release-1.0/**',
       'playwright-report/**',
       'test-results/**',
       'test-results-audio/**',
